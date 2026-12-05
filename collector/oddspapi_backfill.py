@@ -98,7 +98,8 @@ def main():
     save_state("oddspapi", st)
     done, rows, calls, vuote = set(st.get("fatti", [])), [], 0, 0
     # prima le partite piu' recenti gia' giocate: lo storico gratuito potrebbe non coprire i mesi lontani
-    now = time.strftime("%Y-%m-%dT%H:%M:%S", time.gmtime())
+    # solo partite finite: il piano gratuito da' lo storico solo dopo il fischio finale (margine 4 ore)
+    now = time.strftime("%Y-%m-%dT%H:%M:%S", time.gmtime(time.time() - 4 * 3600))
     fixtures = sorted([f for f in fixtures if (f.get("startTime") or "") < now],
                       key=lambda f: f.get("startTime") or "", reverse=True)
     groups = [books[i:i + 3] for i in range(0, len(books), 3)]
@@ -112,7 +113,7 @@ def main():
                 payload = http_get(f"{BASE}/historical-odds",
                                    params={"apiKey": KEY, "fixtureId": fx["fixtureId"], "bookmakers": ",".join(g)})
             except RuntimeError as e:
-                if "HTTP 404" not in str(e):
+                if "HTTP 404" not in str(e) and "RESTRICTED_ACCESS" not in str(e):
                     raise
                 payload, vuote = None, vuote + 1   # nessuno storico per questa partita/gruppo
             calls += 1
