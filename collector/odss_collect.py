@@ -6,7 +6,7 @@ Strategia per stare nel piano gratuito (500 richieste/mese):
     le nuove osservazioni di prezzo che vogliamo archiviare;
   - un'esecuzione ogni 3 ore = ~240 esecuzioni/mese, di norma 1 pagina ciascuna.
 Variabili d'ambiente: ODSS_API_KEY (obbligatoria), ODSS_LEAGUES (default sotto),
-ODSS_MARKETS (default 1x2,ou,btts,ah,eh,dc), ODSS_MAX_PAGES (default 4).
+ODSS_MARKETS (default 1x2,ou,btts,ah,eh,dc), ODSS_MAX_PAGES (default 12).
 """
 import os, sys
 from common import http_get, write_rows, load_state, save_state, log_run, now_utc
@@ -15,7 +15,7 @@ BASE = "https://odss-api.com/api/v1"
 MOCK = os.environ.get("ODSS_MOCK") == "1"          # usa la sandbox pubblica per i test
 KEY = os.environ.get("ODSS_API_KEY", "")
 MARKETS = os.environ.get("ODSS_MARKETS", "1x2,ou,btts,ah,eh,dc")
-MAX_PAGES = int(os.environ.get("ODSS_MAX_PAGES", "4"))
+MAX_PAGES = int(os.environ.get("ODSS_MAX_PAGES", "12"))
 
 
 def parse(payload, ts):
