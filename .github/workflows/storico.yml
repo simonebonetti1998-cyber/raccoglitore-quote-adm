@@ -1,0 +1,39 @@
+name: Storico quote ADM (OddsPapi, riprende da dove si era fermato)
+on:
+  workflow_dispatch:
+    inputs:
+      dal: { description: "Data inizio (AAAA-MM-GG)", default: "2025-08-01" }
+      al: { description: "Data fine (vuoto = oggi)", default: "" }
+      tornei: { description: "ID tornei OddsPapi separati da virgola (23 = Serie A)", default: "23" }
+  schedule:
+    - cron: "41 2 * * *"        # ogni notte continua il recupero finche' non ha finito
+permissions:
+  contents: write
+concurrency:
+  group: scrittura-dati
+  cancel-in-progress: false
+jobs:
+  storico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - name: Recupera storico
+        env:
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+          OP_FROM: ${{ github.event.inputs.dal || '2025-08-01' }}
+          OP_TO: ${{ github.event.inputs.al || '' }}
+          OP_TOURNAMENTS: ${{ github.event.inputs.tornei || '23' }}
+          OP_MAX_MINUTES: "300"
+        run: cd collector && python oddspapi_backfill.py
+      - name: Salva nel repository
+        if: always()
+        run: |
+          git config user.name "raccoglitore-quote"
+          git config user.email "actions@users.noreply.github.com"
+          git add data state
+          git diff --cached --quiet || git commit -m "storico $(date -u +%FT%TZ)"
+          git pull --rebase && git push
