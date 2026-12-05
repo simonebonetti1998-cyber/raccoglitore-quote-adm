@@ -5,6 +5,7 @@ on:
       dal: { description: "Data inizio (AAAA-MM-GG)", default: "2025-08-01" }
       al: { description: "Data fine (vuoto = oggi)", default: "" }
       tornei: { description: "ID tornei OddsPapi separati da virgola (23 = Serie A)", default: "23" }
+      minuti: { description: "Durata massima in minuti", default: "300" }
   schedule:
     - cron: "41 2 * * *"        # ogni notte continua il recupero finche' non ha finito
 permissions:
@@ -27,7 +28,7 @@ jobs:
           OP_FROM: ${{ github.event.inputs.dal || '2025-08-01' }}
           OP_TO: ${{ github.event.inputs.al || '' }}
           OP_TOURNAMENTS: ${{ github.event.inputs.tornei || '23' }}
-          OP_MAX_MINUTES: "300"
+          OP_MAX_MINUTES: ${{ github.event.inputs.minuti || '300' }}
         run: cd collector && python oddspapi_backfill.py
       - name: Salva nel repository
         if: always()

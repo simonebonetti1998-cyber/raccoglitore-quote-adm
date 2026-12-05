@@ -96,7 +96,11 @@ def main():
             print("mercati non scaricati:", e)
     fixtures = list_fixtures(st)
     save_state("oddspapi", st)
-    done, rows, calls = set(st.get("fatti", [])), [], 0
+    done, rows, calls, vuote = set(st.get("fatti", [])), [], 0, 0
+    # prima le partite piu' recenti gia' giocate: lo storico gratuito potrebbe non coprire i mesi lontani
+    now = time.strftime("%Y-%m-%dT%H:%M:%S", time.gmtime())
+    fixtures = sorted([f for f in fixtures if (f.get("startTime") or "") < now],
+                      key=lambda f: f.get("startTime") or "", reverse=True)
     groups = [books[i:i + 3] for i in range(0, len(books), 3)]
     for fx in fixtures:
         if fx["fixtureId"] in done:
@@ -104,8 +108,13 @@ def main():
         if (time.time() - t0) / 60 > MAX_MIN:
             break
         for g in groups:
-            payload = http_get(f"{BASE}/historical-odds",
-                               params={"apiKey": KEY, "fixtureId": fx["fixtureId"], "bookmakers": ",".join(g)})
+            try:
+                payload = http_get(f"{BASE}/historical-odds",
+                                   params={"apiKey": KEY, "fixtureId": fx["fixtureId"], "bookmakers": ",".join(g)})
+            except RuntimeError as e:
+                if "HTTP 404" not in str(e):
+                    raise
+                payload, vuote = None, vuote + 1   # nessuno storico per questa partita/gruppo
             calls += 1
             if payload:
                 rows += parse(fx, payload, ts)
@@ -117,9 +126,9 @@ def main():
     path = write_rows("oddspapi", rows)
     st["fatti"] = sorted(done)
     save_state("oddspapi", st)
-    log_run("oddspapi", {"chiamate_storico": calls, "partite_completate": len(done),
+    log_run("oddspapi", {"chiamate_storico": calls, "risposte_vuote_404": vuote, "righe": len(rows), "partite_completate": len(done),
                          "partite_totali": len(fixtures), "file": path or "-"})
-    print(f"OddsPapi: {len(done)}/{len(fixtures)} partite, {calls} chiamate storico")
+    print(f"OddsPapi: {len(done)}/{len(fixtures)} partite, {calls} chiamate storico, {vuote} vuote, {len(rows)} righe")
 
 
 if __name__ == "__main__":
