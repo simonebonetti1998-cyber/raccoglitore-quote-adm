@@ -62,7 +62,16 @@ def main():
     ts, rows, pages, after, token = now_utc(), [], 0, st.get("after_in_sospeso", ""), None
     while pages < min(MAX_PAGES, budget):
         params["after"] = after
-        data = http_get(url, params=params, headers=headers)
+        try:
+            data = http_get(url, params=params, headers=headers)
+        except RuntimeError as e:
+            # il delta_token vale solo 10 minuti: se e' scaduto si riparte da una sincronizzazione completa
+            if "HTTP 410" not in str(e) or (params["changed_since"] == "" and not after):
+                raise
+            pages += 1
+            params["changed_since"], after = "", ""
+            st.pop("after_in_sospeso", None); st.pop("since_in_sospeso", None)
+            continue
         pages += 1
         if not data:
             break
