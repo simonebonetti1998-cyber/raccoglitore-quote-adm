@@ -117,6 +117,8 @@ def main():
                     raise
                 payload, vuote = None, vuote + 1   # nessuno storico per questa partita/gruppo
             calls += 1
+            if payload and os.environ.get("OP_DEBUG") == "1" and calls <= 2:
+                save_state(f"debug_storico_{calls}", payload)   # struttura grezza, per controllo
             if payload:
                 rows += parse(fx, payload, ts)
             time.sleep(5.2)          # limite documentato: >=5 s tra chiamate
