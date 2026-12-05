@@ -1,0 +1,6179 @@
+{
+ "books": [
+  "888sport.it",
+  "admiralbet.it",
+  "bet365.it",
+  "eurobet.it",
+  "goldbet.it",
+  "leovegas.it",
+  "netbet.it",
+  "quigioco.it",
+  "sisal.it",
+  "pinnacle"
+ ],
+ "catalogo_it": {
+  "888sport.it": null,
+  "admiralbet.it": null,
+  "bet365.it": null,
+  "betfair.it": "betfair-spb",
+  "betflag.it": "goldbet.it",
+  "eurobet.it": null,
+  "goldbet.it": null,
+  "leovegas.it": null,
+  "lottomatica.it": "goldbet.it",
+  "netbet.it": null,
+  "planetwin365.it": "goldbet.it",
+  "pokerstars.it": "sisal.it",
+  "quigioco.it": null,
+  "sisal.it": null,
+  "snai.it": "sisal.it"
+ },
+ "fatti": [],
+ "fixtures": [
+  {
+   "fixtureId": "id1000002361060637",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "US Lecce",
+   "startTime": "2025-08-23T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060647",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2025-08-23T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060643",
+   "participant1Name": "AC Milan",
+   "participant2Name": "US Cremonese",
+   "startTime": "2025-08-23T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060645",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Bologna FC",
+   "startTime": "2025-08-23T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060633",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2025-08-24T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060635",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2025-08-24T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060631",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Pisa SC",
+   "startTime": "2025-08-24T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060641",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2025-08-24T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060649",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2025-08-25T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060639",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Torino FC",
+   "startTime": "2025-08-25T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060675",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2025-08-29T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060665",
+   "participant1Name": "US Lecce",
+   "participant2Name": "AC Milan",
+   "startTime": "2025-08-29T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060657",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Como 1907",
+   "startTime": "2025-08-30T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060669",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2025-08-30T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060667",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2025-08-30T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060671",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "AS Roma",
+   "startTime": "2025-08-30T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060659",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2025-08-31T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060673",
+   "participant1Name": "Torino FC",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2025-08-31T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060661",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2025-08-31T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060663",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2025-08-31T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060737",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2025-09-13T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060743",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Inter Milano",
+   "startTime": "2025-09-13T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060741",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2025-09-13T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060749",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Torino FC",
+   "startTime": "2025-09-14T10:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060747",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2025-09-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060755",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "US Lecce",
+   "startTime": "2025-09-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060751",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2025-09-14T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060745",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Bologna FC",
+   "startTime": "2025-09-14T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060753",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "US Cremonese",
+   "startTime": "2025-09-15T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060739",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2025-09-15T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060757",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2025-09-19T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060775",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2025-09-20T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060759",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2025-09-20T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060761",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "AC Milan",
+   "startTime": "2025-09-20T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060767",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "AS Roma",
+   "startTime": "2025-09-21T10:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060763",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2025-09-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060773",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2025-09-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060771",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Como 1907",
+   "startTime": "2025-09-21T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060769",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2025-09-21T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060765",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Pisa SC",
+   "startTime": "2025-09-22T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060779",
+   "participant1Name": "Como 1907",
+   "participant2Name": "US Cremonese",
+   "startTime": "2025-09-27T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060783",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2025-09-27T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060777",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Inter Milano",
+   "startTime": "2025-09-27T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060795",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2025-09-28T10:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060791",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2025-09-28T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060793",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2025-09-28T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060785",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Bologna FC",
+   "startTime": "2025-09-28T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060787",
+   "participant1Name": "AC Milan",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2025-09-28T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060789",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Torino FC",
+   "startTime": "2025-09-29T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060781",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2025-09-29T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060825",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2025-10-03T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060817",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Torino FC",
+   "startTime": "2025-10-04T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060821",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "US Lecce",
+   "startTime": "2025-10-04T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060813",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "US Cremonese",
+   "startTime": "2025-10-04T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060827",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Como 1907",
+   "startTime": "2025-10-04T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060823",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2025-10-05T10:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060809",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Pisa SC",
+   "startTime": "2025-10-05T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060811",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "AS Roma",
+   "startTime": "2025-10-05T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060819",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2025-10-05T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060815",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "AC Milan",
+   "startTime": "2025-10-05T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060835",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2025-10-18T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060839",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2025-10-18T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060831",
+   "participant1Name": "Torino FC",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2025-10-18T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060833",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Inter Milano",
+   "startTime": "2025-10-18T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060829",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2025-10-19T10:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060841",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2025-10-19T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060845",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Bologna FC",
+   "startTime": "2025-10-19T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060847",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2025-10-19T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060837",
+   "participant1Name": "AC Milan",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2025-10-19T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060843",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2025-10-20T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060863",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Pisa SC",
+   "startTime": "2025-10-24T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060853",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "US Lecce",
+   "startTime": "2025-10-25T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060859",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Como 1907",
+   "startTime": "2025-10-25T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060861",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Inter Milano",
+   "startTime": "2025-10-25T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060849",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2025-10-25T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060855",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2025-10-26T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060851",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2025-10-26T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060857",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "AS Roma",
+   "startTime": "2025-10-26T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060867",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Bologna FC",
+   "startTime": "2025-10-26T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060865",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2025-10-26T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060883",
+   "participant1Name": "US Lecce",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2025-10-28T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060869",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "AC Milan",
+   "startTime": "2025-10-28T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060875",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2025-10-29T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060881",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2025-10-29T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060887",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2025-10-29T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060871",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Torino FC",
+   "startTime": "2025-10-29T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060877",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "US Cremonese",
+   "startTime": "2025-10-29T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060879",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2025-10-29T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060873",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2025-10-30T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060885",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2025-10-30T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060907",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2025-11-01T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060899",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Como 1907",
+   "startTime": "2025-11-01T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060891",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2025-11-01T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060909",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "Inter Milano",
+   "startTime": "2025-11-02T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060893",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "US Lecce",
+   "startTime": "2025-11-02T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060905",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Pisa SC",
+   "startTime": "2025-11-02T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060901",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Bologna FC",
+   "startTime": "2025-11-02T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060897",
+   "participant1Name": "AC Milan",
+   "participant2Name": "AS Roma",
+   "startTime": "2025-11-02T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060903",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2025-11-03T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361060895",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2025-11-03T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061019",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "US Cremonese",
+   "startTime": "2025-11-07T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061023",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2025-11-08T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061029",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2025-11-08T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061031",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Torino FC",
+   "startTime": "2025-11-08T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061021",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "AC Milan",
+   "startTime": "2025-11-08T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061015",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2025-11-09T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061013",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2025-11-09T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061027",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2025-11-09T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061017",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2025-11-09T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061025",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2025-11-09T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061037",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Bologna FC",
+   "startTime": "2025-11-22T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061051",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2025-11-22T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061047",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2025-11-22T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061033",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2025-11-22T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061035",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2025-11-23T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061049",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "AS Roma",
+   "startTime": "2025-11-23T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061043",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "US Lecce",
+   "startTime": "2025-11-23T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061045",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "AC Milan",
+   "startTime": "2025-11-23T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061039",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Como 1907",
+   "startTime": "2025-11-24T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061041",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Pisa SC",
+   "startTime": "2025-11-24T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061065",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2025-11-28T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061057",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2025-11-29T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061063",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2025-11-29T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061071",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2025-11-29T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061059",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2025-11-29T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061061",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Torino FC",
+   "startTime": "2025-11-30T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061055",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "Inter Milano",
+   "startTime": "2025-11-30T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061069",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2025-11-30T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061053",
+   "participant1Name": "AS Roma",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2025-11-30T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061067",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "US Cremonese",
+   "startTime": "2025-12-01T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061079",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2025-12-06T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061087",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Como 1907",
+   "startTime": "2025-12-06T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061075",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2025-12-06T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061089",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "US Lecce",
+   "startTime": "2025-12-07T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061091",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "AS Roma",
+   "startTime": "2025-12-07T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061085",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Bologna FC",
+   "startTime": "2025-12-07T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061083",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2025-12-07T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061081",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2025-12-08T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061077",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2025-12-08T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061073",
+   "participant1Name": "Torino FC",
+   "participant2Name": "AC Milan",
+   "startTime": "2025-12-08T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061101",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Pisa SC",
+   "startTime": "2025-12-12T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061109",
+   "participant1Name": "Torino FC",
+   "participant2Name": "US Cremonese",
+   "startTime": "2025-12-13T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061105",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2025-12-13T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061093",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2025-12-13T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061103",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2025-12-14T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061097",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2025-12-14T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061111",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2025-12-14T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061099",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Inter Milano",
+   "startTime": "2025-12-14T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061095",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2025-12-14T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061107",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Como 1907",
+   "startTime": "2025-12-15T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061239",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "US Cremonese",
+   "startTime": "2025-12-20T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061237",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "AS Roma",
+   "startTime": "2025-12-20T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061247",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Pisa SC",
+   "startTime": "2025-12-21T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061229",
+   "participant1Name": "Como 1907",
+   "participant2Name": "AC Milan",
+   "startTime": "2025-12-21T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061235",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "US Lecce",
+   "startTime": "2025-12-21T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061241",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2025-12-21T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061243",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Torino FC",
+   "startTime": "2025-12-21T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061245",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "Bologna FC",
+   "startTime": "2025-12-21T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061231",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2025-12-21T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061233",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2025-12-21T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061259",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2025-12-27T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061253",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2025-12-27T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061263",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Como 1907",
+   "startTime": "2025-12-27T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061251",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2025-12-27T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061257",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2025-12-27T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061261",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2025-12-28T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061249",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2025-12-28T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061265",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2025-12-28T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061267",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Inter Milano",
+   "startTime": "2025-12-28T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061255",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2025-12-29T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061287",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-01-02T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061285",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-01-03T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061273",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-01-03T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061281",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Pisa SC",
+   "startTime": "2026-01-03T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061277",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-01-03T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061269",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-01-03T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061275",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2026-01-04T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061283",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "US Cremonese",
+   "startTime": "2026-01-04T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061271",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-01-04T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061279",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-01-04T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061291",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-01-06T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061297",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-01-06T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061303",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-01-06T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061295",
+   "participant1Name": "US Lecce",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-01-06T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061305",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2026-01-06T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061289",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2026-01-07T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061299",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2026-01-07T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061293",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2026-01-07T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061301",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-01-07T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061307",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-01-07T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002364321163",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-01-08T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002364321165",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-01-08T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061327",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-01-10T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061341",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Pisa SC",
+   "startTime": "2026-01-10T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061339",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2026-01-10T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061325",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-01-10T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061337",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-01-11T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061329",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-01-11T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061343",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2026-01-11T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061333",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2026-01-11T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061331",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-01-12T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061335",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "US Cremonese",
+   "startTime": "2026-01-12T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002364321029",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-01-14T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002364321023",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-01-14T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002364321031",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-01-15T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002364320965",
+   "participant1Name": "Como 1907",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-01-15T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061359",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2026-01-16T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061363",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-01-17T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061355",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2026-01-17T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061347",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2026-01-17T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061357",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-01-18T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061345",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2026-01-18T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061361",
+   "participant1Name": "Torino FC",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-01-18T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061353",
+   "participant1Name": "AC Milan",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-01-18T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061349",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2026-01-19T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061351",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-01-19T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061373",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Pisa SC",
+   "startTime": "2026-01-23T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061367",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-01-24T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061369",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-01-24T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061377",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2026-01-24T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061381",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "US Cremonese",
+   "startTime": "2026-01-25T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061365",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-01-25T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061371",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-01-25T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061375",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2026-01-25T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061379",
+   "participant1Name": "AS Roma",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-01-25T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061383",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-01-26T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061393",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-01-30T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061399",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2026-01-31T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061395",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2026-01-31T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061387",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2026-01-31T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061401",
+   "participant1Name": "Torino FC",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-02-01T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061385",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-02-01T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061389",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2026-02-01T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061391",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-02-01T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061397",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2026-02-01T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061403",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-02-02T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002367806626",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-02-03T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061423",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "Pisa SC",
+   "startTime": "2026-02-06T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061411",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2026-02-07T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061409",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-02-07T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061407",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-02-08T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061415",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-02-08T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061417",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-02-08T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061421",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-02-08T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061413",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2026-02-08T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061405",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "US Cremonese",
+   "startTime": "2026-02-09T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061419",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-02-09T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061439",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-02-13T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061427",
+   "participant1Name": "Como 1907",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2026-02-14T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061433",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2026-02-14T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061431",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2026-02-14T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061443",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2026-02-15T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061429",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-02-15T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061437",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2026-02-15T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061441",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-02-15T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061435",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-02-15T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061425",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-02-16T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002368485418",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-02-18T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061463",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2026-02-20T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061455",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-02-21T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061457",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-02-21T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061449",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2026-02-21T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061453",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-02-22T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061445",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2026-02-22T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061459",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-02-22T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061461",
+   "participant1Name": "AS Roma",
+   "participant2Name": "US Cremonese",
+   "startTime": "2026-02-22T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061451",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Pisa SC",
+   "startTime": "2026-02-23T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061447",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-02-23T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061471",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-02-27T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061465",
+   "participant1Name": "Como 1907",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-02-28T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061483",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2026-02-28T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061469",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-02-28T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061467",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-03-01T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061477",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2026-03-01T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061479",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2026-03-01T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061475",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2026-03-01T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061473",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-03-02T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061481",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2026-03-02T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061503",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-03-06T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061489",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-03-07T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061485",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-03-07T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061495",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Pisa SC",
+   "startTime": "2026-03-07T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061499",
+   "participant1Name": "US Lecce",
+   "participant2Name": "US Cremonese",
+   "startTime": "2026-03-08T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061487",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2026-03-08T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061491",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-03-08T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061493",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-03-08T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061501",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-03-08T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061497",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2026-03-09T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061519",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-03-13T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061509",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2026-03-14T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061513",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-03-14T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061521",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2026-03-14T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061523",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-03-15T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061515",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-03-15T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061517",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-03-15T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061505",
+   "participant1Name": "Como 1907",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-03-15T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061511",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-03-15T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061507",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2026-03-16T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061529",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2026-03-20T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061535",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-03-20T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061541",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "US Cremonese",
+   "startTime": "2026-03-21T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061539",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-03-21T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061537",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2026-03-21T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061531",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Pisa SC",
+   "startTime": "2026-03-22T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061525",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2026-03-22T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061527",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2026-03-22T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061543",
+   "participant1Name": "AS Roma",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-03-22T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061533",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-03-22T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061559",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-04-04T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061563",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2026-04-04T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061551",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-04-04T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061545",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-04-05T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061557",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-04-05T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061547",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-04-05T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061561",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-04-06T10:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061553",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2026-04-06T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061549",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-04-06T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061555",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-04-06T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061581",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Pisa SC",
+   "startTime": "2026-04-10T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061569",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "US Cremonese",
+   "startTime": "2026-04-11T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061583",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2026-04-11T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061577",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-04-11T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061565",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2026-04-11T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061575",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2026-04-12T10:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061579",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2026-04-12T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061567",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-04-12T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061571",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-04-12T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061573",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2026-04-13T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061599",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-04-17T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061587",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-04-17T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061601",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-04-18T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061593",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2026-04-18T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061597",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2026-04-18T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061585",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-04-19T10:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061603",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-04-19T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061595",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-04-19T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061589",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-04-19T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061591",
+   "participant1Name": "US Lecce",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2026-04-20T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061617",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "US Cremonese",
+   "startTime": "2026-04-24T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061619",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Pisa SC",
+   "startTime": "2026-04-25T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061605",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-04-25T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061623",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-04-25T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061609",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2026-04-26T10:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061611",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-04-26T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061621",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-04-26T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061615",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2026-04-26T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061607",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2026-04-27T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061613",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-04-27T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061637",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-05-01T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061643",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-05-02T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061629",
+   "participant1Name": "Como 1907",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2026-05-02T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061625",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-05-02T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061627",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-05-03T10:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061641",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-05-03T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061635",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2026-05-03T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061633",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-05-03T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061631",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2026-05-04T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061639",
+   "participant1Name": "AS Roma",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2026-05-04T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061661",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2026-05-08T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061645",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-05-09T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061651",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-05-09T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061653",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2026-05-09T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061663",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-05-10T10:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061647",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "Pisa SC",
+   "startTime": "2026-05-10T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061649",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-05-10T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061659",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-05-10T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061655",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2026-05-10T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061657",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-05-11T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061669",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-05-17T10:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061671",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-05-17T10:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061675",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2026-05-17T10:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061677",
+   "participant1Name": "Pisa SC",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2026-05-17T10:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061679",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2026-05-17T10:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061673",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Hellas Verona",
+   "startTime": "2026-05-17T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061665",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-05-17T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061667",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-05-17T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061681",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-05-17T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061683",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "US Cremonese",
+   "startTime": "2026-05-17T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061689",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2026-05-22T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061685",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-05-23T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061691",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Pisa SC",
+   "startTime": "2026-05-23T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061699",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2026-05-24T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061697",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-05-24T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061687",
+   "participant1Name": "US Cremonese",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-05-24T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061693",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-05-24T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061695",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-05-24T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061703",
+   "participant1Name": "Hellas Verona",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-05-24T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002361061701",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2026-05-24T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371944898",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "AC Monza",
+   "startTime": "2026-08-22T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371944906",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-08-22T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371944896",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2026-08-22T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371944900",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-08-22T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371944894",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2026-08-23T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371944908",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-08-23T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371944890",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2026-08-23T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371944904",
+   "participant1Name": "Torino FC",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-08-23T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371944892",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2026-08-24T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371944902",
+   "participant1Name": "AS Roma",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2026-08-24T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945218",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Venezia FC",
+   "startTime": "2026-08-28T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945210",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2026-08-29T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945220",
+   "participant1Name": "AC Monza",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-08-29T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945224",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-08-29T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945212",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-08-29T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945222",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-08-30T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945208",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-08-30T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945214",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-08-30T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945216",
+   "participant1Name": "US Lecce",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-08-31T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945206",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-08-31T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945234",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-09-04T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945230",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-09-05T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945236",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2026-09-05T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945242",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2026-09-05T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945232",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "Venezia FC",
+   "startTime": "2026-09-06T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945240",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "AC Monza",
+   "startTime": "2026-09-06T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945226",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2026-09-06T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945238",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-09-06T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945228",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-09-07T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945244",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2026-09-07T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945264",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2026-09-11T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945250",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2026-09-12T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945254",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-09-12T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945246",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-09-12T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945256",
+   "participant1Name": "US Lecce",
+   "participant2Name": "AC Monza",
+   "startTime": "2026-09-13T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945258",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-09-13T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945260",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2026-09-13T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945248",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-09-14T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945262",
+   "participant1Name": "Torino FC",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-09-14T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945252",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-09-14T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945276",
+   "participant1Name": "AC Monza",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2026-09-18T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945266",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-09-19T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945282",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-09-19T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945280",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-09-19T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945284",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2026-09-19T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945268",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2026-09-20T10:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945270",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-09-20T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945278",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-09-20T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945272",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2026-09-20T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945274",
+   "participant1Name": "AC Milan",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-09-20T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945292",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2026-10-10T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945294",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-10-10T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945300",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2026-10-10T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945290",
+   "participant1Name": "Como 1907",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-10-11T10:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945296",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "AC Monza",
+   "startTime": "2026-10-11T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945298",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-10-11T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945302",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-10-11T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945288",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2026-10-11T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945286",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Venezia FC",
+   "startTime": "2026-10-12T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945304",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-10-12T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945310",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2026-10-16T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945324",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2026-10-17T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945306",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-10-17T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945320",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-10-17T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945322",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-10-18T10:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945308",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-10-18T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945314",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2026-10-18T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945312",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2026-10-18T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945316",
+   "participant1Name": "AC Monza",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-10-19T16:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945318",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-10-19T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945342",
+   "participant1Name": "Torino FC",
+   "participant2Name": "AC Monza",
+   "startTime": "2026-10-23T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945328",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-10-24T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945330",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2026-10-24T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945340",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-10-24T16:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945336",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-10-24T18:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945334",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2026-10-25T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945326",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2026-10-25T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945332",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Venezia FC",
+   "startTime": "2026-10-25T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945338",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2026-10-25T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945344",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-10-25T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945360",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2026-10-27T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945358",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-10-27T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945362",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-10-27T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945352",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-10-28T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945356",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-10-28T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945364",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-10-28T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945350",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2026-10-28T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945354",
+   "participant1Name": "AC Monza",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2026-10-28T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945348",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-10-29T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945346",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2026-10-29T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945368",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "AC Monza",
+   "startTime": "2026-10-31T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945384",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-10-31T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945380",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-10-31T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945370",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Venezia FC",
+   "startTime": "2026-11-01T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945372",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-11-01T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945376",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-11-01T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945378",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-11-01T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945374",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2026-11-01T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945382",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2026-11-02T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945366",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-11-02T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945404",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-11-06T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945386",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2026-11-07T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945402",
+   "participant1Name": "Torino FC",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-11-07T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945398",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-11-07T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945400",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2026-11-07T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945396",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2026-11-08T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945390",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-11-08T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945394",
+   "participant1Name": "AC Monza",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2026-11-08T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945392",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-11-08T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945388",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2026-11-08T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945410",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-11-21T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945414",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-11-21T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945422",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-11-21T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945420",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-11-21T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945412",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Venezia FC",
+   "startTime": "2026-11-22T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945408",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-11-22T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945424",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-11-22T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945416",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2026-11-22T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945406",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-11-22T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945418",
+   "participant1Name": "AC Monza",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2026-11-23T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945444",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-11-27T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945430",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-11-28T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945440",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2026-11-28T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945432",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-11-28T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945442",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2026-11-29T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945438",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2026-11-29T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945436",
+   "participant1Name": "AS Roma",
+   "participant2Name": "AC Monza",
+   "startTime": "2026-11-29T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945428",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2026-11-29T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945434",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2026-11-30T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945426",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-11-30T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945446",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-12-04T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945460",
+   "participant1Name": "AC Monza",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-12-05T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945450",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-12-05T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945462",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "US Lecce",
+   "startTime": "2026-12-05T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945452",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-12-06T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945456",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2026-12-06T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945454",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-12-06T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945458",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-12-06T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945464",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2026-12-07T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945448",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-12-07T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945486",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2026-12-11T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945468",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Venezia FC",
+   "startTime": "2026-12-12T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945480",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2026-12-12T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945470",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-12-12T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945478",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "AS Roma",
+   "startTime": "2026-12-13T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945472",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Torino FC",
+   "startTime": "2026-12-13T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945484",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2026-12-13T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945482",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "AC Milan",
+   "startTime": "2026-12-13T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945466",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2026-12-14T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945476",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "AC Monza",
+   "startTime": "2026-12-14T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945492",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2026-12-18T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945496",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Inter Milano",
+   "startTime": "2026-12-18T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945502",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2026-12-19T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945498",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Como 1907",
+   "startTime": "2026-12-19T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945500",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2026-12-19T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945490",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Bologna FC",
+   "startTime": "2026-12-20T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945504",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2026-12-20T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945506",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "AC Monza",
+   "startTime": "2026-12-20T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945494",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2026-12-20T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945488",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2026-12-20T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945510",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2027-01-02T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945514",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2027-01-02T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945524",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Venezia FC",
+   "startTime": "2027-01-02T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945522",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2027-01-02T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945518",
+   "participant1Name": "AC Monza",
+   "participant2Name": "AC Milan",
+   "startTime": "2027-01-02T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945516",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2027-01-03T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945512",
+   "participant1Name": "Como 1907",
+   "participant2Name": "US Lecce",
+   "startTime": "2027-01-03T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945526",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2027-01-03T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945520",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2027-01-03T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945508",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2027-01-03T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945532",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "AC Monza",
+   "startTime": "2027-01-05T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945546",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "AS Roma",
+   "startTime": "2027-01-05T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945540",
+   "participant1Name": "AC Milan",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2027-01-05T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945534",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Torino FC",
+   "startTime": "2027-01-06T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945530",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "Bologna FC",
+   "startTime": "2027-01-06T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945538",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2027-01-06T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945528",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Como 1907",
+   "startTime": "2027-01-06T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945536",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Inter Milano",
+   "startTime": "2027-01-06T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945544",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2027-01-07T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945542",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2027-01-07T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945558",
+   "participant1Name": "AC Monza",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2027-01-09T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945562",
+   "participant1Name": "AS Roma",
+   "participant2Name": "AC Milan",
+   "startTime": "2027-01-09T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945548",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2027-01-09T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945552",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2027-01-10T11:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945554",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "US Lecce",
+   "startTime": "2027-01-10T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945560",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Venezia FC",
+   "startTime": "2027-01-10T14:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945564",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2027-01-10T17:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945556",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2027-01-10T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945550",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2027-01-11T17:30:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945566",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2027-01-11T19:45:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945568",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "AS Roma",
+   "startTime": "2027-01-17T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945570",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Como 1907",
+   "startTime": "2027-01-17T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945572",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2027-01-17T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945574",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Bologna FC",
+   "startTime": "2027-01-17T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945576",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2027-01-17T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945578",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Torino FC",
+   "startTime": "2027-01-17T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945580",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2027-01-17T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945582",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Inter Milano",
+   "startTime": "2027-01-17T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945584",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "AC Monza",
+   "startTime": "2027-01-17T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945586",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2027-01-17T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945588",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2027-01-24T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945590",
+   "participant1Name": "Como 1907",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2027-01-24T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945592",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2027-01-24T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945594",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "AC Milan",
+   "startTime": "2027-01-24T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945596",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2027-01-24T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945598",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Venezia FC",
+   "startTime": "2027-01-24T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945600",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2027-01-24T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945602",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Torino FC",
+   "startTime": "2027-01-24T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945604",
+   "participant1Name": "AC Monza",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2027-01-24T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945606",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2027-01-24T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945608",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2027-01-31T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945610",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2027-01-31T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945612",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "US Lecce",
+   "startTime": "2027-01-31T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945614",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Venezia FC",
+   "startTime": "2027-01-31T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945616",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2027-01-31T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945618",
+   "participant1Name": "AC Monza",
+   "participant2Name": "AS Roma",
+   "startTime": "2027-01-31T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945620",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Inter Milano",
+   "startTime": "2027-01-31T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945622",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Como 1907",
+   "startTime": "2027-01-31T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945624",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2027-01-31T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945626",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Bologna FC",
+   "startTime": "2027-01-31T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945628",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2027-02-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945630",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "AC Milan",
+   "startTime": "2027-02-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945632",
+   "participant1Name": "Como 1907",
+   "participant2Name": "AC Monza",
+   "startTime": "2027-02-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945634",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2027-02-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945636",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2027-02-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945638",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2027-02-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945640",
+   "participant1Name": "US Lecce",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2027-02-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945642",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2027-02-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945644",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Torino FC",
+   "startTime": "2027-02-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945646",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2027-02-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945648",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Como 1907",
+   "startTime": "2027-02-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945650",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2027-02-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945652",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2027-02-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945654",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2027-02-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945656",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "AC Milan",
+   "startTime": "2027-02-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945658",
+   "participant1Name": "AC Monza",
+   "participant2Name": "US Lecce",
+   "startTime": "2027-02-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945660",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2027-02-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945662",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2027-02-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945664",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2027-02-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945666",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Venezia FC",
+   "startTime": "2027-02-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945668",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "AC Monza",
+   "startTime": "2027-02-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945670",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Torino FC",
+   "startTime": "2027-02-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945672",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Inter Milano",
+   "startTime": "2027-02-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945674",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Bologna FC",
+   "startTime": "2027-02-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945676",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2027-02-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945678",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2027-02-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945680",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2027-02-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945682",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "AS Roma",
+   "startTime": "2027-02-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945684",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2027-02-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945686",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2027-02-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945688",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "US Lecce",
+   "startTime": "2027-02-28T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945690",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2027-02-28T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945692",
+   "participant1Name": "Como 1907",
+   "participant2Name": "AC Milan",
+   "startTime": "2027-02-28T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945694",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2027-02-28T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945696",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2027-02-28T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945698",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2027-02-28T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945700",
+   "participant1Name": "AC Monza",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2027-02-28T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945702",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2027-02-28T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945704",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Venezia FC",
+   "startTime": "2027-02-28T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945706",
+   "participant1Name": "Torino FC",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2027-02-28T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945708",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Torino FC",
+   "startTime": "2027-03-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945710",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Venezia FC",
+   "startTime": "2027-03-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945712",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "AS Roma",
+   "startTime": "2027-03-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945714",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2027-03-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945716",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Como 1907",
+   "startTime": "2027-03-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945718",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2027-03-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945720",
+   "participant1Name": "AC Monza",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2027-03-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945722",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2027-03-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945724",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Bologna FC",
+   "startTime": "2027-03-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945726",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Inter Milano",
+   "startTime": "2027-03-07T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945728",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2027-03-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945730",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2027-03-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945732",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2027-03-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945734",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "AC Monza",
+   "startTime": "2027-03-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945736",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "AS Roma",
+   "startTime": "2027-03-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945738",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2027-03-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945740",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2027-03-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945742",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "US Lecce",
+   "startTime": "2027-03-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945744",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Inter Milano",
+   "startTime": "2027-03-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945746",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2027-03-14T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945748",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "AC Milan",
+   "startTime": "2027-03-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945750",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2027-03-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945752",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2027-03-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945754",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Como 1907",
+   "startTime": "2027-03-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945756",
+   "participant1Name": "AC Monza",
+   "participant2Name": "Bologna FC",
+   "startTime": "2027-03-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945758",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Venezia FC",
+   "startTime": "2027-03-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945760",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2027-03-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945762",
+   "participant1Name": "AS Roma",
+   "participant2Name": "US Lecce",
+   "startTime": "2027-03-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945764",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2027-03-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945766",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Torino FC",
+   "startTime": "2027-03-21T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945768",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2027-04-04T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945770",
+   "participant1Name": "Como 1907",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2027-04-04T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945772",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2027-04-04T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945774",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Inter Milano",
+   "startTime": "2027-04-04T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945776",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2027-04-04T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945778",
+   "participant1Name": "AC Milan",
+   "participant2Name": "AC Monza",
+   "startTime": "2027-04-04T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945780",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Bologna FC",
+   "startTime": "2027-04-04T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945782",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2027-04-04T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945784",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2027-04-04T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945786",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2027-04-04T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945788",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Venezia FC",
+   "startTime": "2027-04-11T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945790",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2027-04-11T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945792",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "AC Milan",
+   "startTime": "2027-04-11T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945794",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2027-04-11T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945796",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "AS Roma",
+   "startTime": "2027-04-11T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945798",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "US Lecce",
+   "startTime": "2027-04-11T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945800",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Torino FC",
+   "startTime": "2027-04-11T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945802",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2027-04-11T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945804",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Como 1907",
+   "startTime": "2027-04-11T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945806",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "AC Monza",
+   "startTime": "2027-04-11T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945808",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2027-04-18T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945810",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2027-04-18T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945812",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2027-04-18T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945814",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2027-04-18T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945816",
+   "participant1Name": "AC Milan",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2027-04-18T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945818",
+   "participant1Name": "AC Monza",
+   "participant2Name": "Inter Milano",
+   "startTime": "2027-04-18T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945820",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2027-04-18T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945822",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "US Lecce",
+   "startTime": "2027-04-18T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945824",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2027-04-18T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945826",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2027-04-18T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945828",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "AC Monza",
+   "startTime": "2027-04-25T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945830",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "AS Roma",
+   "startTime": "2027-04-25T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945832",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2027-04-25T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945834",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Bologna FC",
+   "startTime": "2027-04-25T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945836",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2027-04-25T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945838",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Como 1907",
+   "startTime": "2027-04-25T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945840",
+   "participant1Name": "US Lecce",
+   "participant2Name": "AC Milan",
+   "startTime": "2027-04-25T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945842",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2027-04-25T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945844",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2027-04-25T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945846",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "Torino FC",
+   "startTime": "2027-04-25T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945848",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2027-05-02T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945850",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2027-05-02T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945852",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Inter Milano",
+   "startTime": "2027-05-02T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945854",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2027-05-02T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945856",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2027-05-02T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945858",
+   "participant1Name": "AC Monza",
+   "participant2Name": "Venezia FC",
+   "startTime": "2027-05-02T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945860",
+   "participant1Name": "AS Roma",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2027-05-02T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945862",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2027-05-02T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945864",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2027-05-02T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945866",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2027-05-02T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945868",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "AS Roma",
+   "startTime": "2027-05-09T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945870",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2027-05-09T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945872",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2027-05-09T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945874",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "US Lecce",
+   "startTime": "2027-05-09T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945876",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2027-05-09T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945878",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "AC Monza",
+   "startTime": "2027-05-09T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945880",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "AC Milan",
+   "startTime": "2027-05-09T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945882",
+   "participant1Name": "Torino FC",
+   "participant2Name": "Bologna FC",
+   "startTime": "2027-05-09T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945884",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2027-05-09T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945886",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "Como 1907",
+   "startTime": "2027-05-09T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945888",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2027-05-16T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945890",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "Torino FC",
+   "startTime": "2027-05-16T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945892",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2027-05-16T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945894",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Inter Milano",
+   "startTime": "2027-05-16T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945896",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2027-05-16T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945898",
+   "participant1Name": "US Lecce",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2027-05-16T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945900",
+   "participant1Name": "AC Milan",
+   "participant2Name": "AS Roma",
+   "startTime": "2027-05-16T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945902",
+   "participant1Name": "AC Monza",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2027-05-16T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945904",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2027-05-16T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945906",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Venezia FC",
+   "startTime": "2027-05-16T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945908",
+   "participant1Name": "Atalanta BC",
+   "participant2Name": "US Lecce",
+   "startTime": "2027-05-23T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945910",
+   "participant1Name": "ACF Fiorentina",
+   "participant2Name": "AC Monza",
+   "startTime": "2027-05-23T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945912",
+   "participant1Name": "Frosinone Calcio",
+   "participant2Name": "Cagliari Calcio",
+   "startTime": "2027-05-23T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945914",
+   "participant1Name": "Genoa CFC",
+   "participant2Name": "Bologna FC",
+   "startTime": "2027-05-23T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945916",
+   "participant1Name": "Inter Milano",
+   "participant2Name": "Lazio Rome",
+   "startTime": "2027-05-23T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945918",
+   "participant1Name": "Parma Calcio",
+   "participant2Name": "Juventus Turin",
+   "startTime": "2027-05-23T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945920",
+   "participant1Name": "AS Roma",
+   "participant2Name": "Como 1907",
+   "startTime": "2027-05-23T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945922",
+   "participant1Name": "Torino FC",
+   "participant2Name": "SSC Napoli",
+   "startTime": "2027-05-23T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945924",
+   "participant1Name": "Udinese Calcio",
+   "participant2Name": "Sassuolo Calcio",
+   "startTime": "2027-05-23T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945926",
+   "participant1Name": "Venezia FC",
+   "participant2Name": "AC Milan",
+   "startTime": "2027-05-23T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945928",
+   "participant1Name": "Bologna FC",
+   "participant2Name": "Parma Calcio",
+   "startTime": "2027-05-30T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945930",
+   "participant1Name": "Cagliari Calcio",
+   "participant2Name": "AS Roma",
+   "startTime": "2027-05-30T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945932",
+   "participant1Name": "Como 1907",
+   "participant2Name": "Genoa CFC",
+   "startTime": "2027-05-30T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945934",
+   "participant1Name": "Juventus Turin",
+   "participant2Name": "Frosinone Calcio",
+   "startTime": "2027-05-30T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945936",
+   "participant1Name": "Lazio Rome",
+   "participant2Name": "ACF Fiorentina",
+   "startTime": "2027-05-30T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945938",
+   "participant1Name": "US Lecce",
+   "participant2Name": "Venezia FC",
+   "startTime": "2027-05-30T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945940",
+   "participant1Name": "AC Milan",
+   "participant2Name": "Udinese Calcio",
+   "startTime": "2027-05-30T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945942",
+   "participant1Name": "AC Monza",
+   "participant2Name": "Torino FC",
+   "startTime": "2027-05-30T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945944",
+   "participant1Name": "SSC Napoli",
+   "participant2Name": "Atalanta BC",
+   "startTime": "2027-05-30T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  },
+  {
+   "fixtureId": "id1000002371945946",
+   "participant1Name": "Sassuolo Calcio",
+   "participant2Name": "Inter Milano",
+   "startTime": "2027-05-30T13:00:00.000Z",
+   "tournamentId": "23",
+   "tournamentName": "Serie A"
+  }
+ ],
+ "markets": "salvati in state/oddspapi_markets.json"
+}
