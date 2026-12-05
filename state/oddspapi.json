@@ -28,11 +28,7 @@
   "sisal.it": null,
   "snai.it": "sisal.it"
  },
- "fatti": [
-  "id1000002371945446",
-  "id1000002371945450",
-  "id1000002371945460"
- ],
+ "fatti": [],
  "fixtures": [
   {
    "fixtureId": "id1000002361060637",

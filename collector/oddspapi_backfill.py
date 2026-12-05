@@ -59,10 +59,28 @@ def list_fixtures(st):
     return fx
 
 
+# Mercati della fase 1 (tempo regolamentare). Il risultato esatto e i mercati secondari
+# (corner, cartellini, tiri) sono esclusi per ora: moltiplicherebbero il volume per 4-5 volte.
+TIPI = {"1x2", "totals", "bothteamsscore", "doublechance", "spreads", "spreads-european"}
+_CAT = None
+def catalogo():
+    global _CAT
+    if _CAT is None:
+        _CAT = {}
+        for x in load_state("oddspapi_markets", []):
+            if x.get("period") == "fulltime" and not x.get("playerProp") and x.get("marketType") in TIPI:
+                _CAT[str(x["marketId"])] = (x["marketType"], x.get("handicap"),
+                                            {str(o["outcomeId"]): o["outcomeName"] for o in x.get("outcomes", [])})
+    return _CAT
+
+
 def parse(fx, payload, ts):
-    rows = []
+    rows, cat = [], catalogo()
     for slug, b in (payload.get("bookmakers") or {}).items():
         for mid, m in (b.get("markets") or {}).items():
+            if cat and str(mid) not in cat:
+                continue
+            mtype, line, onames = cat.get(str(mid), (mid, "", {}))
             for oid, o in (m.get("outcomes") or {}).items():
                 for pid, entries in (o.get("players") or {}).items():
                     if str(pid) != "0":
@@ -73,7 +91,8 @@ def parse(fx, payload, ts):
                             "campionato": fx.get("tournamentName") or fx["tournamentId"],
                             "data_ora_evento_utc": fx.get("startTime"),
                             "squadra_casa": fx.get("participant1Name"), "squadra_ospite": fx.get("participant2Name"),
-                            "bookmaker": slug, "mercato": mid, "selezione": oid, "quota": e.get("price"),
+                            "bookmaker": slug, "mercato": mtype, "periodo": "full_time", "linea": line,
+                            "selezione": onames.get(str(oid), oid), "quota": e.get("price"),
                             "limite_puntata": e.get("limit", ""), "attiva": int(bool(e.get("active"))),
                             "ts_fornitore_utc": e.get("createdAt"), "ts_rilevazione_utc": ts,
                             "tipo_dato": "REALE_ADM_STORICO" if slug.endswith(".it") else "REALE_RIFERIMENTO_ESTERO",

@@ -12,7 +12,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: scrittura-dati
+  group: scrittura-storico
   cancel-in-progress: false
 jobs:
   storico:

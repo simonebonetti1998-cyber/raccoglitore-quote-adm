@@ -78,5 +78,5 @@ def save_state(name, obj):
 def log_run(source, info):
     """Registro delle esecuzioni: serve a dimostrare che la raccolta e' davvero attiva."""
     os.makedirs(STATE, exist_ok=True)
-    with open(os.path.join(STATE, "registro_esecuzioni.csv"), "a") as f:
+    with open(os.path.join(STATE, f"registro_{source}.csv"), "a") as f:
         f.write(f'{now_utc()},{source},{json.dumps(info, ensure_ascii=False).replace(",", ";")}\n')

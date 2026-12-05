@@ -14,7 +14,7 @@ Raccolta automatica e gratuita delle quote dei bookmaker con concessione ADM per
    - `ODSS_API_KEY` = la chiave di odss-api.com
    - `ODDSPAPI_API_KEY` = la chiave di oddspapi.io
 3. Vai su **Actions**, apri "Storico quote ADM" e premi **Run workflow** (le date si possono lasciare come sono). Poi apri "Raccolta quote ADM" e premi **Run workflow** per una prima prova.
-4. Controlla il file `state/registro_esecuzioni.csv`: c'è una riga per ogni esecuzione. È la prova che la raccolta è attiva.
+4. Controlla il file `state/registro_odss.csv e state/registro_oddspapi.csv`: c'è una riga per ogni esecuzione. È la prova che la raccolta è attiva.
 
 ## Dove finiscono i dati
 

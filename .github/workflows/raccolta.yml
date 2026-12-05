@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: scrittura-dati
+  group: scrittura-odss
   cancel-in-progress: false
 jobs:
   raccolta:
