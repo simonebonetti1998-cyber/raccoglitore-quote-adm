@@ -15,7 +15,7 @@ BASE = "https://odss-api.com/api/v1"
 MOCK = os.environ.get("ODSS_MOCK") == "1"          # usa la sandbox pubblica per i test
 KEY = os.environ.get("ODSS_API_KEY", "")
 MARKETS = os.environ.get("ODSS_MARKETS", "1x2,ou,btts,ah,eh,dc")
-MAX_PAGES = int(os.environ.get("ODSS_MAX_PAGES", "12"))
+MAX_PAGES = int(os.environ.get("ODSS_MAX_PAGES", "16"))
 
 
 def parse(payload, ts):
