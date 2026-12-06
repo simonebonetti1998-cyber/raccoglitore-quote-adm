@@ -1,9 +1,7 @@
 {
- "after_in_sospeso": "azECcHJlbWF0Y2gBZjRjODgwMDI3ODIyMzI2YwFkYwEBbWF0Y2gBZnVsbF90aW1lAQ",
- "delta_token": "9af78e80.18724",
+ "delta_token": "9af78e80.21103",
  "mese": "2026-12",
- "richieste_mese": 41,
- "richieste_totali": 41,
- "since_in_sospeso": "",
- "ultima_esecuzione": "2026-12-06T04:15:32+00:00"
+ "richieste_mese": 42,
+ "richieste_totali": 42,
+ "ultima_esecuzione": "2026-12-06T07:30:23+00:00"
 }
