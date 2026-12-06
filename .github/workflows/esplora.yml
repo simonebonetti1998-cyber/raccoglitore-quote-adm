@@ -1,0 +1,29 @@
+name: Esplorazione storico tennis (OddsPapi, una tantum)
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: scrittura-storico
+  cancel-in-progress: false
+jobs:
+  esplora:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - name: Esplora
+        env:
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+        run: cd collector && python oddspapi_esplora.py
+      - name: Salva nel repository
+        if: always()
+        run: |
+          git config user.name "raccoglitore-quote"
+          git config user.email "actions@users.noreply.github.com"
+          git add state
+          git diff --cached --quiet || git commit -m "esplorazione tennis $(date -u +%FT%TZ)"
+          git pull --rebase && git push
