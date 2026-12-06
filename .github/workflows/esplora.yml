@@ -1,6 +1,8 @@
 name: Esplorazione storico tennis (OddsPapi, una tantum)
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      solo_mercati: { description: "1 = scarica solo il catalogo mercati del tennis", default: "" }
 permissions:
   contents: write
 concurrency:
@@ -18,6 +20,7 @@ jobs:
       - name: Esplora
         env:
           ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+          SOLO_MERCATI: ${{ github.event.inputs.solo_mercati }}
         run: cd collector && python oddspapi_esplora.py
       - name: Salva nel repository
         if: always()
