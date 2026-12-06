@@ -4,7 +4,7 @@ Raccolta automatica e gratuita delle quote dei bookmaker con concessione ADM per
 
 | Flusso | Fonte | Cosa raccoglie | Frequenza | Quota gratuita |
 |---|---|---|---|---|
-| `raccolta.yml` | odss-api | Quote **correnti** pre-match dei soli bookmaker ADM (`playable_it=true`): 1X2, O/U, GG/NG, handicap asiatico ed europeo, doppia chance. Dopo la prima sincronizzazione salva solo le **variazioni** di prezzo | ogni 3 ore | 500 richieste/mese (ne usa circa 240) |
+| `raccolta.yml` | odss-api | Quote **correnti** pre-match dei soli bookmaker ADM (`playable_it=true`): calcio (1X2, O/U, GG/NG, handicap asiatico ed europeo, doppia chance) e tennis (mercati della partita) | una volta al giorno, 17:17 | 500 richieste/mese: ogni raccolta completa ne usa ~15 (calcio ~13, tennis ~1-3), tetto prudente a 460 |
 | `storico.yml` | OddsPapi | **Storico** di ogni variazione di prezzo sulle partite già giocate, listini ADM indipendenti + Pinnacle come riferimento | ogni notte, finché non ha finito | lo storico non consuma quota; circa 5 richieste per l'avvio |
 
 ## Attivazione (una volta sola)
