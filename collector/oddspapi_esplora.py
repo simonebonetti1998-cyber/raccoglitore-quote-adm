@@ -24,7 +24,11 @@ def main():
     if not KEY:
         sys.exit("Manca ODDSPAPI_API_KEY")
     if os.environ.get("SOLO_MERCATI"):
-        save_state("oddspapi_markets_12", get("/markets", sportId=12)); print("catalogo mercati tennis salvato"); return
+        sid = os.environ["SOLO_MERCATI"] if os.environ["SOLO_MERCATI"] != "1" else "12"
+        save_state(f"oddspapi_markets_{sid}", get("/markets", sportId=int(sid)))
+        if sid != "12":
+            save_state(f"oddspapi_tornei_{sid}", get("/tournaments", sportId=int(sid)))
+        print("catalogo salvato per lo sport", sid); return
     out, req = {}, 0
     sports = items(get("/sports")); req += 1
     out["sport"] = [{k: s.get(k) for k in ["sportId", "sportName", "slug"]} for s in sports][:60]
