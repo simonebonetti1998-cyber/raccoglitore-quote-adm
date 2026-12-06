@@ -1,0 +1,36 @@
+name: Storico tennis Challenger (OddsPapi, riprende da dove si era fermato)
+on:
+  workflow_dispatch:
+    inputs:
+      minuti: { description: "Durata massima in minuti", default: "300" }
+      giorni: { description: "Quanti giorni indietro", default: "120" }
+  schedule:
+    - cron: "11 21 * * *"       # ogni sera alle 22:11 ora italiana
+permissions:
+  contents: write
+concurrency:
+  group: scrittura-storico
+  cancel-in-progress: false
+jobs:
+  tennis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - name: Recupera storico tennis
+        env:
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+          OP_MAX_MINUTES: ${{ github.event.inputs.minuti || '300' }}
+          OPT_GIORNI: ${{ github.event.inputs.giorni || '120' }}
+        run: cd collector && python oddspapi_tennis.py
+      - name: Salva nel repository
+        if: always()
+        run: |
+          git config user.name "raccoglitore-quote"
+          git config user.email "actions@users.noreply.github.com"
+          git add data state
+          git diff --cached --quiet || git commit -m "storico tennis $(date -u +%FT%TZ)"
+          git pull --rebase && git push
