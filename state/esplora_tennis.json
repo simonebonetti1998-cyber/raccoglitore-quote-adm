@@ -1,0 +1,525 @@
+{
+ "campi_fixture": [
+  "categoryName",
+  "categorySlug",
+  "externalProviders",
+  "fixtureId",
+  "hasOdds",
+  "participant1Abbr",
+  "participant1Id",
+  "participant1Name",
+  "participant1ShortName",
+  "participant2Abbr",
+  "participant2Id",
+  "participant2Name",
+  "participant2ShortName",
+  "seasonId",
+  "sportId",
+  "sportName",
+  "startTime",
+  "statusId",
+  "statusName",
+  "tournamentId",
+  "tournamentName",
+  "tournamentSlug",
+  "trueEndTime",
+  "trueStartTime",
+  "updatedAt"
+ ],
+ "eseguito": "2026-12-06T12:22:55.342799Z",
+ "esempi_tornei": [
+  "ATP Challenger Amersfoort, Netherlands",
+  "ATP Challenger Amersfoort, Netherlands Men Singles",
+  "ATP Challenger Amersfoort, Netherlands Men Doubles",
+  "ATP Challenger Charlottesville, USA",
+  "ATP Challenger Charlottesville, USA Men Doubles",
+  "ATP Challenger Charlottesville, USA Men Singles",
+  "ATP Challenger Noumea, New Caledonia",
+  "ATP Challenger Noumea, New Caledonia Men Singles",
+  "ATP Challenger Noumea, New Caledonia Men Doubles",
+  "ATP Challenger Sao Paulo, Brazil",
+  "ATP Challenger Sao Paulo, Brazil Men Singles",
+  "ATP Challenger Sao Paulo, Brazil Men Doubles",
+  "ATP Challenger Salinas, Ecuador",
+  "ATP Challenger Barletta, Italy",
+  "ATP Challenger Barletta, Italy Men Singles",
+  "ITF Leipzig",
+  "ITF Antalya",
+  "ITF Turkey",
+  "ITF Men Sunrise, USA",
+  "ITF Women Esperance, Australia",
+  "ITF Women Minsk, Belarus",
+  "ITF Women Asuncion, Paraguay",
+  "ITF Women Phoenix, USA",
+  "Quito, Ecuador (ITF)",
+  "ITF Women Concepcion, Chile"
+ ],
+ "partite_challenger_ultimi_10_giorni": 490,
+ "partite_ultimi_10_giorni": 2471,
+ "prove_storico": [
+  {
+   "inizio": "2026-11-26T00:30:00.000Z",
+   "listini": {
+    "admiralbet.it": {
+     "mercati": 20,
+     "prezzi": 1041
+    },
+    "bet365.it": {
+     "mercati": 74,
+     "prezzi": 6819
+    },
+    "eurobet.it": "assente",
+    "goldbet.it": {
+     "mercati": 22,
+     "prezzi": 553
+    },
+    "leovegas.it": {
+     "mercati": 4,
+     "prezzi": 2133
+    },
+    "netbet.it": {
+     "mercati": 39,
+     "prezzi": 522
+    },
+    "pinnacle": {
+     "mercati": 76,
+     "prezzi": 12444
+    },
+    "quigioco.it": "assente",
+    "sisal.it": {
+     "mercati": 8,
+     "prezzi": 251
+    }
+   },
+   "partita": "Kubler, Jason - Overbeck, Carl Emil",
+   "torneo": "ATP Challenger Playford City, Australia Men Singles"
+  },
+  {
+   "inizio": "2026-11-26T00:30:00.000Z",
+   "listini": {
+    "admiralbet.it": {
+     "mercati": 19,
+     "prezzi": 431
+    },
+    "bet365.it": {
+     "mercati": 79,
+     "prezzi": 7450
+    },
+    "eurobet.it": "assente",
+    "goldbet.it": {
+     "mercati": 19,
+     "prezzi": 256
+    },
+    "leovegas.it": {
+     "mercati": 4,
+     "prezzi": 1376
+    },
+    "netbet.it": {
+     "mercati": 40,
+     "prezzi": 783
+    },
+    "pinnacle": {
+     "mercati": 77,
+     "prezzi": 7985
+    },
+    "quigioco.it": {
+     "mercati": 16,
+     "prezzi": 307
+    },
+    "sisal.it": {
+     "mercati": 6,
+     "prezzi": 94
+    }
+   },
+   "partita": "Jasika, Omar - Tu, Li",
+   "torneo": "ATP Challenger Playford City, Australia Men Singles"
+  },
+  {
+   "inizio": "2026-11-26T02:00:00.000Z",
+   "listini": {
+    "admiralbet.it": {
+     "mercati": 19,
+     "prezzi": 277
+    },
+    "bet365.it": {
+     "mercati": 70,
+     "prezzi": 5383
+    },
+    "eurobet.it": "assente",
+    "goldbet.it": {
+     "mercati": 20,
+     "prezzi": 209
+    },
+    "leovegas.it": {
+     "mercati": 4,
+     "prezzi": 938
+    },
+    "netbet.it": {
+     "mercati": 40,
+     "prezzi": 575
+    },
+    "pinnacle": {
+     "mercati": 68,
+     "prezzi": 5040
+    },
+    "quigioco.it": {
+     "mercati": 16,
+     "prezzi": 255
+    },
+    "sisal.it": {
+     "mercati": 48,
+     "prezzi": 381
+    }
+   },
+   "partita": "Shimizu, Yuta - Staeheli, Luca",
+   "torneo": "ATP Challenger Yokohama, Japan Men Singles"
+  },
+  {
+   "inizio": "2026-11-26T02:00:00.000Z",
+   "listini": {
+    "admiralbet.it": {
+     "mercati": 18,
+     "prezzi": 459
+    },
+    "bet365.it": {
+     "mercati": 101,
+     "prezzi": 7692
+    },
+    "eurobet.it": "assente",
+    "goldbet.it": {
+     "mercati": 18,
+     "prezzi": 332
+    },
+    "leovegas.it": {
+     "mercati": 4,
+     "prezzi": 1267
+    },
+    "netbet.it": {
+     "mercati": 37,
+     "prezzi": 736
+    },
+    "pinnacle": {
+     "mercati": 94,
+     "prezzi": 7324
+    },
+    "quigioco.it": {
+     "mercati": 7,
+     "prezzi": 30
+    },
+    "sisal.it": {
+     "mercati": 49,
+     "prezzi": 380
+    }
+   },
+   "partita": "Isomura, Kokoro - Matsuoka, Hayato",
+   "torneo": "ATP Challenger Yokohama, Japan Men Singles"
+  }
+ ],
+ "richieste_a_quota_usate": 3,
+ "sport": [
+  {
+   "slug": "soccer",
+   "sportId": 10,
+   "sportName": "Soccer"
+  },
+  {
+   "slug": "basketball",
+   "sportId": 11,
+   "sportName": "Basketball"
+  },
+  {
+   "slug": "tennis",
+   "sportId": 12,
+   "sportName": "Tennis"
+  },
+  {
+   "slug": "baseball",
+   "sportId": 13,
+   "sportName": "Baseball"
+  },
+  {
+   "slug": "american-football",
+   "sportId": 14,
+   "sportName": "American Football"
+  },
+  {
+   "slug": "ice-hockey",
+   "sportId": 15,
+   "sportName": "Ice Hockey"
+  },
+  {
+   "slug": "esport-dota",
+   "sportId": 16,
+   "sportName": "ESport Dota"
+  },
+  {
+   "slug": "esport-counter-strike",
+   "sportId": 17,
+   "sportName": "ESport Counter-Strike"
+  },
+  {
+   "slug": "esport-league-of-legends",
+   "sportId": 18,
+   "sportName": "ESport League of Legends"
+  },
+  {
+   "slug": "darts",
+   "sportId": 19,
+   "sportName": "Darts"
+  },
+  {
+   "slug": "mma",
+   "sportId": 20,
+   "sportName": "MMA"
+  },
+  {
+   "slug": "boxing",
+   "sportId": 21,
+   "sportName": "Boxing"
+  },
+  {
+   "slug": "handball",
+   "sportId": 22,
+   "sportName": "Handball"
+  },
+  {
+   "slug": "volleyball",
+   "sportId": 23,
+   "sportName": "Volleyball"
+  },
+  {
+   "slug": "snooker",
+   "sportId": 24,
+   "sportName": "Snooker"
+  },
+  {
+   "slug": "table-tennis",
+   "sportId": 25,
+   "sportName": "Table Tennis"
+  },
+  {
+   "slug": "rugby",
+   "sportId": 26,
+   "sportName": "Rugby"
+  },
+  {
+   "slug": "cricket",
+   "sportId": 27,
+   "sportName": "Cricket"
+  },
+  {
+   "slug": "waterpolo",
+   "sportId": 28,
+   "sportName": "Waterpolo"
+  },
+  {
+   "slug": "futsal",
+   "sportId": 29,
+   "sportName": "Futsal"
+  },
+  {
+   "slug": "beach-volley",
+   "sportId": 30,
+   "sportName": "Beach Volley"
+  },
+  {
+   "slug": "aussie-rules",
+   "sportId": 31,
+   "sportName": "Aussie Rules"
+  },
+  {
+   "slug": "field-hockey",
+   "sportId": 32,
+   "sportName": "Field hockey"
+  },
+  {
+   "slug": "floorball",
+   "sportId": 33,
+   "sportName": "Floorball"
+  },
+  {
+   "slug": "squash",
+   "sportId": 34,
+   "sportName": "Squash"
+  },
+  {
+   "slug": "basketball-3x3",
+   "sportId": 35,
+   "sportName": "Basketball 3x3"
+  },
+  {
+   "slug": "beach-soccer",
+   "sportId": 36,
+   "sportName": "Beach Soccer"
+  },
+  {
+   "slug": "pesapallo",
+   "sportId": 37,
+   "sportName": "Pesapallo"
+  },
+  {
+   "slug": "lacrosse",
+   "sportId": 38,
+   "sportName": "Lacrosse"
+  },
+  {
+   "slug": "curling",
+   "sportId": 39,
+   "sportName": "Curling"
+  },
+  {
+   "slug": "padel",
+   "sportId": 40,
+   "sportName": "Padel"
+  },
+  {
+   "slug": "bandy",
+   "sportId": 41,
+   "sportName": "Bandy"
+  },
+  {
+   "slug": "kabaddi",
+   "sportId": 42,
+   "sportName": "Kabaddi"
+  },
+  {
+   "slug": "rink-hockey",
+   "sportId": 43,
+   "sportName": "Rink Hockey"
+  },
+  {
+   "slug": "soccer-specials",
+   "sportId": 44,
+   "sportName": "Soccer Specials"
+  },
+  {
+   "slug": "gaelic-football",
+   "sportId": 45,
+   "sportName": "Gaelic Football"
+  },
+  {
+   "slug": "netball",
+   "sportId": 46,
+   "sportName": "Netball"
+  },
+  {
+   "slug": "beach-handball",
+   "sportId": 47,
+   "sportName": "Beach Handball"
+  },
+  {
+   "slug": "athletics",
+   "sportId": 48,
+   "sportName": "Athletics"
+  },
+  {
+   "slug": "badminton",
+   "sportId": 49,
+   "sportName": "Badminton"
+  },
+  {
+   "slug": "bowls",
+   "sportId": 50,
+   "sportName": "Bowls"
+  },
+  {
+   "slug": "cross-country",
+   "sportId": 51,
+   "sportName": "Cross-Country"
+  },
+  {
+   "slug": "gaelic-hurling",
+   "sportId": 52,
+   "sportName": "Gaelic Hurling"
+  },
+  {
+   "slug": "softball",
+   "sportId": 53,
+   "sportName": "Softball"
+  },
+  {
+   "slug": "esoccer",
+   "sportId": 54,
+   "sportName": "eSoccer"
+  },
+  {
+   "slug": "ebasketball",
+   "sportId": 55,
+   "sportName": "eBasketball"
+  },
+  {
+   "slug": "esport-call-of-duty",
+   "sportId": 56,
+   "sportName": "ESport Call of Duty"
+  },
+  {
+   "slug": "esport-overwatch",
+   "sportId": 57,
+   "sportName": "ESport Overwatch"
+  },
+  {
+   "slug": "esport-rainbow-six",
+   "sportId": 58,
+   "sportName": "ESport Rainbow Six"
+  },
+  {
+   "slug": "esport-rocket-league",
+   "sportId": 59,
+   "sportName": "ESport Rocket League"
+  },
+  {
+   "slug": "esport-starcraft",
+   "sportId": 60,
+   "sportName": "ESport StarCraft"
+  },
+  {
+   "slug": "esport-valorant",
+   "sportId": 61,
+   "sportName": "ESport Valorant"
+  },
+  {
+   "slug": "esport-arena-of-valor",
+   "sportId": 62,
+   "sportName": "ESport Arena of Valor"
+  },
+  {
+   "slug": "esport-king-of-glory",
+   "sportId": 63,
+   "sportName": "ESport King of Glory"
+  },
+  {
+   "slug": "judo",
+   "sportId": 64,
+   "sportName": "Judo"
+  },
+  {
+   "slug": "esport-honor-of-kings",
+   "sportId": 65,
+   "sportName": "ESport Honor of Kings"
+  },
+  {
+   "slug": "speedway",
+   "sportId": 66,
+   "sportName": "Speedway"
+  },
+  {
+   "slug": "golf",
+   "sportId": 67,
+   "sportName": "Golf"
+  },
+  {
+   "slug": "cycling",
+   "sportId": 68,
+   "sportName": "Cycling"
+  },
+  {
+   "slug": "politics",
+   "sportId": 69,
+   "sportName": "Politics"
+  }
+ ],
+ "tennis_sportId": 12,
+ "tornei_challenger": 1306,
+ "tornei_itf": 6389,
+ "tornei_totali": 11510
+}
