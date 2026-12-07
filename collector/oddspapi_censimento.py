@@ -17,7 +17,7 @@ KEY = os.environ.get("ODDSPAPI_API_KEY", "")
 MAX_MIN = float(os.environ.get("OP_MAX_MINUTES", "300"))
 GRUPPI = [["pinnacle", "sisal.it", "goldbet.it"], ["admiralbet.it", "netbet.it", "leovegas.it"],
           ["eurobet.it", "quigioco.it", "bet365.it"]]
-COLS = ["partita", "inizio", "casa", "ospite", "torneo", "bookmaker", "market_id", "tipo", "periodo", "linea", "esito",
+COLS = ["partita", "inizio", "casa", "ospite", "torneo", "bookmaker", "market_id", "tipo", "periodo", "linea", "esito", "giocatore",
         "quota_24h", "quota_3h", "quota_chiusura", "n_variazioni"]
 
 
@@ -38,6 +38,8 @@ def main():
     if not KEY:
         sys.exit("Manca ODDSPAPI_API_KEY")
     t0 = time.time()
+    global PROPS
+    PROPS = os.environ.get("CS_PROPS", "0")
     SPORT = os.environ.get("CS_SPORT_ID", "10"); NOME = os.environ.get("CS_NOME", "seriea")
     cat = {}
     for x in load_state("oddspapi_markets" + ("" if SPORT == "10" else f"_{SPORT}"), []):
@@ -79,15 +81,21 @@ def main():
             for slug, b in ((p or {}).get("bookmakers") or {}).items():
                 for mid, m in (b.get("markets") or {}).items():
                     tipo, per, line, onames, prop = cat.get(str(mid), (str(mid), "", "", {}, False))
-                    if prop:
-                        continue                       # scommesse sui giocatori: escluse per volume
+                    if prop and PROPS == "0":
+                        continue                       # scommesse sui giocatori: escluse salvo CS_PROPS
+                    if not prop and PROPS == "solo":
+                        continue
                     for oid, o in (m.get("outcomes") or {}).items():
-                        entries = [e for e in (o.get("players") or {}).get("0", []) if e.get("createdAt")]
+                      for pid, pl in (o.get("players") or {}).items():
+                        if not prop and pid != "0":
+                            continue
+                        entries = [e for e in (pl or []) if isinstance(e, dict) and e.get("createdAt")]
                         if not entries:
                             continue
+                        gioc = "" if pid == "0" else str(entries[-1].get("playerName") or entries[-1].get("participantName") or pid)
                         rows.append({"partita": fid, "inizio": f["startTime"], "casa": f.get("participant1Name"),
                                      "ospite": f.get("participant2Name"), "torneo": f.get("tournamentName", ""), "bookmaker": slug, "market_id": mid,
-                                     "tipo": tipo, "periodo": per, "linea": line, "esito": onames.get(str(oid), oid),
+                                     "tipo": tipo, "periodo": per, "linea": line, "esito": onames.get(str(oid), oid), "giocatore": gioc,
                                      "quota_24h": ultima(entries, t24), "quota_3h": ultima(entries, t3),
                                      "quota_chiusura": ultima(entries, kick), "n_variazioni": len(entries)})
             time.sleep(5.2)

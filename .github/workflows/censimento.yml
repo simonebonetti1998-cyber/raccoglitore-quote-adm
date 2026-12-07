@@ -6,6 +6,7 @@ on:
       tornei: { description: "id tornei separati da virgola (solo se non Serie A calcio)", default: "" }
       nome: { description: "nome del censimento", default: "seriea" }
       giorni: { description: "giorni indietro", default: "120" }
+      props: { description: "scommesse sui giocatori: 0 no, 1 anche, solo solo quelle", default: "0" }
 permissions:
   contents: write
 concurrency:
@@ -28,6 +29,7 @@ jobs:
           CS_TORNEI: ${{ github.event.inputs.tornei }}
           CS_NOME: ${{ github.event.inputs.nome || 'seriea' }}
           CS_GIORNI: ${{ github.event.inputs.giorni || '120' }}
+          CS_PROPS: ${{ github.event.inputs.props || '0' }}
         run: cd collector && python oddspapi_censimento.py
       - name: Salva nel repository
         if: always()
