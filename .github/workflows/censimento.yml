@@ -1,6 +1,11 @@
-name: Censimento di tutti i mercati Serie A (OddsPapi)
+name: Censimento di tutti i mercati (OddsPapi)
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      sport: { description: "sportId OddsPapi (10 calcio, 11 basket)", default: "10" }
+      tornei: { description: "id tornei separati da virgola (solo se non Serie A calcio)", default: "" }
+      nome: { description: "nome del censimento", default: "seriea" }
+      giorni: { description: "giorni indietro", default: "120" }
 permissions:
   contents: write
 concurrency:
@@ -19,6 +24,10 @@ jobs:
         env:
           ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
           OP_MAX_MINUTES: "300"
+          CS_SPORT_ID: ${{ github.event.inputs.sport || '10' }}
+          CS_TORNEI: ${{ github.event.inputs.tornei }}
+          CS_NOME: ${{ github.event.inputs.nome || 'seriea' }}
+          CS_GIORNI: ${{ github.event.inputs.giorni || '120' }}
         run: cd collector && python oddspapi_censimento.py
       - name: Salva nel repository
         if: always()
