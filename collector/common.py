@@ -45,7 +45,7 @@ def http_get(url, params=None, headers=None, max_tries=6, timeout=60):
     raise RuntimeError(f"Troppi tentativi falliti su {url}")
 
 
-def write_rows(source, rows):
+def write_rows(source, rows, columns=None):
     """Scrive un nuovo file compresso con le righe; ritorna il percorso (o None se vuoto)."""
     if not rows:
         return None
@@ -53,11 +53,12 @@ def write_rows(source, rows):
     folder = os.path.join(DATA, source, t.strftime("%Y"), t.strftime("%m"), t.strftime("%d"))
     os.makedirs(folder, exist_ok=True)
     path = os.path.join(folder, t.strftime("%H%M%S") + ".csv.gz")
+    cols = columns or COLUMNS
     with gzip.open(path, "wt", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=COLUMNS, extrasaction="ignore")
+        w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
         w.writeheader()
         for r in rows:
-            w.writerow({c: r.get(c, "") for c in COLUMNS})
+            w.writerow({c: r.get(c, "") for c in cols})
     return path
 
 
