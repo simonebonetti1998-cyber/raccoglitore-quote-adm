@@ -33,16 +33,13 @@ def main():
                         ids.add(r["giocatore"])
         ids = sorted(ids); out = {}
         sid = int(os.environ.get("GIOCATORI_SPORT", "11"))
-        for i in range(0, len(ids), 50):
-            try:
-                res = get("/players", sportId=sid, playerIds=",".join(ids[i:i + 50]))
-            except Exception as e:
-                out["_errore"] = str(e); break
-            if i == 0:
-                out["_esempio_risposta"] = str(res)[:400]
-            for x in items(res):
-                out[str(x.get("playerId"))] = x.get("playerName")
-            time.sleep(1.2)
+        res = get("/players", sportId=sid)
+        tutti = {}
+        for pid_team, v in (res.get("participants") or {}).items():
+            for x in v.get("players", []):
+                tutti[str(x.get("playerId"))] = [x.get("playerName"), pid_team]
+        out = {k: tutti[k] for k in ids if k in tutti}
+        out["_catalogo"] = len(tutti); out["_cercati"] = len(ids)
         save_state("oddspapi_giocatori", out); print("giocatori", len(out), "su", len(ids)); return
     if os.environ.get("SOLO_MERCATI"):
         sid = os.environ["SOLO_MERCATI"] if os.environ["SOLO_MERCATI"] != "1" else "12"
