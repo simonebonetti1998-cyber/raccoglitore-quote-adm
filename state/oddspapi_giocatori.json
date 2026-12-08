@@ -1,0 +1,3 @@
+{
+ "_errore": "HTTP 400 su https://api.oddspapi.io/v4/players: {\"error\":{\"message\":\"Missing sportId parameter.\",\"code\":\"MISSING_PARAMETER\",\"details\":\"Please provide a valid sportId parameter (ex.: 1).\"}}"
+}
