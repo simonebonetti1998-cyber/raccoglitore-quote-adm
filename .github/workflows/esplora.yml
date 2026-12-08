@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       solo_mercati: { description: "1 = scarica solo il catalogo mercati del tennis", default: "" }
+      giocatori: { description: "cartella in data/ da cui prendere gli ID giocatori per i nomi", default: "" }
 permissions:
   contents: write
 concurrency:
@@ -21,6 +22,7 @@ jobs:
         env:
           ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
           SOLO_MERCATI: ${{ github.event.inputs.solo_mercati }}
+          GIOCATORI: ${{ github.event.inputs.giocatori }}
         run: cd collector && python oddspapi_esplora.py
       - name: Salva nel repository
         if: always()

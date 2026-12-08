@@ -23,6 +23,24 @@ def items(x):
 def main():
     if not KEY:
         sys.exit("Manca ODDSPAPI_API_KEY")
+    if os.environ.get("GIOCATORI"):
+        import glob, csv, gzip
+        ids = set()
+        for f in glob.glob(f"../data/{os.environ['GIOCATORI']}/**/*.csv.gz", recursive=True):
+            with gzip.open(f, "rt") as fh:
+                for r in csv.DictReader(fh):
+                    if r.get("giocatore"):
+                        ids.add(r["giocatore"])
+        ids = sorted(ids); out = {}
+        for i in range(0, len(ids), 50):
+            try:
+                res = get("/players", playerIds=",".join(ids[i:i + 50]))
+            except Exception as e:
+                out["_errore"] = str(e); break
+            for x in items(res) if not isinstance(res, dict) or "playerId" not in res else [res]:
+                out[str(x.get("playerId"))] = x.get("playerName")
+            time.sleep(1.2)
+        save_state("oddspapi_giocatori", out); print("giocatori", len(out), "su", len(ids)); return
     if os.environ.get("SOLO_MERCATI"):
         sid = os.environ["SOLO_MERCATI"] if os.environ["SOLO_MERCATI"] != "1" else "12"
         save_state(f"oddspapi_markets_{sid}", get("/markets", sportId=int(sid)))
