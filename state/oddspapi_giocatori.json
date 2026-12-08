@@ -1,3 +1,1200 @@
 {
- "_esempio_risposta": "{'participants': {'86828': {'players': [{'playerId': 2078571, 'playerName': 'Collier, Noah'}, {'playerId': 2218374, 'playerName': 'Moss, Trey'}, {'playerId': 2445857, 'playerName': 'Brewer, Jerome'}, {'playerId': 2640407, 'playerName': 'Zanki, Vice'}, {'playerId': 2648327, 'playerName': 'Nkoy-Eale, Francois'}, {'playerId': 2678833, 'playerName': 'Beatty, Bowyn'}, {'playerId': 2678881, 'playerName'"
+ "1070982": [
+  "VanVleet, Fred",
+  "3412"
+ ],
+ "1070990": [
+  "Siakam, Pascal",
+  "3419"
+ ],
+ "1070998": [
+  "Niang, Georges",
+  "3428"
+ ],
+ "1075216": [
+  "Jones Jr., Derrick",
+  "3425"
+ ],
+ "1121879": [
+  "Monk, Malik",
+  "3413"
+ ],
+ "1121881": [
+  "Fox, De'Aaron",
+  "3429"
+ ],
+ "1123905": [
+  "Anunoby, OG",
+  "3421"
+ ],
+ "1124727": [
+  "Adebayo, Bam",
+  "3435"
+ ],
+ "1124733": [
+  "Allen, Jarrett",
+  "3432"
+ ],
+ "1126375": [
+  "Kennard, Luke",
+  "3416"
+ ],
+ "1141194": [
+  "Collins, Zach",
+  "3409"
+ ],
+ "1141196": [
+  "Tatum, Jayson",
+  "3422"
+ ],
+ "1141198": [
+  "Collins, John",
+  "3424"
+ ],
+ "1141362": [
+  "Mitchell, Donovan",
+  "3432"
+ ],
+ "1142550": [
+  "White, Derrick",
+  "3422"
+ ],
+ "1142554": [
+  "Kornet, Luke",
+  "3429"
+ ],
+ "1142566": [
+  "Hartenstein, Isaiah",
+  "3418"
+ ],
+ "1142582": [
+  "Kuzma, Kyle",
+  "3410"
+ ],
+ "1142606": [
+  "Hart, Josh",
+  "3421"
+ ],
+ "1158306": [
+  "Bridges, Miles",
+  "3416"
+ ],
+ "1159256": [
+  "Landale, Jock",
+  "3423"
+ ],
+ "1159266": [
+  "Brunson, Jalen",
+  "3421"
+ ],
+ "1161064": [
+  "Okogie, Josh",
+  "3434"
+ ],
+ "1166892": [
+  "Martin, Caleb",
+  "3411"
+ ],
+ "1167498": [
+  "Jerome, Ty",
+  "3415"
+ ],
+ "1167898": [
+  "Thybulle, Matisse",
+  "3427"
+ ],
+ "1168380": [
+  "Pritchard, Payton",
+  "3422"
+ ],
+ "1168552": [
+  "Bane, Desmond",
+  "3437"
+ ],
+ "1168578": [
+  "Reaves, Austin",
+  "3427"
+ ],
+ "1169096": [
+  "Hauser, Sam",
+  "3422"
+ ],
+ "1169328": [
+  "Merrill, Sam",
+  "3432"
+ ],
+ "1170310": [
+  "Hachimura, Rui",
+  "3425"
+ ],
+ "1171084": [
+  "Melton, De'Anthony",
+  "3428"
+ ],
+ "1171432": [
+  "Brooks, Dillon",
+  "3416"
+ ],
+ "1172484": [
+  "Shamet, Landry",
+  "3421"
+ ],
+ "1176834": [
+  "Bridges, Mikal",
+  "3421"
+ ],
+ "1177150": [
+  "Wagner, Moritz",
+  "3436"
+ ],
+ "1178448": [
+  "Hunter, De'Andre",
+  "3413"
+ ],
+ "1179162": [
+  "Williams, Grant",
+  "3430"
+ ],
+ "1239222": [
+  "Caruso, Alex",
+  "3418"
+ ],
+ "1279058": [
+  "Garza, Luka",
+  "3422"
+ ],
+ "1286466": [
+  "Gafford, Daniel",
+  "3411"
+ ],
+ "1296148": [
+  "Sexton, Collin",
+  "3427"
+ ],
+ "1296160": [
+  "Jones, Herbert",
+  "5539"
+ ],
+ "1296164": [
+  "Mitchell, Davion",
+  "3435"
+ ],
+ "1296680": [
+  "Ayton, Deandre",
+  "3431"
+ ],
+ "1300846": [
+  "Young, Trae",
+  "3431"
+ ],
+ "1304564": [
+  "Carter Jr., Wendell",
+  "3437"
+ ],
+ "1304668": [
+  "Alvarado, Jose",
+  "3421"
+ ],
+ "1307666": [
+  "Claxton, Nic",
+  "3409"
+ ],
+ "1307702": [
+  "Gilgeous-Alexander, Shai",
+  "22380"
+ ],
+ "1307708": [
+  "Porter Jr., Michael",
+  "3436"
+ ],
+ "1307734": [
+  "Washington Jr., P.J.",
+  "3411"
+ ],
+ "1307780": [
+  "Alexander-Walker, Nickeil",
+  "3423"
+ ],
+ "1315468": [
+  "Goodwin, Jordan",
+  "3416"
+ ],
+ "1315510": [
+  "Toppin, Obi",
+  "3419"
+ ],
+ "1316820": [
+  "Poole, Jordan",
+  "5539"
+ ],
+ "1317896": [
+  "Mamukelashvili, Sandro",
+  "3427"
+ ],
+ "1317924": [
+  "Cain, Jamal",
+  "3437"
+ ],
+ "1317932": [
+  "Gillespie, Collin",
+  "3416"
+ ],
+ "1317962": [
+  "Reed, Paul",
+  "3424"
+ ],
+ "1427411": [
+  "Bamba, Mo",
+  "3434"
+ ],
+ "1433761": [
+  "Williams III, Robert",
+  "3414"
+ ],
+ "1478984": [
+  "Robinson, Mitchell",
+  "3422"
+ ],
+ "1479148": [
+  "Simons, Anfernee",
+  "3420"
+ ],
+ "1491400": [
+  "Johnson, Keldon",
+  "3429"
+ ],
+ "1491406": [
+  "Jones, Tre",
+  "3409"
+ ],
+ "1491410": [
+  "Herro, Tyler",
+  "3410"
+ ],
+ "1491414": [
+  "Quickley, Immanuel",
+  "3433"
+ ],
+ "1491436": [
+  "Grimes, Quentin",
+  "3427"
+ ],
+ "1491934": [
+  "Dosunmu, Ayo",
+  "3426"
+ ],
+ "1491980": [
+  "Smith, Jalen",
+  "3409"
+ ],
+ "1491986": [
+  "Wiggins, Aaron",
+  "3423"
+ ],
+ "1493497": [
+  "Haliburton, Tyrese",
+  "3419"
+ ],
+ "1497615": [
+  "Allen, Grayson",
+  "3430"
+ ],
+ "1497623": [
+  "Bitadze, Goga",
+  "3437"
+ ],
+ "1497645": [
+  "Carter, Jevon",
+  "3437"
+ ],
+ "1499267": [
+  "Huerter, Kevin",
+  "3424"
+ ],
+ "1499297": [
+  "Mykhailiuk, Svi",
+  "3434"
+ ],
+ "1499593": [
+  "Williams, Kenrich",
+  "3418"
+ ],
+ "1499595": [
+  "Trent Jr., Gary",
+  "3410"
+ ],
+ "1512651": [
+  "Robinson, Duncan",
+  "3424"
+ ],
+ "1582800": [
+  "White, Coby",
+  "3430"
+ ],
+ "1586536": [
+  "Dort, Luguentz",
+  "3423"
+ ],
+ "1592124": [
+  "Joe, Isaiah",
+  "3424"
+ ],
+ "1592278": [
+  "Nembhard, Andrew",
+  "3419"
+ ],
+ "1593872": [
+  "Nesmith, Aaron",
+  "3419"
+ ],
+ "1593878": [
+  "Garland, Darius",
+  "3425"
+ ],
+ "1593946": [
+  "Bey, Saddiq",
+  "5539"
+ ],
+ "1595382": [
+  "Bassey, Charles",
+  "3428"
+ ],
+ "1596754": [
+  "Queta, Neemias",
+  "3422"
+ ],
+ "1604398": [
+  "Wagner, Franz",
+  "6249"
+ ],
+ "1605464": [
+  "Green, Javonte",
+  "3424"
+ ],
+ "1613688": [
+  "Avdija, Deni",
+  "7967"
+ ],
+ "1620146": [
+  "Vassell, Devin",
+  "3429"
+ ],
+ "1770162": [
+  "Johnson, Cameron",
+  "3417"
+ ],
+ "1770164": [
+  "Williamson, Zion",
+  "5539"
+ ],
+ "1770166": [
+  "Morant, Ja",
+  "3414"
+ ],
+ "1770174": [
+  "Hayes, Jaxson",
+  "3434"
+ ],
+ "1793966": [
+  "Braun, Christian",
+  "3417"
+ ],
+ "1794190": [
+  "McBride, Miles",
+  "3421"
+ ],
+ "1794430": [
+  "Laravia, Jake",
+  "3427"
+ ],
+ "1795024": [
+  "Watford, Trendon",
+  "5539"
+ ],
+ "1795110": [
+  "Scheierman, Baylor",
+  "3422"
+ ],
+ "1795454": [
+  "Wade, Dean",
+  "3420"
+ ],
+ "1795506": [
+  "Champagnie, Julian",
+  "3429"
+ ],
+ "1796560": [
+  "Reid, Naz",
+  "3430"
+ ],
+ "1797198": [
+  "Williams, Patrick",
+  "3409"
+ ],
+ "1830344": [
+  "Wiseman, James",
+  "3421"
+ ],
+ "1830348": [
+  "Achiuwa, Precious",
+  "3413"
+ ],
+ "1837404": [
+  "Stewart, Isaiah",
+  "3415"
+ ],
+ "1837406": [
+  "McDaniels, Jaden",
+  "3426"
+ ],
+ "1853516": [
+  "Strus, Max",
+  "3425"
+ ],
+ "1875284": [
+  "Shannon Jr., Terrence",
+  "3426"
+ ],
+ "1875466": [
+  "Ball, LaMelo",
+  "3426"
+ ],
+ "1876026": [
+  "Matkovic, Karlo",
+  "5539"
+ ],
+ "1876124": [
+  "Camara, Toumani",
+  "3414"
+ ],
+ "1876228": [
+  "Aldama, Santi",
+  "3411"
+ ],
+ "1876276": [
+  "Jaquez Jr., Jaime",
+  "3410"
+ ],
+ "1876310": [
+  "Spencer, Cam",
+  "3415"
+ ],
+ "1876374": [
+  "Jones, Spencer",
+  "3417"
+ ],
+ "1880108": [
+  "Okongwu, Onyeka",
+  "3423"
+ ],
+ "1882742": [
+  "Okoro, Isaac",
+  "3409"
+ ],
+ "1886632": [
+  "Sengun, Alperen",
+  "6253"
+ ],
+ "1888492": [
+  "Battle, Jamison",
+  "3433"
+ ],
+ "1889616": [
+  "Maxey, Tyrese",
+  "3420"
+ ],
+ "1941074": [
+  "Wembanyama, Victor",
+  "3429"
+ ],
+ "1943544": [
+  "Green, Josh",
+  "3434"
+ ],
+ "1951972": [
+  "Jackson, Quenton",
+  "3419"
+ ],
+ "1973423": [
+  "Jenkins, Daniss",
+  "3424"
+ ],
+ "1975101": [
+  "Bona, Adem",
+  "6253"
+ ],
+ "2068601": [
+  "Peavy, Micah",
+  "3418"
+ ],
+ "2068637": [
+  "Cunningham, Cade",
+  "3424"
+ ],
+ "2075359": [
+  "Ighodaro, Oso",
+  "3416"
+ ],
+ "2075373": [
+  "Kalkbrenner, Ryan",
+  "3430"
+ ],
+ "2077149": [
+  "Edey, Zach",
+  "3415"
+ ],
+ "2077979": [
+  "Ellis, Keon",
+  "3436"
+ ],
+ "2078473": [
+  "Barnes, Scottie",
+  "3433"
+ ],
+ "2078487": [
+  "Kessler, Walker",
+  "3427"
+ ],
+ "2078557": [
+  "Sharpe, Day'Ron",
+  "3436"
+ ],
+ "2078595": [
+  "Prosper, Olivier-Maxence",
+  "3415"
+ ],
+ "2078875": [
+  "Johnson, Jalen",
+  "3423"
+ ],
+ "2079267": [
+  "Shead, Jamal",
+  "3433"
+ ],
+ "2079949": [
+  "Rollins, Ryan",
+  "3410"
+ ],
+ "2079995": [
+  "James, Sion",
+  "3430"
+ ],
+ "2080521": [
+  "Suggs, Jalen",
+  "3437"
+ ],
+ "2080529": [
+  "Strawther, Julian",
+  "3417"
+ ],
+ "2080569": [
+  "Larsson, Pelle",
+  "3435"
+ ],
+ "2080949": [
+  "Williams, Ziaire",
+  "3427"
+ ],
+ "2081033": [
+  "Walker, Jabari",
+  "3420"
+ ],
+ "2081063": [
+  "da Silva, Tristan",
+  "6249"
+ ],
+ "2081213": [
+  "Kolek, Tyler",
+  "3421"
+ ],
+ "2081607": [
+  "Eason, Tari",
+  "3412"
+ ],
+ "2081865": [
+  "Jackson, Isaiah",
+  "3425"
+ ],
+ "2081895": [
+  "Thomas, Cam",
+  "3434"
+ ],
+ "2082169": [
+  "Martin, Alijah",
+  "3433"
+ ],
+ "2084969": [
+  "Nelson, Grant",
+  "3436"
+ ],
+ "2085083": [
+  "Sanders, Kobe",
+  "3425"
+ ],
+ "2087007": [
+  "Murray, Keegan",
+  "3413"
+ ],
+ "2087029": [
+  "Murray, Kris",
+  "3415"
+ ],
+ "2106618": [
+  "Marshall, Naji",
+  "3411"
+ ],
+ "2117214": [
+  "Giddey, Josh",
+  "3409"
+ ],
+ "2195772": [
+  "Hyland, Bones",
+  "3426"
+ ],
+ "2195912": [
+  "Green, Jalen",
+  "5539"
+ ],
+ "2195914": [
+  "Kuminga, Jonathan",
+  "3426"
+ ],
+ "2196318": [
+  "Murphy III, Trey",
+  "5539"
+ ],
+ "2216518": [
+  "Podziemski, Brandin",
+  "3428"
+ ],
+ "2216782": [
+  "Diabate, Moussa",
+  "3430"
+ ],
+ "2216844": [
+  "Christie, Max",
+  "3411"
+ ],
+ "2217584": [
+  "McGowens, Bryce",
+  "5539"
+ ],
+ "2217634": [
+  "Watson, Peyton",
+  "3432"
+ ],
+ "2217714": [
+  "Raynaud, Maxime",
+  "3413"
+ ],
+ "2217726": [
+  "Nembhard, Ryan",
+  "3417"
+ ],
+ "2217842": [
+  "Hawkins, Jordan",
+  "3409"
+ ],
+ "2217844": [
+  "Lovering, Lawson",
+  "3415"
+ ],
+ "2218344": [
+  "Brazile, Trevon",
+  "3417"
+ ],
+ "2218398": [
+  "Duren, Jalen",
+  "3424"
+ ],
+ "2218444": [
+  "Small, Javon",
+  "3415"
+ ],
+ "2226026": [
+  "Richard, Will",
+  "3428"
+ ],
+ "2226562": [
+  "Mitchell, Ajay",
+  "3418"
+ ],
+ "2226590": [
+  "Clayton Jr, Walter",
+  "3411"
+ ],
+ "2227298": [
+  "Diawara, Mohamed",
+  "3421"
+ ],
+ "2228422": [
+  "Smith, Jabari",
+  "3412"
+ ],
+ "2228634": [
+  "Cissoko, Sidy",
+  "3414"
+ ],
+ "2239284": [
+  "Tyson, Jaylon",
+  "3432"
+ ],
+ "2244211": [
+  "Dieng, Ousmane",
+  "3410"
+ ],
+ "2252757": [
+  "Coward, Cedric",
+  "3415"
+ ],
+ "2262677": [
+  "Risacher, Zaccharie",
+  "6248"
+ ],
+ "2281033": [
+  "Williams, Brandon",
+  "3428"
+ ],
+ "2299167": [
+  "Daniels, Dyson",
+  "3423"
+ ],
+ "2299169": [
+  "Henderson, Scoot",
+  "3414"
+ ],
+ "2323819": [
+  "Mara, Aday",
+  "3418"
+ ],
+ "2380661": [
+  "Santos, Gui",
+  "3428"
+ ],
+ "2386037": [
+  "Barlow, Dominick",
+  "3420"
+ ],
+ "2435369": [
+  "Sensabaugh, Brice",
+  "3434"
+ ],
+ "2435375": [
+  "Smith, Braden",
+  "3419"
+ ],
+ "2437209": [
+  "Ware, Kel'el",
+  "3410"
+ ],
+ "2438503": [
+  "Miller, Brandon",
+  "3430"
+ ],
+ "2438515": [
+  "Clowney, Noah",
+  "3436"
+ ],
+ "2439283": [
+  "Black, Anthony",
+  "3437"
+ ],
+ "2439291": [
+  "Walsh, Jordan",
+  "3422"
+ ],
+ "2439805": [
+  "George, Keyonte",
+  "3434"
+ ],
+ "2439943": [
+  "Clingan, Donovan",
+  "3414"
+ ],
+ "2440563": [
+  "Sharp, Emanuel",
+  "3413"
+ ],
+ "2440579": [
+  "Conwell, Ryan",
+  "3435"
+ ],
+ "2442405": [
+  "Hendricks, Taylor",
+  "3415"
+ ],
+ "2444993": [
+  "Proctor, Tyrese",
+  "3432"
+ ],
+ "2453239": [
+  "Coulibaly, Bilal",
+  "6248"
+ ],
+ "2458623": [
+  "Gonzalez, Hugo",
+  "3422"
+ ],
+ "2458659": [
+  "Wolf, Danny",
+  "3436"
+ ],
+ "2492961": [
+  "Wells, Jaylen",
+  "3415"
+ ],
+ "2594125": [
+  "Jakucionis, Kasparas",
+  "3410"
+ ],
+ "2604009": [
+  "Demin, Egor",
+  "3436"
+ ],
+ "2631629": [
+  "Thompson, Amen",
+  "3412"
+ ],
+ "2631631": [
+  "Thompson, Ausar",
+  "3424"
+ ],
+ "2651629": [
+  "Lendeborg, Yaxel",
+  "3428"
+ ],
+ "2651647": [
+  "McCain, Jared",
+  "3418"
+ ],
+ "2652491": [
+  "Missi, Yves",
+  "5539"
+ ],
+ "2652499": [
+  "Walter, Ja'Kobe",
+  "3433"
+ ],
+ "2652539": [
+  "George, Kyshawn",
+  "3431"
+ ],
+ "2663749": [
+  "Maluach, Khaman",
+  "3416"
+ ],
+ "2682573": [
+  "Murray-Boyles, Collin",
+  "3433"
+ ],
+ "2683073": [
+  "Sarr, Alexandre",
+  "6248"
+ ],
+ "2690764": [
+  "Castle, Stephon",
+  "3429"
+ ],
+ "2690936": [
+  "Sheppard, Reed",
+  "3412"
+ ],
+ "2766015": [
+  "Buzelis, Matas",
+  "3409"
+ ],
+ "2766017": [
+  "Holland, Ron",
+  "3424"
+ ],
+ "2821439": [
+  "Edgecombe, VJ",
+  "3420"
+ ],
+ "2827587": [
+  "Anderson, Christian",
+  "3430"
+ ],
+ "2829623": [
+  "Harper, Dylan",
+  "3429"
+ ],
+ "2829669": [
+  "Bailey, Ace",
+  "3434"
+ ],
+ "2838853": [
+  "Flagg, Cooper",
+  "3411"
+ ],
+ "2844679": [
+  "Queen, Derik",
+  "5539"
+ ],
+ "2864357": [
+  "Johnson, Morez",
+  "3411"
+ ],
+ "2864669": [
+  "Beringer, Joan",
+  "3426"
+ ],
+ "2865477": [
+  "Fears, Jeremiah",
+  "5539"
+ ],
+ "2866507": [
+  "Johnson, Tre",
+  "3431"
+ ],
+ "2867925": [
+  "Bryant, Carter",
+  "3429"
+ ],
+ "2870483": [
+  "Graves, Allen",
+  "3433"
+ ],
+ "2874835": [
+  "Stirtz, Bennett",
+  "3418"
+ ],
+ "3014830": [
+  "Thomas, Meleek",
+  "3432"
+ ],
+ "3014882": [
+  "Acuff, Darius",
+  "3413"
+ ],
+ "3023636": [
+  "Wagler, Keaton",
+  "3425"
+ ],
+ "3023818": [
+  "Ament, Nate",
+  "3410"
+ ],
+ "3072405": [
+  "Burries, Brayden",
+  "3410"
+ ],
+ "3074271": [
+  "Dybantsa, AJ",
+  "3431"
+ ],
+ "3076895": [
+  "Brown, Mikel",
+  "3436"
+ ],
+ "3078828": [
+  "Peterson, Darryn",
+  "3434"
+ ],
+ "3078836": [
+  "Flemings, Kingston",
+  "3423"
+ ],
+ "607336": [
+  "Antetokounmpo, Giannis",
+  "3435"
+ ],
+ "607350": [
+  "Barnes, Harrison",
+  "3429"
+ ],
+ "607400": [
+  "LaVine, Zach",
+  "3413"
+ ],
+ "607406": [
+  "Nurkic, Jusuf",
+  "3434"
+ ],
+ "607420": [
+  "DeRozan, DeMar",
+  "3417"
+ ],
+ "607440": [
+  "Middleton, Khris",
+  "3431"
+ ],
+ "607442": [
+  "Vucevic, Nikola",
+  "3437"
+ ],
+ "607468": [
+  "Jokic, Nikola",
+  "6139"
+ ],
+ "607470": [
+  "Thompson, Klay",
+  "3435"
+ ],
+ "607508": [
+  "Jordan, DeAndre",
+  "5539"
+ ],
+ "607528": [
+  "Embiid, Joel",
+  "3420"
+ ],
+ "607534": [
+  "Lopez, Brook",
+  "3425"
+ ],
+ "607552": [
+  "Lillard, Damian",
+  "3414"
+ ],
+ "607556": [
+  "Durant, Kevin",
+  "3412"
+ ],
+ "607620": [
+  "Drummond, Andre",
+  "3421"
+ ],
+ "607636": [
+  "Smart, Marcus",
+  "3412"
+ ],
+ "607676": [
+  "Wiggins, Andrew",
+  "3435"
+ ],
+ "607754": [
+  "Horford, Al",
+  "3428"
+ ],
+ "607778": [
+  "Harden, James",
+  "3432"
+ ],
+ "607808": [
+  "Gobert, Rudy",
+  "3426"
+ ],
+ "607864": [
+  "Gordon, Aaron",
+  "3417"
+ ],
+ "607876": [
+  "Holiday, Jrue",
+  "3414"
+ ],
+ "607888": [
+  "Adams, Steven",
+  "3412"
+ ],
+ "608020": [
+  "Green, Draymond",
+  "3428"
+ ],
+ "608028": [
+  "James, LeBron",
+  "3420"
+ ],
+ "608072": [
+  "George, Paul",
+  "3422"
+ ],
+ "608108": [
+  "Randle, Julius",
+  "3436"
+ ],
+ "608182": [
+  "Caldwell-Pope, Kentavious",
+  "3420"
+ ],
+ "608216": [
+  "Davis, Anthony",
+  "3431"
+ ],
+ "608268": [
+  "Irving, Kyrie",
+  "3411"
+ ],
+ "852046": [
+  "Turner, Myles",
+  "3410"
+ ],
+ "852090": [
+  "McConnell, T.J.",
+  "3419"
+ ],
+ "852120": [
+  "Towns, Karl-Anthony",
+  "3421"
+ ],
+ "852130": [
+  "Lyles, Trey",
+  "22380"
+ ],
+ "852134": [
+  "O'Neale, Royce",
+  "3430"
+ ],
+ "852166": [
+  "Oubre Jr., Kelly",
+  "3419"
+ ],
+ "852170": [
+  "Booker, Devin",
+  "3416"
+ ],
+ "852176": [
+  "Jones, Tyus",
+  "3417"
+ ],
+ "852180": [
+  "Powell, Norman",
+  "3409"
+ ],
+ "852206": [
+  "Portis, Bobby",
+  "3435"
+ ],
+ "926008": [
+  "Doncic, Luka",
+  "6140"
+ ],
+ "994293": [
+  "Zubac, Ivica",
+  "3419"
+ ],
+ "996287": [
+  "Poeltl, Jakob",
+  "3433"
+ ],
+ "996297": [
+  "Brown, Jaylen",
+  "3420"
+ ],
+ "996299": [
+  "Murray, Jamal",
+  "3417"
+ ],
+ "996305": [
+  "Hield, Buddy",
+  "3409"
+ ],
+ "996309": [
+  "Sabonis, Domantas",
+  "3413"
+ ],
+ "996315": [
+  "Murray, Dejounte",
+  "3416"
+ ],
+ "996321": [
+  "Ingram, Brandon",
+  "3425"
+ ],
+ "996325": [
+  "Dunn, Kris",
+  "3425"
+ ],
+ "_catalogo": 12074,
+ "_cercati": 299
 }
