@@ -1,0 +1,331 @@
+{
+ "79": {
+  "errore_tornei": "HTTP 403 su https://api.oddspapi.io/v4/tournaments: {\"error\":{\"message\":\"Restricted sportId.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted sportId: 79. You do not have access to this sport.\"}}"
+ },
+ "80": {
+  "errore_tornei": "HTTP 403 su https://api.oddspapi.io/v4/tournaments: {\"error\":{\"message\":\"Restricted sportId.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted sportId: 80. You do not have access to this sport.\"}}"
+ },
+ "81": {
+  "errore_tornei": "HTTP 403 su https://api.oddspapi.io/v4/tournaments: {\"error\":{\"message\":\"Restricted sportId.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted sportId: 81. You do not have access to this sport.\"}}"
+ },
+ "trovati": [
+  [
+   79,
+   "Horse Racing"
+  ],
+  [
+   80,
+   "Greyhound Racing"
+  ],
+  [
+   81,
+   "Harness Racing"
+  ],
+  [
+   82,
+   "Formula 1"
+  ]
+ ],
+ "tutti": [
+  [
+   10,
+   "Soccer"
+  ],
+  [
+   11,
+   "Basketball"
+  ],
+  [
+   12,
+   "Tennis"
+  ],
+  [
+   13,
+   "Baseball"
+  ],
+  [
+   14,
+   "American Football"
+  ],
+  [
+   15,
+   "Ice Hockey"
+  ],
+  [
+   16,
+   "ESport Dota"
+  ],
+  [
+   17,
+   "ESport Counter-Strike"
+  ],
+  [
+   18,
+   "ESport League of Legends"
+  ],
+  [
+   19,
+   "Darts"
+  ],
+  [
+   20,
+   "MMA"
+  ],
+  [
+   21,
+   "Boxing"
+  ],
+  [
+   22,
+   "Handball"
+  ],
+  [
+   23,
+   "Volleyball"
+  ],
+  [
+   24,
+   "Snooker"
+  ],
+  [
+   25,
+   "Table Tennis"
+  ],
+  [
+   26,
+   "Rugby"
+  ],
+  [
+   27,
+   "Cricket"
+  ],
+  [
+   28,
+   "Waterpolo"
+  ],
+  [
+   29,
+   "Futsal"
+  ],
+  [
+   30,
+   "Beach Volley"
+  ],
+  [
+   31,
+   "Aussie Rules"
+  ],
+  [
+   32,
+   "Field hockey"
+  ],
+  [
+   33,
+   "Floorball"
+  ],
+  [
+   34,
+   "Squash"
+  ],
+  [
+   35,
+   "Basketball 3x3"
+  ],
+  [
+   36,
+   "Beach Soccer"
+  ],
+  [
+   37,
+   "Pesapallo"
+  ],
+  [
+   38,
+   "Lacrosse"
+  ],
+  [
+   39,
+   "Curling"
+  ],
+  [
+   40,
+   "Padel"
+  ],
+  [
+   41,
+   "Bandy"
+  ],
+  [
+   42,
+   "Kabaddi"
+  ],
+  [
+   43,
+   "Rink Hockey"
+  ],
+  [
+   44,
+   "Soccer Specials"
+  ],
+  [
+   45,
+   "Gaelic Football"
+  ],
+  [
+   46,
+   "Netball"
+  ],
+  [
+   47,
+   "Beach Handball"
+  ],
+  [
+   48,
+   "Athletics"
+  ],
+  [
+   49,
+   "Badminton"
+  ],
+  [
+   50,
+   "Bowls"
+  ],
+  [
+   51,
+   "Cross-Country"
+  ],
+  [
+   52,
+   "Gaelic Hurling"
+  ],
+  [
+   53,
+   "Softball"
+  ],
+  [
+   54,
+   "eSoccer"
+  ],
+  [
+   55,
+   "eBasketball"
+  ],
+  [
+   56,
+   "ESport Call of Duty"
+  ],
+  [
+   57,
+   "ESport Overwatch"
+  ],
+  [
+   58,
+   "ESport Rainbow Six"
+  ],
+  [
+   59,
+   "ESport Rocket League"
+  ],
+  [
+   60,
+   "ESport StarCraft"
+  ],
+  [
+   61,
+   "ESport Valorant"
+  ],
+  [
+   62,
+   "ESport Arena of Valor"
+  ],
+  [
+   63,
+   "ESport King of Glory"
+  ],
+  [
+   64,
+   "Judo"
+  ],
+  [
+   65,
+   "ESport Honor of Kings"
+  ],
+  [
+   66,
+   "Speedway"
+  ],
+  [
+   67,
+   "Golf"
+  ],
+  [
+   68,
+   "Cycling"
+  ],
+  [
+   69,
+   "Politics"
+  ],
+  [
+   70,
+   "Elections"
+  ],
+  [
+   71,
+   "Economics"
+  ],
+  [
+   72,
+   "Finance"
+  ],
+  [
+   73,
+   "Technology"
+  ],
+  [
+   74,
+   "Health"
+  ],
+  [
+   75,
+   "Science"
+  ],
+  [
+   76,
+   "Cryptocurrency"
+  ],
+  [
+   77,
+   "Weather"
+  ],
+  [
+   78,
+   "Culture"
+  ],
+  [
+   79,
+   "Horse Racing"
+  ],
+  [
+   80,
+   "Greyhound Racing"
+  ],
+  [
+   81,
+   "Harness Racing"
+  ],
+  [
+   82,
+   "Formula 1"
+  ],
+  [
+   83,
+   "ESport Mobile Legends"
+  ],
+  [
+   84,
+   "Chess"
+  ]
+ ]
+}
