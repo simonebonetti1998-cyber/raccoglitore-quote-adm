@@ -1,0 +1,24 @@
+name: Sonda mercati di previsione F1 (Kalshi, Polymarket)
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p state/sonde
+          K=https://api.elections.kalshi.com/trade-api/v2
+          curl -s -m 60 "$K/series?limit=1000" -o state/sonde/kalshi_series.json || true
+          curl -s -m 60 "$K/markets?series_ticker=KXF1RACE&limit=1000&status=settled" -o state/sonde/kalshi_f1race.json || true
+          curl -s -m 60 "https://gamma-api.polymarket.com/events?tag_slug=formula-1&closed=true&limit=200" -o state/sonde/poly_f1_events.json || true
+          curl -s -m 60 "https://gamma-api.polymarket.com/events?tag_slug=f1&closed=true&limit=200" -o state/sonde/poly_f1b_events.json || true
+          ls -la state/sonde
+          git config user.name "raccoglitore-quote"
+          git config user.email "actions@users.noreply.github.com"
+          git add state/sonde
+          git diff --cached --quiet || git commit -m "sonde mercati di previsione F1"
+          git pull --rebase && git push
