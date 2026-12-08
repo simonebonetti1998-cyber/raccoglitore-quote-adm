@@ -31,7 +31,10 @@ def main():
         dal = (dt.datetime.utcnow() - dt.timedelta(days=200)).strftime("%Y-%m-%d")
         for sp in trovati[:3]:
             sid = sp["sportId"]; info = {}
-            tours = items(get("/tournaments", sportId=sid))
+            try:
+                tours = items(get("/tournaments", sportId=sid))
+            except Exception as e:
+                info["errore_tornei"] = str(e)[:300]; out[str(sid)] = info; continue
             info["tornei"] = [(t.get("tournamentId"), t.get("tournamentName"), t.get("categoryName")) for t in tours][:40]
             fx = []
             for t in tours[:6]:
