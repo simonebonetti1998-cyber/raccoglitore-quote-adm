@@ -1,0 +1,180 @@
+ev,sel,apertura,prima_quali,dopo_quali_1h,dopo_quali_6h,pre_gara,esito
+ABUD26,Alexander Albon,0.01,0.005,0.005,0.005,0.005,False
+ABUD26,Andrea Kimi Antonelli,0.41,0.22,0.29,0.31,0.31,False
+ABUD26,Arvid Lindblad,0.01,0.005,0.005,0.005,0.01,False
+ABUD26,Carlos Sainz Jr.,0.01,0.005,0.005,0.005,0.005,False
+ABUD26,Charles Leclerc,0.035,0.01,0.02,0.01,0.005,False
+ABUD26,Fernando Alonso,0.01,0.005,0.005,0.005,0.005,False
+ABUD26,Franco Colapinto,0.01,0.005,0.005,0.005,0.005,False
+ABUD26,Gabriel Bortoleto,0.01,0.005,0.005,0.005,0.01,False
+ABUD26,George Russell,0.27,0.08,0.1,0.09,0.1,False
+ABUD26,Isack Hadjar,0.035,0.01,0.25,0.25,0.23,False
+ABUD26,Lance Stroll,0.01,0.005,0.005,0.005,0.005,False
+ABUD26,Lando Norris,0.1,0.25,0.03,0.02,0.04,False
+ABUD26,Lewis Hamilton,0.03,0.01,0.02,0.02,0.02,False
+ABUD26,Liam Lawson,0.01,0.005,0.005,0.005,0.005,False
+ABUD26,Max Verstappen,0.23,0.36,0.32,0.29,0.28,True
+ABUD26,Nico Hulkenberg,0.01,0.005,0.005,0.005,0.005,False
+ABUD26,Oliver Bearman,0.01,0.005,0.005,0.005,0.005,False
+ABUD26,Oscar Piastri,0.055,0.06,0.04,0.05,0.03,False
+ABUD26,Pierre Gasly,0.01,0.005,0.005,0.005,0.005,False
+ABUD26,Rafael Chaves Camara,0.005,0.005,0.005,0.005,0.01,False
+ABUD26,Sergio Perez,0.01,0.005,0.005,0.005,0.005,False
+ABUD26,Valtteri Bottas,0.01,0.005,0.005,0.005,0.005,False
+BAH26,Alexander Albon,0.005,0.005,0.005,0.005,0.005,False
+BAH26,Andrea Kimi Antonelli,0.42,0.39,0.22,0.2,0.23,False
+BAH26,Arvid Lindblad,0.005,0.01,0.005,0.005,0.005,False
+BAH26,Carlos Sainz Jr.,0.005,0.005,0.005,0.005,0.005,False
+BAH26,Charles Leclerc,0.015,0.06,0.05,0.04,0.04,False
+BAH26,Esteban Ocon,0.005,0.005,0.01,0.005,0.005,False
+BAH26,Fernando Alonso,0.005,0.005,0.005,0.005,0.005,False
+BAH26,Franco Colapinto,0.005,0.005,0.005,0.005,0.005,False
+BAH26,Gabriel Bortoleto,0.005,0.005,0.01,0.005,0.005,False
+BAH26,George Russell,0.24,0.16,0.03,0.03,0.03,False
+BAH26,Isack Hadjar,0.02,0.01,0.02,0.03,0.03,False
+BAH26,Lance Stroll,0.005,0.005,0.005,0.005,0.01,False
+BAH26,Lando Norris,0.13,0.12,0.04,0.03,0.03,False
+BAH26,Lewis Hamilton,0.05,0.05,0.12,0.11,0.11,False
+BAH26,Liam Lawson,0.005,0.005,0.01,0.005,0.005,False
+BAH26,Max Verstappen,0.12,0.31,0.58,0.6,0.6,True
+BAH26,Nico Hulkenberg,0.005,0.005,0.01,0.005,0.005,False
+BAH26,Oliver Bearman,0.005,0.005,0.005,0.005,0.005,False
+BAH26,Oscar Piastri,0.07500000000000001,0.02,0.01,0.02,0.01,False
+BAH26,Pierre Gasly,0.005,0.005,0.005,0.005,0.005,False
+BAH26,Sergio Perez,0.005,0.005,0.005,0.005,0.005,False
+BAH26,Valtteri Bottas,0.005,0.005,0.005,0.005,0.005,False
+BRAZ26,Alexander Albon,0.005,0.005,0.005,0.005,0.005,False
+BRAZ26,Andrea Kimi Antonelli,0.18,0.5,0.35,0.42,0.38,False
+BRAZ26,Arvid Lindblad,0.005,0.005,0.01,0.005,0.005,False
+BRAZ26,Carlos Sainz Jr.,0.005,0.005,0.005,0.005,0.005,False
+BRAZ26,Charles Leclerc,0.25,0.03,0.04,0.02,0.03,False
+BRAZ26,Fernando Alonso,0.005,0.005,0.01,0.01,0.01,False
+BRAZ26,Franco Colapinto,0.005,0.005,0.005,0.005,0.005,False
+BRAZ26,Gabriel Bortoleto,0.005,0.005,0.005,0.005,0.005,False
+BRAZ26,George Russell,0.25,0.05,0.08,0.09,0.1,False
+BRAZ26,Isack Hadjar,0.03,0.005,0.01,0.02,0.02,False
+BRAZ26,Lance Stroll,0.005,0.005,0.005,0.005,0.005,False
+BRAZ26,Lando Norris,0.25,0.21,0.22,0.32,0.33,True
+BRAZ26,Lewis Hamilton,0.105,0.03,0.06,0.04,0.04,False
+BRAZ26,Liam Lawson,0.005,0.005,0.005,0.01,0.02,False
+BRAZ26,Max Verstappen,0.5,0.17,0.16,0.14,0.16,False
+BRAZ26,Nico Hulkenberg,0.005,0.005,0.01,0.01,0.01,False
+BRAZ26,Oliver Bearman,0.005,0.005,0.005,0.005,0.005,False
+BRAZ26,Oscar Piastri,0.02,0.05,0.03,0.01,0.02,False
+BRAZ26,Pierre Gasly,0.005,0.005,0.005,0.005,0.005,False
+BRAZ26,Rafael Chaves Camara,0.035,,,0.005,0.005,False
+BRAZ26,Ryo Hirakawa,0.25,0.005,0.005,0.005,0.005,False
+BRAZ26,Sergio Perez,0.005,0.005,0.01,0.005,0.005,False
+BRAZ26,Valtteri Bottas,0.005,0.005,0.005,0.005,0.005,False
+LASV26,Alexander Albon,0.25,0.005,0.005,0.005,0.01,False
+LASV26,Andrea Kimi Antonelli,0.25,0.14,0.16,0.16,0.14,False
+LASV26,Arvid Lindblad,0.25,0.005,0.005,0.005,0.01,False
+LASV26,Carlos Sainz Jr.,0.25,0.005,0.005,0.005,0.01,False
+LASV26,Charles Leclerc,0.245,0.05,0.02,0.005,0.01,False
+LASV26,Fernando Alonso,0.25,0.005,0.005,0.005,0.01,False
+LASV26,Franco Colapinto,0.25,0.005,0.005,0.005,0.005,False
+LASV26,Gabriel Bortoleto,0.25,0.005,0.005,0.005,0.01,False
+LASV26,George Russell,0.25,0.31,0.21,0.24,0.24,False
+LASV26,Isack Hadjar,0.25,0.02,0.02,0.015,0.02,False
+LASV26,Lance Stroll,0.25,0.005,0.01,0.005,0.005,False
+LASV26,Lando Norris,0.245,0.16,0.11,0.11,0.09,False
+LASV26,Lewis Hamilton,0.245,0.06,0.01,0.005,0.02,False
+LASV26,Liam Lawson,0.25,0.005,0.005,0.005,0.01,False
+LASV26,Max Verstappen,0.25,0.36,0.53,0.53,0.52,True
+LASV26,Nico Hulkenberg,0.25,0.005,0.005,0.005,0.005,False
+LASV26,Oliver Bearman,0.25,0.005,0.005,0.005,0.01,False
+LASV26,Oscar Piastri,0.25,0.01,0.005,0.005,0.01,False
+LASV26,Pierre Gasly,0.25,0.005,0.005,0.005,0.01,False
+LASV26,Rafael Chaves Camara,0.005,0.005,0.005,0.005,0.01,False
+LASV26,Ryo Hirakawa,0.25,0.005,0.005,0.005,0.005,False
+LASV26,Sergio Perez,0.25,0.005,0.01,0.005,0.01,False
+LASV26,Valtteri Bottas,0.25,0.005,0.005,0.005,0.005,False
+MEX26,Alexander Albon,0.25,0.005,0.005,0.005,0.005,False
+MEX26,Andrea Kimi Antonelli,0.25,0.4,0.15,0.15,0.17,False
+MEX26,Arvid Lindblad,0.25,0.005,0.005,0.005,0.005,False
+MEX26,Carlos Sainz Jr.,0.09,0.005,0.005,0.005,0.01,False
+MEX26,Charles Leclerc,0.25,0.24,0.21,0.22,0.21,False
+MEX26,Esteban Ocon,0.09,0.005,0.005,0.005,0.005,False
+MEX26,Fernando Alonso,0.25,0.005,0.005,0.005,0.005,False
+MEX26,Franco Colapinto,0.09,0.005,0.005,0.005,0.005,False
+MEX26,Gabriel Bortoleto,0.25,0.005,0.005,0.005,0.005,False
+MEX26,George Russell,0.09,0.04,0.15,0.15,0.17,False
+MEX26,Isack Hadjar,0.25,0.01,0.01,0.01,0.01,False
+MEX26,Lance Stroll,0.09,0.005,0.005,0.005,0.005,False
+MEX26,Lando Norris,0.25,0.14,0.04,0.03,0.03,False
+MEX26,Lewis Hamilton,0.25,0.09,0.36,0.35,0.36,False
+MEX26,Liam Lawson,0.25,0.005,0.005,0.005,0.005,False
+MEX26,Max Verstappen,0.09,0.12,0.16,0.15,0.17,True
+MEX26,Nico Hulkenberg,0.09,0.005,0.005,0.005,0.005,False
+MEX26,Oliver Bearman,0.25,0.005,0.005,0.005,0.005,False
+MEX26,Oscar Piastri,0.09,0.01,0.01,0.005,0.01,False
+MEX26,Pierre Gasly,0.25,0.005,0.005,0.005,0.005,False
+MEX26,Ryo Hirakawa,0.005,,0.005,0.005,0.005,False
+MEX26,Sergio Perez,0.09,0.005,0.01,0.005,0.01,False
+MEX26,Valtteri Bottas,0.09,0.005,0.005,0.005,0.005,False
+QATA26,Alexander Albon,0.005,0.005,0.005,0.005,0.005,False
+QATA26,Andrea Kimi Antonelli,0.19,0.59,0.39,0.39,0.41,True
+QATA26,Arvid Lindblad,0.005,0.005,0.005,0.005,0.005,False
+QATA26,Carlos Sainz Jr.,0.005,0.005,0.005,0.005,0.005,False
+QATA26,Charles Leclerc,0.07,0.02,0.01,0.02,0.01,False
+QATA26,Fernando Alonso,0.005,0.005,0.005,0.005,0.005,False
+QATA26,Franco Colapinto,0.005,0.005,0.005,0.005,0.005,False
+QATA26,Gabriel Bortoleto,0.005,0.005,0.005,0.005,0.005,False
+QATA26,George Russell,0.1,0.18,0.44,0.42,0.42,False
+QATA26,Isack Hadjar,0.09,0.02,0.03,0.02,0.02,False
+QATA26,Lance Stroll,0.005,0.005,0.005,0.005,0.005,False
+QATA26,Lando Norris,0.15,0.08,0.08,0.08,0.08,False
+QATA26,Lewis Hamilton,0.07,0.02,0.01,0.02,0.01,False
+QATA26,Liam Lawson,0.005,0.005,0.005,0.005,0.005,False
+QATA26,Max Verstappen,0.4,0.18,0.1,0.09,0.08,False
+QATA26,Nico Hulkenberg,0.005,0.005,0.005,0.005,0.005,False
+QATA26,Oliver Bearman,0.005,0.005,0.005,0.005,0.005,False
+QATA26,Oscar Piastri,0.1,0.05,0.02,0.04,0.03,False
+QATA26,Pierre Gasly,0.005,0.005,0.005,0.005,0.005,False
+QATA26,Rafael Chaves Camara,0.04,0.005,0.005,0.005,0.005,False
+QATA26,Sergio Perez,0.005,0.005,0.005,0.005,0.005,False
+QATA26,Valtteri Bottas,0.005,0.005,0.005,0.005,0.005,False
+SIN26,Alexander Albon,0.005,0.005,0.01,0.005,0.005,False
+SIN26,Andrea Kimi Antonelli,0.2,0.12,0.13,0.08,0.09,False
+SIN26,Arvid Lindblad,0.005,0.005,0.005,0.005,0.005,False
+SIN26,Carlos Sainz Jr.,0.005,0.005,0.005,0.005,0.005,False
+SIN26,Charles Leclerc,0.11000000000000001,0.13,0.15,0.15,0.14,False
+SIN26,Esteban Ocon,0.005,0.005,0.005,0.005,0.005,False
+SIN26,Fernando Alonso,0.005,0.005,0.005,0.005,0.005,False
+SIN26,Franco Colapinto,0.005,0.005,0.005,0.005,0.005,False
+SIN26,Gabriel Bortoleto,0.005,0.005,0.005,0.005,0.005,False
+SIN26,George Russell,0.04,0.03,0.02,0.02,0.01,False
+SIN26,Isack Hadjar,0.045,0.02,0.005,0.005,0.005,False
+SIN26,Lance Stroll,0.005,0.005,0.005,0.005,0.005,False
+SIN26,Lando Norris,0.14,0.06,0.02,0.03,0.03,False
+SIN26,Lewis Hamilton,0.27,0.13,0.13,0.15,0.14,False
+SIN26,Liam Lawson,0.005,0.005,0.005,0.005,0.005,False
+SIN26,Max Verstappen,0.27,0.49,0.68,0.64,0.63,True
+SIN26,Nico Hulkenberg,0.005,0.005,0.005,0.005,0.005,False
+SIN26,Oliver Bearman,0.005,0.005,0.005,0.005,0.005,False
+SIN26,Oscar Piastri,0.035,0.035,0.02,0.01,0.02,False
+SIN26,Pierre Gasly,0.005,0.005,0.005,0.005,0.005,False
+SIN26,Sergio Perez,0.005,0.005,0.005,0.005,0.005,False
+SIN26,Valtteri Bottas,0.005,0.005,0.005,0.005,0.005,False
+UNIS26,Alexander Albon,0.005,0.005,0.005,0.005,0.01,False
+UNIS26,Andrea Kimi Antonelli,0.18,0.16,0.46,0.43,0.38,True
+UNIS26,Arvid Lindblad,0.005,0.005,0.01,0.005,0.005,False
+UNIS26,Carlos Sainz Jr.,0.005,0.005,0.005,0.005,0.005,False
+UNIS26,Charles Leclerc,0.09,0.18,0.06,0.07,0.07,False
+UNIS26,Esteban Ocon,0.005,0.005,0.005,0.005,0.005,False
+UNIS26,Fernando Alonso,0.005,0.005,0.01,0.005,0.005,False
+UNIS26,Franco Colapinto,0.005,0.005,0.005,0.005,0.005,False
+UNIS26,Gabriel Bortoleto,0.005,0.005,0.005,0.005,0.005,False
+UNIS26,George Russell,0.1,0.04,0.01,0.02,0.02,False
+UNIS26,Isack Hadjar,0.05,0.005,0.01,0.02,0.02,False
+UNIS26,Lance Stroll,0.005,0.005,0.005,0.005,0.005,False
+UNIS26,Lando Norris,0.65,0.03,0.02,0.02,0.02,False
+UNIS26,Lewis Hamilton,0.09,0.17,0.06,0.06,0.05,False
+UNIS26,Liam Lawson,0.005,0.005,0.005,0.005,0.005,False
+UNIS26,Max Verstappen,0.47,0.45,0.44,0.43,0.49,False
+UNIS26,Nico Hulkenberg,0.005,0.005,0.005,0.005,0.005,False
+UNIS26,Oliver Bearman,0.005,0.005,0.005,0.005,0.005,False
+UNIS26,Oscar Piastri,0.06,0.02,0.01,0.01,0.01,False
+UNIS26,Pierre Gasly,0.005,0.005,0.01,0.005,0.005,False
+UNIS26,Sergio Perez,0.005,0.005,0.01,0.005,0.01,False
+UNIS26,Valtteri Bottas,0.005,0.005,0.005,0.005,0.005,False

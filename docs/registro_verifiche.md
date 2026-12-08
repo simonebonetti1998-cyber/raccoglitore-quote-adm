@@ -18,3 +18,5 @@
 | Metodi | Regola "quota sopra il giusto"; quote appena pubblicate; trading; squadre popolari; fine stagione; quarti di linea | CONFERMATA | Verdetti basati su dati completi |  |
 | Metodi | Favorita in trasferta Serie A; pareggio equilibrato | CONFERMATA | Ricontrollati oggi sulla stagione 2026-27 |  |
 | Metodi | Tennis Challenger: i tuoi siti non superano mai Pinnacle | CONFERMATA | Basato sulle quote di 3 tuoi siti su 18; con odds-api.io si possono controllare tutti | Ricontrollare con tutti i 18 siti |
+| Fonti quote F1 | Nessuno storico gratuito di quote F1 | SBAGLIATA | Kalshi (mercato di previsione USA, API pubblica gratuita) ha vincente, podio, testa a testa, pole, top 5/10, ritiri, con prezzi orari. Raccoglitore collector/kalshi_f1.py attivo | Analisi tipster e regole |
+| Tipster | Il Driver: giocate passate non trovabili | INCOMPLETA | Ingegnere, Instagram @il__driver, canale pubblico Telegram solo su invito, VIP a pagamento, strumento DriverTech (90+ grafici), pubblica dal giovedì. Archivio pubblico web non leggibile (robots) | Esportazione chat Telegram dall'utente, se ancora iscritto |

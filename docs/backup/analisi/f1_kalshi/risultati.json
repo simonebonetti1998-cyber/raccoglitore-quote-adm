@@ -1,0 +1,114 @@
+{
+ "vincente": {
+  "gare": 8,
+  "piloti": 179,
+  "movimento_medio_assoluto_apertura_pregara": 0.08064245810055866,
+  "quota_del_movimento_dovuta_alle_qualifiche": 0.3082784897817804,
+  "salti_grandi_(+15_punti)": 8,
+  "salti_grandi_tra_apertura_e_quali": 5,
+  "salti_grandi_dalle_quali": 7,
+  "aggiustamento_dopo_quali_(da +2h a pre-gara)": 0.006095505617977529,
+  "calibrazione_pregara": {
+   "(0.0, 0.05]": {
+    "prezzo": 0.009,
+    "reale": 0.0,
+    "n": 148
+   },
+   "(0.05, 0.2]": {
+    "prezzo": 0.121,
+    "reale": 0.067,
+    "n": 15
+   },
+   "(0.2, 0.4]": {
+    "prezzo": 0.295,
+    "reale": 0.3,
+    "n": 10
+   },
+   "(0.4, 0.6]": {
+    "prezzo": 0.488,
+    "reale": 0.6,
+    "n": 5
+   },
+   "(0.6, 0.8]": {
+    "prezzo": 0.63,
+    "reale": 1.0,
+    "n": 1
+   }
+  },
+  "favorito_pregara": {
+   "n": 8,
+   "vinte": 3,
+   "prezzo_medio": 0.46375,
+   "resa": -0.35286935286935295
+  },
+  "favorito_prima_quali": {
+   "n": 8,
+   "vinte": 4,
+   "prezzo_medio": 0.4425,
+   "resa": 0.161410892040432
+  }
+ },
+ "podio": {
+  "gare": 8,
+  "piloti": 179,
+  "movimento_medio_assoluto_apertura_pregara": 0.22022346368715084,
+  "quota_del_movimento_dovuta_alle_qualifiche": 0.2785388127853881,
+  "salti_grandi_(+15_punti)": 12,
+  "salti_grandi_tra_apertura_e_quali": 9,
+  "salti_grandi_dalle_quali": 17,
+  "aggiustamento_dopo_quali_(da +2h a pre-gara)": 0.03609550561797753,
+  "calibrazione_pregara": {
+   "(0.0, 0.05]": {
+    "prezzo": 0.015,
+    "reale": 0.009,
+    "n": 117
+   },
+   "(0.05, 0.2]": {
+    "prezzo": 0.126,
+    "reale": 0.053,
+    "n": 19
+   },
+   "(0.2, 0.4]": {
+    "prezzo": 0.268,
+    "reale": 0.167,
+    "n": 12
+   },
+   "(0.4, 0.6]": {
+    "prezzo": 0.501,
+    "reale": 0.538,
+    "n": 13
+   },
+   "(0.6, 0.8]": {
+    "prezzo": 0.689,
+    "reale": 0.643,
+    "n": 14
+   },
+   "(0.8, 1.0]": {
+    "prezzo": 0.84,
+    "reale": 1.0,
+    "n": 4
+   }
+  },
+  "favorito_pregara": {
+   "n": 8,
+   "vinte": 7,
+   "prezzo_medio": 0.7825,
+   "resa": 0.1227143503262906
+  },
+  "favorito_prima_quali": {
+   "n": 8,
+   "vinte": 7,
+   "prezzo_medio": 0.75625,
+   "resa": 0.16405187238520566
+  }
+ },
+ "testa_a_testa": {
+  "mercati": 51,
+  "movimento_medio": 0.3468627450980392,
+  "favorito_apertura_vince": 0.7192982456140351,
+  "prezzo_medio_favorito_apertura": 0.6928070175438596,
+  "resa_favorito_apertura": 0.04715700910134977,
+  "resa_sfavorito_apertura": -0.3405444202389862,
+  "n_favoriti": 57
+ }
+}
