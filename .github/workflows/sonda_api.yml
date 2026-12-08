@@ -1,0 +1,23 @@
+name: Sonda cataloghi API pubbliche (senza chiave)
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p state/sonde
+          curl -s -m 30 "https://api.odds-api.io/v3/sports" -o state/sonde/oddsapiio_sports.json || true
+          curl -s -m 30 "https://api.odds-api.io/v3/bookmakers" -o state/sonde/oddsapiio_bookmakers.json || true
+          curl -s -m 30 "https://api.odds-api.net/v1/sports" -o state/sonde/oddsapinet_sports.json || true
+          curl -s -m 30 "https://api.the-odds-api.com/v4/sports" -o state/sonde/theoddsapi_sports.json || true
+          ls -la state/sonde
+          git config user.name "raccoglitore-quote"
+          git config user.email "actions@users.noreply.github.com"
+          git add state/sonde
+          git diff --cached --quiet || git commit -m "sonde cataloghi API"
+          git pull --rebase && git push
