@@ -1,0 +1,31 @@
+name: Storico F1 Kalshi
+on:
+  workflow_dispatch:
+    inputs:
+      serie: { description: "serie Kalshi separate da virgola (vuoto = tutte quelle F1 per gara)", default: "" }
+      minuti: { description: "minuti massimi", default: "50" }
+permissions:
+  contents: write
+concurrency:
+  group: scrittura-kalshi
+jobs:
+  raccolta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - env:
+          KF_MINUTI: ${{ github.event.inputs.minuti || '50' }}
+        run: |
+          if [ -n "${{ github.event.inputs.serie }}" ]; then export KF_SERIE="${{ github.event.inputs.serie }}"; fi
+          python collector/kalshi_f1.py
+      - if: always()
+        run: |
+          git config user.name "raccoglitore-quote"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/kalshi_f1 state/kalshi_f1.json
+          git diff --cached --quiet || git commit -m "Kalshi F1 $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 10; done
