@@ -23,6 +23,41 @@ def items(x):
 def main():
     if not KEY:
         sys.exit("Manca ODDSPAPI_API_KEY")
+    if os.environ.get("CERCA_SPORT"):
+        chiavi = [c.strip().lower() for c in os.environ["CERCA_SPORT"].split(",")]
+        sports = items(get("/sports")); out = {"tutti": [(x.get("sportId"), x.get("sportName")) for x in sports]}
+        trovati = [x for x in sports if any(c in str(x.get("sportName", "")).lower() or c in str(x.get("slug", "")).lower() for c in chiavi)]
+        out["trovati"] = [(x.get("sportId"), x.get("sportName")) for x in trovati]
+        dal = (dt.datetime.utcnow() - dt.timedelta(days=200)).strftime("%Y-%m-%d")
+        for sp in trovati[:3]:
+            sid = sp["sportId"]; info = {}
+            tours = items(get("/tournaments", sportId=sid))
+            info["tornei"] = [(t.get("tournamentId"), t.get("tournamentName"), t.get("categoryName")) for t in tours][:40]
+            fx = []
+            for t in tours[:6]:
+                try:
+                    r = items(get("/fixtures", sportId=sid, tournamentId=t.get("tournamentId"), **{"from": dal}))
+                except Exception as e:
+                    r = []; info.setdefault("errori", []).append(str(e)[:200])
+                fx += r; time.sleep(1.1)
+            info["fixtures"] = [(f.get("fixtureId"), f.get("startTime"), f.get("participant1Name"), f.get("participant2Name"), f.get("tournamentName")) for f in fx][:60]
+            try:
+                save_state(f"oddspapi_markets_{sid}", get("/markets", sportId=sid))
+            except Exception as e:
+                info["mercati_errore"] = str(e)[:200]
+            passati = [f for f in fx if str(f.get("startTime", "9")) < dt.datetime.utcnow().isoformat()]
+            for f in passati[-2:]:
+                for g in (["pinnacle", "sisal.it", "goldbet.it"], ["eurobet.it", "snai.it", "leovegas.it"], ["admiralbet.it", "netbet.it", "quigioco.it"], ["bet365.it", "betfair-ex", "williamhill.it"]):
+                    time.sleep(5.5)
+                    try:
+                        h = get("/historical-odds", fixtureId=f.get("fixtureId"), bookmakers=",".join(g))
+                        bo = h.get("bookmakers") or h.get("bookmakerOdds") or {}
+                        info.setdefault("storico", []).append({"fixture": f.get("fixtureId"), "gruppo": g,
+                            "listini": {b: len((v or {}).get("markets", {})) for b, v in bo.items()}})
+                    except Exception as e:
+                        info.setdefault("storico", []).append({"fixture": f.get("fixtureId"), "gruppo": g, "errore": str(e)[:200]})
+            out[str(sid)] = info
+        save_state("esplora_sport", out); print(json.dumps(out)[:3000]); return
     if os.environ.get("GIOCATORI"):
         import glob, csv, gzip
         ids = set()

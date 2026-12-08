@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       solo_mercati: { description: "1 = scarica solo il catalogo mercati del tennis", default: "" }
+      cerca_sport: { description: "parole chiave per cercare sport (es. formula,motor)", default: "" }
       giocatori: { description: "cartella in data/ da cui prendere gli ID giocatori per i nomi", default: "" }
 permissions:
   contents: write
@@ -23,6 +24,7 @@ jobs:
           ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
           SOLO_MERCATI: ${{ github.event.inputs.solo_mercati }}
           GIOCATORI: ${{ github.event.inputs.giocatori }}
+          CERCA_SPORT: ${{ github.event.inputs.cerca_sport }}
         run: cd collector && python oddspapi_esplora.py
       - name: Salva nel repository
         if: always()
