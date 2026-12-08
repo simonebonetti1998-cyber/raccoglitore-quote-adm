@@ -1,26 +1,8 @@
 {
- "79": {
-  "errore_tornei": "HTTP 403 su https://api.oddspapi.io/v4/tournaments: {\"error\":{\"message\":\"Restricted sportId.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted sportId: 79. You do not have access to this sport.\"}}"
- },
- "80": {
-  "errore_tornei": "HTTP 403 su https://api.oddspapi.io/v4/tournaments: {\"error\":{\"message\":\"Restricted sportId.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted sportId: 80. You do not have access to this sport.\"}}"
- },
- "81": {
-  "errore_tornei": "HTTP 403 su https://api.oddspapi.io/v4/tournaments: {\"error\":{\"message\":\"Restricted sportId.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted sportId: 81. You do not have access to this sport.\"}}"
+ "82": {
+  "errore_tornei": "HTTP 403 su https://api.oddspapi.io/v4/tournaments: {\"error\":{\"message\":\"Restricted sportId.\",\"code\":\"RESTRICTED_ACCESS\",\"details\":\"Restricted sportId: 82. You do not have access to this sport.\"}}"
  },
  "trovati": [
-  [
-   79,
-   "Horse Racing"
-  ],
-  [
-   80,
-   "Greyhound Racing"
-  ],
-  [
-   81,
-   "Harness Racing"
-  ],
   [
    82,
    "Formula 1"
