@@ -1,0 +1,44 @@
+{
+ "partite_totali": 47671,
+ "partite_valutate": 27352,
+ "per_split": {
+  "sviluppo": 13586,
+  "test": 7047,
+  "validazione": 6719
+ },
+ "anni": [
+  2000,
+  2001,
+  2002,
+  2003,
+  2004,
+  2005,
+  2006,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011,
+  2012,
+  2013,
+  2015,
+  2016,
+  2017,
+  2018
+ ],
+ "peso_superficie": 0.5,
+ "soglia_scelta_sviluppo": 0.0,
+ "ritiri_walkover_esclusi": 1767,
+ "commenti": {
+  "Completed": 45904,
+  "Retired": 1545,
+  "Walkover": 221,
+  "Disqualified": 1
+ },
+ "livelli": {
+  "250": 11541,
+  "Masters": 6430,
+  "Slam": 5169,
+  "500": 4212
+ }
+}

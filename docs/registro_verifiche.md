@@ -1,0 +1,20 @@
+# Registro delle verifiche
+
+| Area | Conclusione | Esito | Trovato | Prossimo passo |
+|---|---|---|---|---|
+| Fonti quote | OddsPapi non copre i motori | SBAGLIATA | Il mio programma leggeva solo i primi 60 sport su 75. La F1 c'è (sport 82), ma il piano gratuito la blocca. Il prezzo del piano a pagamento non è pubblicato: va chiesto a OddsPapi | Ti preparo la richiesta; nessuna spesa senza il tuo via |
+| Fonti quote | Per la F1 nessuna fonte di quote | INCOMPLETA | odss-api: nessun motore (verificato oggi, 39 sport). odds-api.io: nessun motore. OddsPapi: sì, a pagamento | Decidere su OddsPapi a pagamento (anche per lo storico 2026, utile a ricostruire il tipster) |
+| Fonti quote | I tuoi 18 siti non sono tutti coperti: OddsPapi ne ha 7 | NUOVO | odds-api.io ha **tutti e 18** i tuoi siti (Sunbet, Betitaly, Bgame, DAZN Bet compresi). Mai controllato prima | Verifico piano gratuito e limiti, poi rifaccio surebet e quote migliori con tutti i siti |
+| Fonti quote | odss-api: elenco sport | INCOMPLETA | Il file con l'elenco non veniva mai salvato (errore mio). Salvato oggi | Fatto |
+| Risultati | Risultati tennis non raggiungibili (tennis-data, archivio Sackmann) | INCOMPLETA | Erano irraggiungibili solo dalla mia macchina di lavoro: il sistema automatico su GitHub li raggiunge, come oggi con football-data | Scaricarli e rifare il tennis con i risultati veri |
+| Risultati | Nessuna fonte di risultati basket | SBAGLIATA | Trovati oggi i tabellini NBA gratuiti (sportsdataverse), aggiornati a ogni partita | Rifare l'ipotesi "Under NBA a inizio stagione" con i punteggi veri |
+| Risultati | CSV sporting-events.org non scaricabile | INCOMPLETA | Stesso errore: provato solo dalla mia macchina | Riprovare dal sistema automatico |
+| Risultati | Risultati calcio 2026-27 assenti (archivio fermo ad agosto) | SBAGLIATA | football-data.co.uk è raggiungibile dal sistema automatico: ora scarica 16 campionati ogni martedì e venerdì | Fatto |
+| Metodi | Cartellini e arbitro: nessuna fonte | INCOMPLETA | football-data.co.uk ha l'arbitro per Inghilterra e Scozia e i cartellini per tutti i campionati | Test sui campionati inglesi; per la Serie A cercare le designazioni |
+| Metodi | Bet builder non misurabile | INCOMPLETA | Controllato solo su OddsPapi | Verificare su odds-api.io |
+| Metodi | Angoli: test solo gen-ago 2026 | INCOMPLETA | football-data 2026-27 ha gli angoli reali di set-dic | Estendere il test (Under angoli) |
+| Metodi | Giocatori NBA: nomi mancanti | SBAGLIATA | Risolto oggi: nomi dei giocatori da OddsPapi e scommesse abbinate ai punteggi veri | Fatto |
+| Metodi | F1: nessuno storico di quote, quindi niente ricostruzione del tipster | INCOMPLETA | Lo storico c'è su OddsPapi (a pagamento) | Ricostruire la stagione 2026 se approvi la spesa |
+| Metodi | Regola "quota sopra il giusto"; quote appena pubblicate; trading; squadre popolari; fine stagione; quarti di linea | CONFERMATA | Verdetti basati su dati completi |  |
+| Metodi | Favorita in trasferta Serie A; pareggio equilibrato | CONFERMATA | Ricontrollati oggi sulla stagione 2026-27 |  |
+| Metodi | Tennis Challenger: i tuoi siti non superano mai Pinnacle | CONFERMATA | Basato sulle quote di 3 tuoi siti su 18; con odds-api.io si possono controllare tutti | Ricontrollare con tutti i 18 siti |

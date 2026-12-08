@@ -1,0 +1,72 @@
+{
+ "solo passo libere (prima delle qualifiche)": {
+  "coef": {
+   "dp": 0.698
+  },
+  "n_test": 3703,
+  "accuratezza": 0.7122603294625979,
+  "brier": 0.19839830787832616
+ },
+ "solo qualifica (posizione)": {
+  "coef": {
+   "dq": 0.189
+  },
+  "n_test": 3703,
+  "accuratezza": 0.800702133405347,
+  "brier": 0.1503108850161802
+ },
+ "solo qualifica (distacco in %)": {
+  "coef": {
+   "dqg": 1.432
+  },
+  "n_test": 3703,
+  "accuratezza": 0.800702133405347,
+  "brier": 0.1552810420605596
+ },
+ "qualifica + passo libere": {
+  "coef": {
+   "dqg": 1.345,
+   "dp": 0.321
+  },
+  "n_test": 3703,
+  "accuratezza": 0.8004320820955981,
+  "brier": 0.155487182596715
+ },
+ "calibrazione_2026": {
+  "(0.0, 0.2]": {
+   "prevista": 0.06,
+   "reale": 0.142,
+   "n": 2464
+  },
+  "(0.2, 0.35]": {
+   "prevista": 0.27,
+   "reale": 0.238,
+   "n": 622
+  },
+  "(0.35, 0.5]": {
+   "prevista": 0.427,
+   "reale": 0.392,
+   "n": 617
+  },
+  "(0.5, 0.65]": {
+   "prevista": 0.573,
+   "reale": 0.608,
+   "n": 617
+  },
+  "(0.65, 0.8]": {
+   "prevista": 0.73,
+   "reale": 0.762,
+   "n": 622
+  },
+  "(0.8, 1.0]": {
+   "prevista": 0.94,
+   "reale": 0.858,
+   "n": 2464
+  }
+ },
+ "coppie_vicine_in_qualifica": {
+  "n": 486,
+  "acc_modello": 0.5987654320987654,
+  "acc_solo_qualifica": 0.588477366255144
+ }
+}
