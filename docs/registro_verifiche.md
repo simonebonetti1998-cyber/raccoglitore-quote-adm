@@ -74,3 +74,10 @@
 - 964 giocate, 75% giuste (dal 67% del 2023 all'80% del 2026); 57 multiple vinte su 145.
 - Limite: nel 2026 questa selezione dà l'80% di giuste, mentre le singole giocate con quote vere sono state giuste il 58%. La previsione ingenua è più ingenua del vero mercato: questi numeri sono ottimisti di 10-20 punti.
 - "Due auto a punti" dà il 56% in questa selezione: spostato a giallo.
+- Simulazione 2026 "per guadagnare di più" (7 varianti, 5.000 €):
+  - base +796 €;
+  - più giocate a weekend: +395 € (peggio);
+  - giocare anche dopo le libere: +1.250 €;
+  - libere più margine del 5% sulla quota minima: +1.450 € (+18%).
+  Variante scelta sul 2026, quindi ottimistica. Sul 2025 (3 GP) perde 318 € contro i +279 € della base. Da provare su carta a marzo accanto alla base.
+- Nota: la stessa variante gioca spesso lo stesso pilota in più testa a testa nello stesso GP: giocate legate fra loro.

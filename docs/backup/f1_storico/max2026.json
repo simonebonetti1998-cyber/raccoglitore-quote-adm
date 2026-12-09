@@ -1,0 +1,98 @@
+{
+ "A. Base (come nel PDF)": {
+  "singole": 48,
+  "vinte": 28,
+  "pct": 0.583,
+  "multiple": 11,
+  "mult_vinte": 3,
+  "giocato": 6475,
+  "saldo": 796,
+  "resa": 0.123,
+  "calo": 474,
+  "peggior": -277,
+  "forchetta": [
+   -692,
+   2349
+  ]
+ },
+ "B. Pi\u00f9 giocate a weekend (8, fino a 6 testa a testa)": {
+  "singole": 58,
+  "vinte": 32,
+  "pct": 0.552,
+  "multiple": 11,
+  "mult_vinte": 3,
+  "giocato": 7675,
+  "saldo": 395,
+  "resa": 0.051,
+  "calo": 841,
+  "peggior": -347,
+  "forchetta": [
+   -1162,
+   1976
+  ]
+ },
+ "C. Si gioca anche dopo le libere": {
+  "singole": 63,
+  "vinte": 38,
+  "pct": 0.603,
+  "multiple": 13,
+  "mult_vinte": 3,
+  "giocato": 8275,
+  "saldo": 1250,
+  "resa": 0.151,
+  "calo": 665,
+  "peggior": -425,
+  "forchetta": [
+   -819,
+   3285
+  ]
+ },
+ "D. B + C insieme": {
+  "singole": 76,
+  "vinte": 42,
+  "pct": 0.553,
+  "multiple": 13,
+  "mult_vinte": 3,
+  "giocato": 9725,
+  "saldo": 653,
+  "resa": 0.067,
+  "calo": 700,
+  "peggior": -425,
+  "forchetta": [
+   -1161,
+   2360
+  ]
+ },
+ "E. D + puntate sul capitale che cresce": {
+  "singole": 76,
+  "vinte": 42,
+  "pct": 0.553,
+  "multiple": 13,
+  "mult_vinte": 3,
+  "giocato": 10082,
+  "saldo": 603,
+  "resa": 0.06,
+  "calo": 759,
+  "peggior": -466,
+  "forchetta": [
+   -1346,
+   2422
+  ]
+ },
+ "F. D senza multipla": {
+  "singole": 76,
+  "vinte": 42,
+  "pct": 0.553,
+  "multiple": 0,
+  "mult_vinte": 0,
+  "giocato": 9400,
+  "saldo": 542,
+  "resa": 0.058,
+  "calo": 625,
+  "peggior": -400,
+  "forchetta": [
+   -1029,
+   1992
+  ]
+ }
+}
