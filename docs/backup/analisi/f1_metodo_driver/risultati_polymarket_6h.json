@@ -1,0 +1,48 @@
+{
+ "gare": 19,
+ "righe": 410,
+ "dopo le libere": {
+  "brier_mercato": 0.08557997890025575,
+  "brier_modello": 0.09482664932783272,
+  "corr_differenza_movimento": 0.1669139266273948,
+  "regola": {
+   "scommesse": 48,
+   "gare": 17,
+   "prezzo_medio": 0.26484375,
+   "vinte": 11,
+   "resa": -0.10731762942436247,
+   "resa_ic": [
+    -0.5647045807199135,
+    0.6118888926809268
+   ],
+   "clv": -0.02513082630537941,
+   "clv_ic": [
+    -0.22571459828993617,
+    0.1959865419579739
+   ],
+   "gare_con_clv_positivo": 6
+  }
+ },
+ "dopo le qualifiche": {
+  "brier_mercato": 0.07493940664961637,
+  "brier_modello": 0.07242679857154873,
+  "corr_differenza_movimento": 0.2295670231080536,
+  "regola": {
+   "scommesse": 50,
+   "gare": 18,
+   "prezzo_medio": 0.27064000000000005,
+   "vinte": 12,
+   "resa": 0.045831511454064694,
+   "resa_ic": [
+    -0.5278303440020709,
+    0.8241813998982873
+   ],
+   "clv": 0.041862593513251195,
+   "clv_ic": [
+    -0.014973187674279529,
+    0.11215413274432957
+   ],
+   "gare_con_clv_positivo": 11
+  }
+ }
+}

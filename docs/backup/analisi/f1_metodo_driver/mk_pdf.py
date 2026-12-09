@@ -1,6 +1,6 @@
 import json
 from reportlab.lib.pagesizes import A4
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, Image, KeepTogether
+from reportlab.platypus import PageBreak, SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, Image, KeepTogether
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.lib import colors
 from reportlab.lib.units import cm
@@ -51,6 +51,17 @@ st.append(tbl([['Passo','Quando'],
  ['Raccolta automatica dei prezzi Kalshi e Polymarket ogni ora nei weekend di gara','Da marzo 2027'],
  ['Quote F1 dei siti italiani: decidere su OddsPapi a pagamento (preventivo da chiedere) per confrontare anche i tuoi siti','Quando vuoi'],
  ['Verifica dal vivo: dopo ogni qualifica il modello indica le giocate, registrate prima della gara','Da marzo 2027']],[13*cm,4.6*cm]))
+st.append(PageBreak())
+st.append(P('7. Aggiornamento del 9 dicembre: Polymarket e una correzione importante',H1))
+st.append(P('Ho scaricato da Polymarket anche il mercato "podio" di 19 Gran Premi 2026. Poi ho rifatto il test con il prezzo letto a 2, 4 e 6 ore dalla qualifica: i prezzi sono orari, quindi a "+2 ore" il prezzo può essere ancora quello di durante o subito dopo la sessione.',B))
+st.append(tbl([['Prezzo letto','Mercato','Chi prevede meglio (errore)','Giocate','Valore sul prezzo finale','Resa sui risultati'],
+ ['+2 ore','Polymarket, 19 GP','Modello 0,072 contro 0,098','42','+38% (da +24% a +49%)','+33% (da -14% a +95%)'],
+ ['+4 ore','Polymarket, 19 GP','Modello 0,072 contro 0,075','45','+5% (da -3% a +13%)','0% (non significativo)'],
+ ['+6 ore','Polymarket, 19 GP','Modello 0,072 contro 0,075','50','+4% (da -2% a +11%)','+5% (non significativo)'],
+ ['+4 ore','Kalshi, 8 GP','Modello 0,072 contro 0,076','92','+11%','+17%'],
+ ['+6 ore','Kalshi, 8 GP','Modello 0,072 contro 0,076','87','+13%','+26%']],[2*cm,3*cm,3.8*cm,1.6*cm,3.6*cm,3.6*cm],fills=[(1,AMB),(2,RED),(3,RED)]))
+st.append(P('<b>Correzione onesta:</b> il +27% delle sezioni precedenti era gonfiato dal momento in cui leggevo il prezzo. Gran parte dell\'aggiustamento avviene <b>nelle prime 2-3 ore dopo la qualifica</b>. A 4-6 ore Polymarket ha già quasi raggiunto il modello (+4/5%, non significativo); su Kalshi, più piccolo, resta un ritardo (+11/13%) su 8 gare. '
+ '<b>Cosa significa:</b> la "finestra" stile Driver esiste, ma è <b>breve</b>. Serve agire subito dopo la qualifica, con dati minuto per minuto, che raccoglieremo dal vivo da marzo. Per ora nessuna regola è dimostrata.',B))
 def foot(c,d):
     c.setFont('Helvetica',8); c.setFillColor(colors.grey); c.drawString(2*cm,1.2*cm,'Progetto inefficienze bookmaker ADM - F1 metodo Driver'); c.drawRightString(19*cm,1.2*cm,f'pag. {d.page}')
 SimpleDocTemplate('f1_metodo_driver.pdf',pagesize=A4,leftMargin=1.8*cm,rightMargin=1.8*cm,topMargin=1.5*cm,bottomMargin=1.8*cm,title='F1: il metodo del Driver ricostruito dai dati').build(st,onFirstPage=foot,onLaterPages=foot)
