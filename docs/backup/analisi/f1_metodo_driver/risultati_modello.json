@@ -1,138 +1,138 @@
 {
  "top3": {
   "solo forma": {
-   "brier": 0.10070372171941137,
-   "logloss": 0.31839950556222874
+   "brier": 0.09475228580921513,
+   "logloss": 0.292469319668182
   },
   "stile Driver dopo le libere": {
-   "brier": 0.09604584427899295,
-   "logloss": 0.3123466462808832,
+   "brier": 0.09244007844795174,
+   "logloss": 0.2760101563339244,
    "coef": {
-    "forma": -0.171,
-    "affinita": -0.171,
-    "best_rel": 0.031,
-    "teor_rel": -1.222,
-    "passo_rel": -0.074,
-    "vst_rel": -0.03,
-    "deg_rel": -0.73
+    "forma": -0.159,
+    "affinita": -0.159,
+    "best_rel": -0.116,
+    "teor_rel": -1.258,
+    "passo_rel": -0.104,
+    "vst_rel": -0.028,
+    "deg_rel": -0.719
    }
   },
   "solo griglia": {
-   "brier": 0.07422118343778064,
-   "logloss": 0.2637094437008507
+   "brier": 0.06618282977892055,
+   "logloss": 0.205598199727598
   },
   "stile Driver dopo le qualifiche": {
-   "brier": 0.07703667030235675,
-   "logloss": 0.2718761128220127,
+   "brier": 0.07101837867130523,
+   "logloss": 0.21334275052954663,
    "coef": {
-    "forma": -0.081,
-    "affinita": -0.081,
-    "best_rel": 0.368,
-    "teor_rel": -0.594,
-    "passo_rel": -0.061,
-    "vst_rel": -0.066,
-    "deg_rel": -0.677,
-    "qrank": -0.421,
-    "qgap": -0.38
+    "forma": -0.079,
+    "affinita": -0.079,
+    "best_rel": 0.213,
+    "teor_rel": -0.657,
+    "passo_rel": -0.075,
+    "vst_rel": -0.073,
+    "deg_rel": -0.664,
+    "qrank": -0.484,
+    "qgap": 0.574
    }
   }
  },
  "top5": {
   "solo forma": {
-   "brier": 0.11247332571570746,
-   "logloss": 0.3524876532339752
+   "brier": 0.11205318876760706,
+   "logloss": 0.3458431450443941
   },
   "stile Driver dopo le libere": {
-   "brier": 0.09391566985734806,
-   "logloss": 0.309427524837708,
+   "brier": 0.09141637335703309,
+   "logloss": 0.2860810947200921,
    "coef": {
-    "forma": -0.172,
-    "affinita": -0.172,
-    "best_rel": -0.081,
-    "teor_rel": -1.471,
-    "passo_rel": -0.062,
-    "vst_rel": 0.035,
-    "deg_rel": -0.583
+    "forma": -0.143,
+    "affinita": -0.143,
+    "best_rel": -0.029,
+    "teor_rel": -1.551,
+    "passo_rel": -0.1,
+    "vst_rel": 0.038,
+    "deg_rel": -0.836
    }
   },
   "solo griglia": {
-   "brier": 0.08404492182732473,
-   "logloss": 0.28229015248324196
+   "brier": 0.08286210407694267,
+   "logloss": 0.26339699172465514
   },
   "stile Driver dopo le qualifiche": {
-   "brier": 0.07681518534292085,
-   "logloss": 0.2645585984759033,
+   "brier": 0.07524509275421713,
+   "logloss": 0.23786257201762173,
    "coef": {
-    "forma": -0.112,
-    "affinita": -0.112,
-    "best_rel": 0.222,
-    "teor_rel": -1.039,
-    "passo_rel": -0.036,
-    "vst_rel": 0.026,
-    "deg_rel": -0.507,
-    "qrank": -0.306,
-    "qgap": 0.234
+    "forma": -0.079,
+    "affinita": -0.079,
+    "best_rel": 0.334,
+    "teor_rel": -1.147,
+    "passo_rel": -0.073,
+    "vst_rel": 0.019,
+    "deg_rel": -0.743,
+    "qrank": -0.318,
+    "qgap": 0.26
    }
   }
  },
  "top10": {
   "solo forma": {
-   "brier": 0.16048657051426243,
-   "logloss": 0.4968177769972239
+   "brier": 0.16650565123497071,
+   "logloss": 0.5088529442831392
   },
   "stile Driver dopo le libere": {
-   "brier": 0.15285127736469833,
-   "logloss": 0.4733426337418251,
+   "brier": 0.15901960039583635,
+   "logloss": 0.5010828276910847,
    "coef": {
-    "forma": -0.096,
-    "affinita": -0.096,
-    "best_rel": -0.459,
-    "teor_rel": -0.784,
-    "passo_rel": -0.077,
-    "vst_rel": 0.046,
-    "deg_rel": -0.754
+    "forma": -0.085,
+    "affinita": -0.085,
+    "best_rel": -0.462,
+    "teor_rel": -0.697,
+    "passo_rel": -0.088,
+    "vst_rel": 0.032,
+    "deg_rel": -0.77
    }
   },
   "solo griglia": {
-   "brier": 0.13766263891834588,
-   "logloss": 0.4287786901265149
+   "brier": 0.1440678755588884,
+   "logloss": 0.4485653129075545
   },
   "stile Driver dopo le qualifiche": {
-   "brier": 0.13577554291382918,
-   "logloss": 0.42586328259079054,
+   "brier": 0.14182991982196766,
+   "logloss": 0.4421207949003872,
    "coef": {
-    "forma": -0.051,
-    "affinita": -0.051,
-    "best_rel": -0.301,
-    "teor_rel": -0.398,
+    "forma": -0.042,
+    "affinita": -0.042,
+    "best_rel": -0.287,
+    "teor_rel": -0.331,
     "passo_rel": -0.081,
-    "vst_rel": 0.059,
-    "deg_rel": -0.665,
-    "qrank": -0.217,
-    "qgap": -0.002
+    "vst_rel": 0.03,
+    "deg_rel": -0.637,
+    "qrank": -0.219,
+    "qgap": 0.195
    }
   }
  },
  "testa_a_testa": {
   "solo forma": {
-   "accuratezza": 0.7402795980777632,
-   "brier": 0.17679566292100934,
-   "coppie_test": 4578
+   "accuratezza": 0.7366723581863024,
+   "brier": 0.17884477588043904,
+   "coppie_test": 5271
   },
   "stile Driver dopo le libere": {
-   "accuratezza": 0.7774137177806902,
-   "brier": 0.16008510881683016,
-   "coppie_test": 4578
+   "accuratezza": 0.7734775184974388,
+   "brier": 0.1627638948634667,
+   "coppie_test": 5271
   },
   "solo griglia": {
-   "accuratezza": 0.7898645696810834,
-   "brier": 0.1573011445046813,
-   "coppie_test": 4578
+   "accuratezza": 0.7859988616960728,
+   "brier": 0.15732829051851172,
+   "coppie_test": 5271
   },
   "stile Driver dopo le qualifiche": {
-   "accuratezza": 0.799038881607689,
-   "brier": 0.1502285972640475,
-   "coppie_test": 4578
+   "accuratezza": 0.7890343388351356,
+   "brier": 0.15340516223238712,
+   "coppie_test": 5271
   }
  }
 }

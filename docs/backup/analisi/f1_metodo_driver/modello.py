@@ -12,6 +12,21 @@ fin['rank']=fin.sort_values(['giri','tcum'],ascending=[False,True]).groupby(['an
 fin['rank']=fin.groupby(['anno','gp'])['giri'].rank(ascending=False,method='first')  # placeholder overwritten below
 fin=fin.sort_values(['anno','gp','giri','tcum'],ascending=[True,True,False,True]); fin['rank']=fin.groupby(['anno','gp']).cumcount()+1
 maxg=fin.groupby(['anno','gp']).giri.transform('max'); fin['classificato']=fin.giri>=0.9*maxg
+# ---------- esito UFFICIALE da f1db (penalita' incluse): sostituisce il rank ricavato dai tempi
+import yaml as _y, glob as _g, unicodedata as _u
+_abbr={}
+for _f in _g.glob('/tmp/f1db/src/data/drivers/*.yml'):
+    _d=_y.safe_load(open(_f)); _abbr[_d['id']]=_d.get('abbreviation')
+def _n(s): return _u.normalize('NFKD',s).encode('ascii','ignore').decode().lower()
+_uff=[]
+for _y_ in (2025,2026):
+    for _rd in sorted(_g.glob(f'/tmp/f1db/src/data/seasons/{_y_}/races/*')):
+        _r=_y.safe_load(open(_rd+'/race.yml'))
+        for _i,_x in enumerate(_y.safe_load(open(_rd+'/race-results.yml')) or []):
+            _pos=_i+1
+            _uff.append(dict(anno=_y_,data_uff=pd.Timestamp(_r['date']),nome_uff=_n(_r['officialName']),drv=_abbr.get(_x['driverId']),rank_uff=_pos,
+                             classificato_uff=pd.notna(pd.to_numeric(_x.get('position'),errors='coerce'))))
+UFF=pd.DataFrame(_uff)
 Q=L[(L.ses=='Qualifying')&L.t.notna()].groupby(['anno','gp','drv']).t.min().rename('qbest').reset_index()
 Q['qgap']=Q.qbest/Q.groupby(['anno','gp']).qbest.transform('min')-1; Q['qrank']=Q.groupby(['anno','gp']).qbest.rank(method='first')
 # ---------- libere: passo lungo corretto (intercetta a gomma nuova), degrado, miglior giro, giro teorico, velocita'
@@ -45,15 +60,22 @@ F=pd.concat(feat)
 D=fin.merge(Q,on=['anno','gp','drv'],how='left').merge(F,on=['anno','gp','drv'],how='left')
 # ---------- data dei gp (f1db) per forma e affinita'
 def norm(s): return unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()
+GPID={'Abu Dhabi Grand Prix':'abu-dhabi','Australian Grand Prix':'australia','Austrian Grand Prix':'austria','Azerbaijan Grand Prix':'azerbaijan','Bahrain Grand Prix':'bahrain',
+ 'Barcelona Grand Prix':'barcelona-catalunya','Belgian Grand Prix':'belgium','British Grand Prix':'great-britain','Canadian Grand Prix':'canada','Chinese Grand Prix':'china',
+ 'Dutch Grand Prix':'netherlands','Emilia Romagna Grand Prix':'emilia-romagna','Hungarian Grand Prix':'hungary','Italian Grand Prix':'italy','Japanese Grand Prix':'japan',
+ 'Las Vegas Grand Prix':'las-vegas','Mexico City Grand Prix':'mexico','Miami Grand Prix':'miami','Monaco Grand Prix':'monaco','Qatar Grand Prix':'qatar',
+ 'Saudi Arabian Grand Prix':'saudi-arabia','Singapore Grand Prix':'singapore','Spanish Grand Prix':'spain','São Paulo Grand Prix':'sao-paulo','United States Grand Prix':'united-states'}
 dates={}
-for y in (2024,2025,2026):
-    races=[yaml.safe_load(open(rd+'/race.yml')) for rd in sorted(glob.glob(f'/tmp/f1db/src/data/seasons/{y}/races/*'))]
-    for gp in D[D.anno==y].gp.unique() if y>=2025 else []:
-        stem=norm(gp.replace(' Grand Prix','')).replace('mexico city','mexico').replace('sao paulo','paulo')
-        m=[r for r in races if stem.split()[0] in norm(r['officialName'])]
-        if m: dates[(y,gp)]=pd.Timestamp(m[0]['date'])
+for y in (2025,2026):
+    for rd in sorted(glob.glob(f'/tmp/f1db/src/data/seasons/{y}/races/*')):
+        r=yaml.safe_load(open(rd+'/race.yml'))
+        for nome,gid in GPID.items():
+            if r['grandPrixId']==gid: dates[(y,nome)]=pd.Timestamp(r['date'])
 D['data']=[dates.get((a,g)) for a,g in zip(D.anno,D.gp)]
 D=D.dropna(subset=['data']).sort_values('data')
+D=D.merge(UFF[['data_uff','drv','rank_uff','classificato_uff']],left_on=['data','drv'],right_on=['data_uff','drv'],how='left')
+print('esiti ufficiali trovati',D.rank_uff.notna().mean().round(3),'differenze di posizione',(D.rank_uff!=D['rank']).mean().round(3))
+D['rank']=D.rank_uff.fillna(D['rank']); D['classificato']=D.classificato_uff.fillna(D.classificato).astype(bool); D=D.drop(columns=['data_uff','rank_uff','classificato_uff'])
 D['forma']=D.groupby('drv')['rank'].transform(lambda s: s.shift(1).rolling(4,min_periods=1).mean())
 D['forma_team']=D.groupby(['team','anno'])['rank'].transform(lambda s: s.shift(2).rolling(8,min_periods=2).mean()) if 'team' in D else np.nan
 # team per pilota dalle libere

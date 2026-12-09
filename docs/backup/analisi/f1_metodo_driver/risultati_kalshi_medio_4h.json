@@ -3,59 +3,59 @@
  "gare": 8,
  "dopo le libere": {
   "brier_mercato": 0.08192565656565656,
-  "brier_modello": 0.08886228037682022,
-  "brier_media_50_50": 0.08089568214582579,
-  "corr_differenza_movimento": 0.07833335756760551,
+  "brier_modello": 0.09072585724000917,
+  "brier_media_50_50": 0.08201375894331128,
+  "corr_differenza_movimento": 0.08565370649279662,
   "regola": {
-   "scommesse": 78,
+   "scommesse": 94,
    "gare": 8,
-   "prezzo_medio": 0.42217948717948717,
-   "vinte": 39,
-   "resa_su_risultati": 0.29923859576975503,
-   "movimento_medio_prezzo_dopo": -0.004807692307692307,
-   "resa_su_prezzo_finale_(clv)": 0.03551415230271122
+   "prezzo_medio": 0.42882978723404275,
+   "vinte": 46,
+   "resa_su_risultati": 0.36619009703869965,
+   "movimento_medio_prezzo_dopo": -0.000957446808510635,
+   "resa_su_prezzo_finale_(clv)": 0.058646412490881566
   },
   "per_mercato": {
    "3": {
-    "n": 23,
-    "resa": 0.9108522217596707
+    "n": 27,
+    "resa": 0.7735753234465642
    },
    "5": {
-    "n": 32,
-    "resa": 0.03873474140292654
+    "n": 37,
+    "resa": 0.47047257776592843
    },
    "10": {
-    "n": 23,
-    "resa": 0.05006511498586152
+    "n": 30,
+    "resa": -0.12907166629196068
    }
   }
  },
  "dopo le qualifiche": {
   "brier_mercato": 0.0761770202020202,
-  "brier_modello": 0.07218653954898496,
-  "brier_media_50_50": 0.07129226933953944,
-  "corr_differenza_movimento": 0.34719068020091387,
+  "brier_modello": 0.07344112427987327,
+  "brier_media_50_50": 0.07220685731696362,
+  "corr_differenza_movimento": 0.36922786360962273,
   "regola": {
-   "scommesse": 92,
+   "scommesse": 100,
    "gare": 8,
-   "prezzo_medio": 0.43652173913043474,
-   "vinte": 48,
-   "resa_su_risultati": 0.17074839806397832,
-   "movimento_medio_prezzo_dopo": 0.02228260869565218,
-   "resa_su_prezzo_finale_(clv)": 0.11032806679832212
+   "prezzo_medio": 0.4057,
+   "vinte": 46,
+   "resa_su_risultati": 0.05019979218139478,
+   "movimento_medio_prezzo_dopo": 0.021550000000000003,
+   "resa_su_prezzo_finale_(clv)": 0.11364957919765051
   },
   "per_mercato": {
    "3": {
-    "n": 23,
-    "resa": 0.06053090132374021
+    "n": 26,
+    "resa": -0.10885540439241458
    },
    "5": {
-    "n": 30,
-    "resa": 0.33493352128014503
+    "n": 31,
+    "resa": 0.24477908463889708
    },
    "10": {
-    "n": 39,
-    "resa": 0.10945221161629808
+    "n": 43,
+    "resa": 0.006094607175266176
    }
   }
  }

@@ -1,0 +1,206 @@
+{
+ "+4h p_sim": {
+  "giocate": 38,
+  "gare": 11,
+  "vinte": 20,
+  "quota_media": 1.8899991275664105,
+  "resa_a_puntata_fissa": -0.13936651330786357,
+  "clv": 0.042406108766446196,
+  "capitale_finale_da_100": 85.5,
+  "andamento": [
+   94.1,
+   91.3,
+   79.7,
+   77.3,
+   79.0,
+   81.3,
+   80.5,
+   77.3,
+   79.5,
+   80.3,
+   85.5
+  ],
+  "per_fonte": {
+   "Kalshi": {
+    "size": 27,
+    "mean": -0.069
+   },
+   "Polymarket": {
+    "size": 11,
+    "mean": -0.313
+   }
+  }
+ },
+ "+4h p_qua": {
+  "giocate": 59,
+  "gare": 13,
+  "vinte": 32,
+  "quota_media": 1.8579629643746238,
+  "resa_a_puntata_fissa": -0.10754440595402683,
+  "clv": 0.002030751809258553,
+  "capitale_finale_da_100": 86.9,
+  "andamento": [
+   100.7,
+   94.6,
+   91.8,
+   87.3,
+   86.6,
+   90.4,
+   93.4,
+   95.8,
+   92.9,
+   82.4,
+   84.5,
+   81.0,
+   86.9
+  ],
+  "per_fonte": {
+   "Kalshi": {
+    "size": 39,
+    "mean": 0.047
+   },
+   "Polymarket": {
+    "size": 20,
+    "mean": -0.409
+   }
+  }
+ },
+ "+4h media": {
+  "giocate": 51,
+  "gare": 14,
+  "vinte": 29,
+  "quota_media": 1.8627147440214105,
+  "resa_a_puntata_fissa": -0.04689734263847227,
+  "clv": 0.012977379923708366,
+  "capitale_finale_da_100": 94.2,
+  "andamento": [
+   99.6,
+   94.7,
+   91.9,
+   85.4,
+   84.7,
+   86.5,
+   90.0,
+   89.0,
+   92.0,
+   90.2,
+   85.2,
+   87.7,
+   88.7,
+   94.2
+  ],
+  "per_fonte": {
+   "Kalshi": {
+    "size": 32,
+    "mean": 0.095
+   },
+   "Polymarket": {
+    "size": 19,
+    "mean": -0.287
+   }
+  }
+ },
+ "+6h p_sim": {
+  "giocate": 39,
+  "gare": 11,
+  "vinte": 20,
+  "quota_media": 1.9672940538896053,
+  "resa_a_puntata_fissa": -0.13150029086112053,
+  "clv": 0.03292417261600388,
+  "capitale_finale_da_100": 88.3,
+  "andamento": [
+   93.2,
+   90.4,
+   87.7,
+   81.5,
+   84.5,
+   82.0,
+   80.4,
+   78.8,
+   80.6,
+   81.3,
+   88.3
+  ],
+  "per_fonte": {
+   "Kalshi": {
+    "size": 30,
+    "mean": -0.007
+   },
+   "Polymarket": {
+    "size": 9,
+    "mean": -0.546
+   }
+  }
+ },
+ "+6h p_qua": {
+  "giocate": 60,
+  "gare": 15,
+  "vinte": 33,
+  "quota_media": 1.8840521709558375,
+  "resa_a_puntata_fissa": -0.06871293932595267,
+  "clv": 0.01747525323422266,
+  "capitale_finale_da_100": 90.5,
+  "andamento": [
+   100.5,
+   94.4,
+   91.6,
+   86.4,
+   88.1,
+   88.9,
+   86.3,
+   90.9,
+   90.9,
+   94.6,
+   91.8,
+   84.4,
+   87.4,
+   83.6,
+   90.5
+  ],
+  "per_fonte": {
+   "Kalshi": {
+    "size": 40,
+    "mean": 0.024
+   },
+   "Polymarket": {
+    "size": 20,
+    "mean": -0.254
+   }
+  }
+ },
+ "+6h media": {
+  "giocate": 50,
+  "gare": 14,
+  "vinte": 30,
+  "quota_media": 1.9214261982425398,
+  "resa_a_puntata_fissa": 0.04025502630652035,
+  "clv": 0.02705863379127481,
+  "capitale_finale_da_100": 104.6,
+  "andamento": [
+   99.0,
+   96.0,
+   93.2,
+   88.1,
+   89.9,
+   87.2,
+   90.5,
+   94.8,
+   98.0,
+   95.1,
+   91.7,
+   95.8,
+   96.6,
+   104.6
+  ],
+  "per_fonte": {
+   "Kalshi": {
+    "size": 35,
+    "mean": 0.144
+   },
+   "Polymarket": {
+    "size": 15,
+    "mean": -0.201
+   }
+  }
+ }
+}

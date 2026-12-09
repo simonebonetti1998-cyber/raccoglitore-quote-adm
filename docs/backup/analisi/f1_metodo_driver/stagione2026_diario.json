@@ -1,0 +1,276 @@
+[
+ {
+  "gp":"Australian Grand Prix",
+  "data":"2026-03-08",
+  "singole":0,
+  "vinte":0,
+  "puntato":0.0,
+  "profitto":0.0,
+  "capitale":100.0,
+  "multipla":null
+ },
+ {
+  "gp":"Chinese Grand Prix",
+  "data":"2026-03-15",
+  "singole":1,
+  "vinte":1,
+  "puntato":3.0,
+  "profitto":2.17,
+  "capitale":102.17,
+  "multipla":null
+ },
+ {
+  "gp":"Japanese Grand Prix",
+  "data":"2026-03-29",
+  "singole":0,
+  "vinte":0,
+  "puntato":0.0,
+  "profitto":0.0,
+  "capitale":102.17,
+  "multipla":null
+ },
+ {
+  "gp":"Miami Grand Prix",
+  "data":"2026-05-03",
+  "singole":0,
+  "vinte":0,
+  "puntato":0.0,
+  "profitto":0.0,
+  "capitale":102.17,
+  "multipla":null
+ },
+ {
+  "gp":"Canadian Grand Prix",
+  "data":"2026-05-24",
+  "singole":0,
+  "vinte":0,
+  "puntato":0.0,
+  "profitto":0.0,
+  "capitale":102.17,
+  "multipla":null
+ },
+ {
+  "gp":"Monaco Grand Prix",
+  "data":"2026-06-07",
+  "singole":0,
+  "vinte":0,
+  "puntato":0.0,
+  "profitto":0.0,
+  "capitale":102.17,
+  "multipla":null
+ },
+ {
+  "gp":"Barcelona Grand Prix",
+  "data":"2026-06-14",
+  "singole":0,
+  "vinte":0,
+  "puntato":0.0,
+  "profitto":0.0,
+  "capitale":102.17,
+  "multipla":null
+ },
+ {
+  "gp":"Austrian Grand Prix",
+  "data":"2026-06-28",
+  "singole":1,
+  "vinte":0,
+  "puntato":3.07,
+  "profitto":-3.07,
+  "capitale":99.1,
+  "multipla":null
+ },
+ {
+  "gp":"British Grand Prix",
+  "data":"2026-07-05",
+  "singole":0,
+  "vinte":0,
+  "puntato":0.0,
+  "profitto":0.0,
+  "capitale":99.1,
+  "multipla":null
+ },
+ {
+  "gp":"Belgian Grand Prix",
+  "data":"2026-07-19",
+  "singole":0,
+  "vinte":0,
+  "puntato":0.0,
+  "profitto":0.0,
+  "capitale":99.1,
+  "multipla":null
+ },
+ {
+  "gp":"Hungarian Grand Prix",
+  "data":"2026-07-26",
+  "singole":2,
+  "vinte":1,
+  "puntato":3.79,
+  "profitto":0.45,
+  "capitale":99.55,
+  "multipla":{
+   "selezioni":"Vincente NOR + Podio HAM",
+   "quota":5.93,
+   "puntata":0.5,
+   "vinta":false,
+   "profitto":-0.5
+  }
+ },
+ {
+  "gp":"Dutch Grand Prix",
+  "data":"2026-08-23",
+  "singole":0,
+  "vinte":0,
+  "puntato":0.0,
+  "profitto":0.0,
+  "capitale":99.55,
+  "multipla":null
+ },
+ {
+  "gp":"Italian Grand Prix",
+  "data":"2026-09-06",
+  "singole":0,
+  "vinte":0,
+  "puntato":0.0,
+  "profitto":0.0,
+  "capitale":99.55,
+  "multipla":null
+ },
+ {
+  "gp":"Azerbaijan Grand Prix",
+  "data":"2026-09-26",
+  "singole":2,
+  "vinte":1,
+  "puntato":6.48,
+  "profitto":2.45,
+  "capitale":101.99,
+  "multipla":{
+   "selezioni":"Podio LEC + Podio VER",
+   "quota":7.56,
+   "puntata":0.5,
+   "vinta":false,
+   "profitto":-0.5
+  }
+ },
+ {
+  "gp":"Bahrain Grand Prix",
+  "data":"2026-10-04",
+  "singole":3,
+  "vinte":0,
+  "puntato":9.69,
+  "profitto":-9.69,
+  "capitale":92.3,
+  "multipla":{
+   "selezioni":"Primi 5 PIA + Podio VER + Primi 10 GAS",
+   "quota":8.01,
+   "puntata":0.51,
+   "vinta":false,
+   "profitto":-0.51
+  }
+ },
+ {
+  "gp":"Singapore Grand Prix",
+  "data":"2026-10-11",
+  "singole":3,
+  "vinte":2,
+  "puntato":8.77,
+  "profitto":-1.36,
+  "capitale":90.95,
+  "multipla":{
+   "selezioni":"Primi 10 GAS + Primi 10 NOR + Primi 10 LEC",
+   "quota":3.89,
+   "puntata":0.46,
+   "vinta":false,
+   "profitto":-0.46
+  }
+ },
+ {
+  "gp":"United States Grand Prix",
+  "data":"2026-10-25",
+  "singole":2,
+  "vinte":2,
+  "puntato":5.91,
+  "profitto":4.7,
+  "capitale":95.65,
+  "multipla":{
+   "selezioni":"Podio LEC + Primi 10 PIA",
+   "quota":2.8,
+   "puntata":0.45,
+   "vinta":true,
+   "profitto":0.81
+  }
+ },
+ {
+  "gp":"Mexico City Grand Prix",
+  "data":"2026-11-01",
+  "singole":1,
+  "vinte":0,
+  "puntato":2.87,
+  "profitto":-2.87,
+  "capitale":92.78,
+  "multipla":null
+ },
+ {
+  "gp":"São Paulo Grand Prix",
+  "data":"2026-11-08",
+  "singole":6,
+  "vinte":4,
+  "puntato":17.14,
+  "profitto":0.56,
+  "capitale":93.34,
+  "multipla":{
+   "selezioni":"Podio RUS + Primi 10 LAW + Primi 10 BEA",
+   "quota":12.5,
+   "puntata":0.46,
+   "vinta":false,
+   "profitto":-0.46
+  }
+ },
+ {
+  "gp":"Las Vegas Grand Prix",
+  "data":"2026-11-22",
+  "singole":2,
+  "vinte":2,
+  "puntato":6.07,
+  "profitto":2.71,
+  "capitale":96.04,
+  "multipla":{
+   "selezioni":"Primi 10 GAS + Primi 5 ANT",
+   "quota":1.96,
+   "puntata":0.47,
+   "vinta":true,
+   "profitto":0.45
+  }
+ },
+ {
+  "gp":"Qatar Grand Prix",
+  "data":"2026-11-29",
+  "singole":5,
+  "vinte":4,
+  "puntato":13.64,
+  "profitto":11.55,
+  "capitale":107.59,
+  "multipla":{
+   "selezioni":"Primi 10 BOR + Primi 5 PIA + Primi 10 LAW",
+   "quota":7.72,
+   "puntata":0.48,
+   "vinta":true,
+   "profitto":3.22
+  }
+ },
+ {
+  "gp":"Abu Dhabi Grand Prix",
+  "data":"2026-12-06",
+  "singole":3,
+  "vinte":1,
+  "puntato":10.23,
+  "profitto":-4.19,
+  "capitale":103.4,
+  "multipla":{
+   "selezioni":"Primi 10 HUL + Podio RUS + Primi 5 NOR",
+   "quota":10.93,
+   "puntata":0.54,
+   "vinta":false,
+   "profitto":-0.54
+  }
+ }
+]

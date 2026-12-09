@@ -1,0 +1,36 @@
+{
+ "gran_premi": 22,
+ "singole": 31,
+ "vinte": 18,
+ "quota_media": 1.9603225806451612,
+ "puntato_totale": 86.28999999999999,
+ "profitto_singole": 1.9100000000000015,
+ "resa_singole": 0.022134662185653048,
+ "multiple": 9,
+ "multiple_vinte": 3,
+ "profitto_multiple": 1.5100000000000002,
+ "capitale_finale": 103.4,
+ "clv_medio": 0.056243548387096796,
+ "per_mercato": {
+  "Podio": {
+   "n": 10,
+   "vinte": 3,
+   "resa": -0.276
+  },
+  "Primi 10": {
+   "n": 14,
+   "vinte": 9,
+   "resa": 0.025
+  },
+  "Primi 5": {
+   "n": 6,
+   "vinte": 5,
+   "resa": 0.322
+  },
+  "Vincente": {
+   "n": 1,
+   "vinte": 1,
+   "resa": 1.965
+  }
+ }
+}

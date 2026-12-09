@@ -1,0 +1,71 @@
+{
+ "coef": {
+  "qrank": 0.486,
+  "forma": 0.13,
+  "affinita": 0.13,
+  "teor_rel": 0.719,
+  "passo_rel": 0.174,
+  "deg_rel": 2.147,
+  "vst_rel": -0.013
+ },
+ "rumore": 2.5,
+ "sorpassi_meno_griglia": {
+  "istanbul": 0.46,
+  "las-vegas": 0.48,
+  "hockenheimring": 0.48,
+  "zandvoort": 0.67,
+  "sirius": 0.69
+ },
+ "sorpassi_piu_griglia": {
+  "suzuka": 0.84,
+  "catalunya": 0.84,
+  "portimao": 0.85,
+  "monaco": 0.87,
+  "mugello": 0.92
+ },
+ "top3_brier": {
+  "simulatore": 0.06978172218253968,
+  "logistico": 0.07101837867130524
+ },
+ "top5_brier": {
+  "simulatore": 0.07607749206349206,
+  "logistico": 0.07524509275421713
+ },
+ "top10_brier": {
+  "simulatore": 0.13850610765873014,
+  "logistico": 0.14182991982196766
+ },
+ "h2h_compagni": {
+  "n": 251,
+  "acc_simulatore": 0.6334661354581673,
+  "acc_qualifica": 0.6533864541832669,
+  "brier": 0.22050289804780876
+ },
+ "calibrazione_podio": {
+  "(0.0, 0.1]": {
+   "prevista": 0.013,
+   "reale": 0.004,
+   "n": 231
+  },
+  "(0.1, 0.3]": {
+   "prevista": 0.206,
+   "reale": 0.214,
+   "n": 56
+  },
+  "(0.3, 0.5]": {
+   "prevista": 0.39,
+   "reale": 0.444,
+   "n": 54
+  },
+  "(0.5, 0.7]": {
+   "prevista": 0.591,
+   "reale": 0.55,
+   "n": 40
+  },
+  "(0.7, 0.9]": {
+   "prevista": 0.763,
+   "reale": 0.769,
+   "n": 13
+  }
+ }
+}
