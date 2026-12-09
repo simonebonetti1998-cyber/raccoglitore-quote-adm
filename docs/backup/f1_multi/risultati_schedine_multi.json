@@ -1,0 +1,314 @@
+{
+ "qualifiche|attuale": {
+  "1000": [
+   {
+    "anno": 2025,
+    "gp_giocati": 4,
+    "singole": 13,
+    "vinte": 8,
+    "multiple": 5,
+    "multiple_vinte": 2,
+    "giocato": 235,
+    "vinto": 260,
+    "saldo": 25,
+    "resa": 0.107,
+    "peggior_weekend": -10,
+    "calo_massimo": 17,
+    "forchetta": [
+     -34,
+     113
+    ]
+   },
+   {
+    "anno": 2026,
+    "gp_giocati": 21,
+    "singole": 69,
+    "vinte": 37,
+    "multiple": 12,
+    "multiple_vinte": 5,
+    "giocato": 1070,
+    "vinto": 1146,
+    "saldo": 76,
+    "resa": 0.071,
+    "peggior_weekend": -30,
+    "calo_massimo": 115,
+    "forchetta": [
+     -129,
+     324
+    ]
+   }
+  ],
+  "5000": [
+   {
+    "anno": 2025,
+    "gp_giocati": 4,
+    "singole": 13,
+    "vinte": 8,
+    "multiple": 5,
+    "multiple_vinte": 2,
+    "giocato": 1175,
+    "vinto": 1301,
+    "saldo": 126,
+    "resa": 0.107,
+    "peggior_weekend": -50,
+    "calo_massimo": 85,
+    "forchetta": [
+     -170,
+     565
+    ]
+   },
+   {
+    "anno": 2026,
+    "gp_giocati": 21,
+    "singole": 69,
+    "vinte": 37,
+    "multiple": 12,
+    "multiple_vinte": 5,
+    "giocato": 5350,
+    "vinto": 5732,
+    "saldo": 382,
+    "resa": 0.071,
+    "peggior_weekend": -151,
+    "calo_massimo": 574,
+    "forchetta": [
+     -645,
+     1618
+    ]
+   }
+  ]
+ },
+ "qualifiche|nuovo": {
+  "1000": [
+   {
+    "anno": 2025,
+    "gp_giocati": 3,
+    "singole": 8,
+    "vinte": 7,
+    "multiple": 5,
+    "multiple_vinte": 2,
+    "giocato": 265,
+    "vinto": 360,
+    "saldo": 95,
+    "resa": 0.358,
+    "peggior_weekend": 11,
+    "calo_massimo": 0,
+    "forchetta": [
+     34,
+     178
+    ]
+   },
+   {
+    "anno": 2026,
+    "gp_giocati": 17,
+    "singole": 43,
+    "vinte": 26,
+    "multiple": 12,
+    "multiple_vinte": 5,
+    "giocato": 1130,
+    "vinto": 1312,
+    "saldo": 182,
+    "resa": 0.161,
+    "peggior_weekend": -40,
+    "calo_massimo": 83,
+    "forchetta": [
+     -80,
+     484
+    ]
+   }
+  ],
+  "5000": [
+   {
+    "anno": 2025,
+    "gp_giocati": 3,
+    "singole": 8,
+    "vinte": 7,
+    "multiple": 5,
+    "multiple_vinte": 2,
+    "giocato": 1325,
+    "vinto": 1799,
+    "saldo": 474,
+    "resa": 0.358,
+    "peggior_weekend": 57,
+    "calo_massimo": 0,
+    "forchetta": [
+     172,
+     891
+    ]
+   },
+   {
+    "anno": 2026,
+    "gp_giocati": 17,
+    "singole": 43,
+    "vinte": 26,
+    "multiple": 12,
+    "multiple_vinte": 5,
+    "giocato": 5650,
+    "vinto": 6560,
+    "saldo": 910,
+    "resa": 0.161,
+    "peggior_weekend": -200,
+    "calo_massimo": 414,
+    "forchetta": [
+     -400,
+     2419
+    ]
+   }
+  ]
+ },
+ "libere|attuale": {
+  "1000": [
+   {
+    "anno": 2025,
+    "gp_giocati": 4,
+    "singole": 14,
+    "vinte": 8,
+    "multiple": 4,
+    "multiple_vinte": 2,
+    "giocato": 215,
+    "vinto": 228,
+    "saldo": 13,
+    "resa": 0.059,
+    "peggior_weekend": -6,
+    "calo_massimo": 14,
+    "forchetta": [
+     -22,
+     76
+    ]
+   },
+   {
+    "anno": 2026,
+    "gp_giocati": 21,
+    "singole": 63,
+    "vinte": 31,
+    "multiple": 10,
+    "multiple_vinte": 4,
+    "giocato": 925,
+    "vinto": 985,
+    "saldo": 60,
+    "resa": 0.065,
+    "peggior_weekend": -45,
+    "calo_massimo": 84,
+    "forchetta": [
+     -155,
+     269
+    ]
+   }
+  ],
+  "5000": [
+   {
+    "anno": 2025,
+    "gp_giocati": 4,
+    "singole": 14,
+    "vinte": 8,
+    "multiple": 4,
+    "multiple_vinte": 2,
+    "giocato": 1075,
+    "vinto": 1138,
+    "saldo": 63,
+    "resa": 0.059,
+    "peggior_weekend": -31,
+    "calo_massimo": 71,
+    "forchetta": [
+     -110,
+     379
+    ]
+   },
+   {
+    "anno": 2026,
+    "gp_giocati": 21,
+    "singole": 63,
+    "vinte": 31,
+    "multiple": 10,
+    "multiple_vinte": 4,
+    "giocato": 4625,
+    "vinto": 4925,
+    "saldo": 300,
+    "resa": 0.065,
+    "peggior_weekend": -225,
+    "calo_massimo": 422,
+    "forchetta": [
+     -775,
+     1346
+    ]
+   }
+  ]
+ },
+ "libere|nuovo": {
+  "1000": [
+   {
+    "anno": 2025,
+    "gp_giocati": 3,
+    "singole": 8,
+    "vinte": 4,
+    "multiple": 4,
+    "multiple_vinte": 2,
+    "giocato": 210,
+    "vinto": 191,
+    "saldo": -19,
+    "resa": -0.09,
+    "peggior_weekend": -13,
+    "calo_massimo": 20,
+    "forchetta": [
+     -39,
+     2
+    ]
+   },
+   {
+    "anno": 2026,
+    "gp_giocati": 15,
+    "singole": 38,
+    "vinte": 24,
+    "multiple": 10,
+    "multiple_vinte": 4,
+    "giocato": 920,
+    "vinto": 1106,
+    "saldo": 186,
+    "resa": 0.202,
+    "peggior_weekend": -30,
+    "calo_massimo": 68,
+    "forchetta": [
+     -18,
+     381
+    ]
+   }
+  ],
+  "5000": [
+   {
+    "anno": 2025,
+    "gp_giocati": 3,
+    "singole": 8,
+    "vinte": 4,
+    "multiple": 4,
+    "multiple_vinte": 2,
+    "giocato": 1050,
+    "vinto": 955,
+    "saldo": -95,
+    "resa": -0.09,
+    "peggior_weekend": -65,
+    "calo_massimo": 99,
+    "forchetta": [
+     -194,
+     12
+    ]
+   },
+   {
+    "anno": 2026,
+    "gp_giocati": 15,
+    "singole": 38,
+    "vinte": 24,
+    "multiple": 10,
+    "multiple_vinte": 4,
+    "giocato": 4600,
+    "vinto": 5531,
+    "saldo": 931,
+    "resa": 0.202,
+    "peggior_weekend": -150,
+    "calo_massimo": 340,
+    "forchetta": [
+     -88,
+     1907
+    ]
+   }
+  ]
+ }
+}

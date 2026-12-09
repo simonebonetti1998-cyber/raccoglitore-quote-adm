@@ -36,3 +36,18 @@
 - Risultato: 68 singole (40 vinte), 8 multiple (3 vinte), 4 doppie (2 vinte). Capitale 100 → 122,2. Forchetta 95% della resa (bootstrap sui weekend): da −4,5% a +46%. Le stelle sono monotone: le previsioni si avverano il 53% con 1 stella e il 95% con 5 stelle.
 - Regole scelte dopo aver visto il 2026: −1 stella a pole e podio; massimo 3 H2H per weekend. Da confermare in diretta nel 2027.
 - Ancora aperto: 7 GP su 24 senza i prezzi di pole e scuderia su Polymarket (si può rilanciare il download).
+
+## 2026-12-09 pomeriggio - Mercati migliori su più stagioni (finestra mobile)
+- Dati 2022-2026 (TracingInsights e f1db). Ogni anno 2023-2026 è previsto solo con gli anni precedenti.
+- Stelle monotone e calibrate in TUTTI e 4 gli anni. 5★ avverate 90-93%, 1★ 54-58%.
+- Mercati verdi (3★+ giuste 74-88%): H2H scuderie, H2H piloti/compagni, H2H qualifica compagni, primi 6/10, Q3, primi 6 in qualifica, doppio arrivo a punti.
+- Mercati rossi: vincente, pole, giro veloce, pilota classificato, poleman vince (nessuna previsione 3★ o nessun vantaggio). SC, VSC e rossa esclusi.
+- Dopo le qualifiche il modello di gara rende quanto la sola griglia (skill ≈ 0). Il vantaggio vero sta PRIMA delle qualifiche: il modello sulle libere batte la forma del 5-10%.
+- Soldi (schema nuovo, 5.000 €, solo mercati verdi con quote vere):
+  - 2026: +910 € su 5.650 € giocati (+16%), 17 GP, forchetta da −400 a +2.419 €;
+  - 2025: +474 € su 3 GP soltanto;
+  - 2024: nessuna quota vera.
+  Il vecchio +1.489 € (v2) era gonfiato da regole scelte sul 2026 e dai mercati delle scuderie.
+- Vincente gruppo: trovati solo 5 gruppi veri, 1 previsione giusta su 5. Da raccogliere in diretta.
+- Tentativo di scaricare articoli di news.bet365.com via Actions: negato dal sistema; non ripetuto.
+- Da fare: anni 2019-2022 (clonare TracingInsights 2018-2021), opzioni per le quote ADM in diretta (Betfair Exchange .it, OddsPapi a pagamento), registrazione dei gruppi veri da marzo.

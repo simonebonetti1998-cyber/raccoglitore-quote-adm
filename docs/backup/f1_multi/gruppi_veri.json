@@ -1,0 +1,163 @@
+[
+ {
+  "anno": 2026,
+  "gp": "barcelona-catalunya",
+  "gruppo": "Gruppo 2 (bet365)",
+  "piloti": [
+   "VER",
+   "PIA",
+   "LEC",
+   "HAD"
+  ],
+  "p_dopo_quali": {
+   "VER": 0.2648333333333333,
+   "PIA": 0.4005,
+   "LEC": 0.164,
+   "HAD": 0.17066666666666666
+  },
+  "p_dopo_libere": {
+   "VER": 0.0975,
+   "PIA": 0.432,
+   "LEC": 0.4056666666666667,
+   "HAD": 0.06483333333333334
+  },
+  "arrivo": {
+   "VER": 4,
+   "PIA": 5,
+   "LEC": 15,
+   "HAD": 6
+  },
+  "vincitore": "VER",
+  "quota_citata": null
+ },
+ {
+  "anno": 2026,
+  "gp": "barcelona-catalunya",
+  "gruppo": "Gruppo 3 (bet365)",
+  "piloti": [
+   "LAW",
+   "HUL",
+   "LIN",
+   "BOR"
+  ],
+  "p_dopo_quali": {
+   "LAW": 0.5148333333333334,
+   "HUL": 0.26216666666666666,
+   "LIN": 0.104,
+   "BOR": 0.119
+  },
+  "p_dopo_libere": {
+   "LAW": 0.382,
+   "HUL": 0.22883333333333333,
+   "LIN": 0.15316666666666667,
+   "BOR": 0.236
+  },
+  "arrivo": {
+   "LAW": 8,
+   "HUL": 20,
+   "LIN": 9,
+   "BOR": 11
+  },
+  "vincitore": "LAW",
+  "quota_citata": null
+ },
+ {
+  "anno": 2026,
+  "gp": "great-britain",
+  "gruppo": "Gruppo 4 (bet365)",
+  "piloti": [
+   "HUL",
+   "BEA",
+   "SAI",
+   "ALB"
+  ],
+  "p_dopo_quali": {
+   "HUL": 0.43916666666666665,
+   "BEA": 0.21616666666666667,
+   "SAI": 0.20766666666666667,
+   "ALB": 0.137
+  },
+  "p_dopo_libere": {
+   "HUL": 0.4595,
+   "BEA": 0.1455,
+   "SAI": 0.22533333333333333,
+   "ALB": 0.16966666666666666
+  },
+  "arrivo": {
+   "HUL": 22,
+   "BEA": 12,
+   "SAI": 17,
+   "ALB": 21
+  },
+  "vincitore": "BEA",
+  "quota_citata": null
+ },
+ {
+  "anno": 2025,
+  "gp": "qatar",
+  "gruppo": "Gruppo 2 (Ladbrokes)",
+  "piloti": [
+   "ALO",
+   "HAD",
+   "SAI",
+   "LEC"
+  ],
+  "p_dopo_quali": {
+   "ALO": 0.1605,
+   "HAD": 0.32616666666666666,
+   "SAI": 0.20233333333333334,
+   "LEC": 0.311
+  },
+  "p_dopo_libere": {
+   "ALO": 0.16816666666666666,
+   "HAD": 0.14216666666666666,
+   "SAI": 0.12683333333333333,
+   "LEC": 0.5628333333333333
+  },
+  "arrivo": {
+   "ALO": 7,
+   "HAD": 18,
+   "SAI": 3,
+   "LEC": 8
+  },
+  "vincitore": "SAI",
+  "quota_citata": [
+   "ALO",
+   8.0
+  ]
+ },
+ {
+  "anno": 2025,
+  "gp": "qatar",
+  "gruppo": "Gruppo 3 (Unibet)",
+  "piloti": [
+   "ALB",
+   "LAW",
+   "BEA",
+   "TSU"
+  ],
+  "p_dopo_quali": {
+   "ALB": 0.10416666666666667,
+   "LAW": 0.22783333333333333,
+   "BEA": 0.558,
+   "TSU": 0.11
+  },
+  "p_dopo_libere": {
+   "ALB": 0.12566666666666668,
+   "LAW": 0.10583333333333333,
+   "BEA": 0.6231666666666666,
+   "TSU": 0.14533333333333334
+  },
+  "arrivo": {
+   "ALB": 11,
+   "LAW": 9,
+   "BEA": 19,
+   "TSU": 10
+  },
+  "vincitore": "LAW",
+  "quota_citata": [
+   "ALB",
+   6.0
+  ]
+ }
+]

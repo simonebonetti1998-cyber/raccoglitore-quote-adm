@@ -1,0 +1,104 @@
+{
+ "2023": {
+  "rumore": {
+   "modello": [
+    2.5,
+    3.5
+   ],
+   "libere": [
+    3.0,
+    3.0
+   ],
+   "solo_forma": [
+    3.0,
+    4.0
+   ],
+   "solo_griglia": [
+    3.0,
+    3.5
+   ]
+  },
+  "beta_giro_veloce": 0.3,
+  "anni_allenamento": [
+   2022
+  ]
+ },
+ "2024": {
+  "rumore": {
+   "modello": [
+    3.0,
+    3.0
+   ],
+   "libere": [
+    3.0,
+    3.5
+   ],
+   "solo_forma": [
+    3.5,
+    4.0
+   ],
+   "solo_griglia": [
+    2.5,
+    4.0
+   ]
+  },
+  "beta_giro_veloce": 0.3,
+  "anni_allenamento": [
+   2022,
+   2023
+  ]
+ },
+ "2025": {
+  "rumore": {
+   "modello": [
+    2.5,
+    3.5
+   ],
+   "libere": [
+    3.0,
+    3.0
+   ],
+   "solo_forma": [
+    3.5,
+    3.5
+   ],
+   "solo_griglia": [
+    2.5,
+    4.0
+   ]
+  },
+  "beta_giro_veloce": 0.3,
+  "anni_allenamento": [
+   2022,
+   2023,
+   2024
+  ]
+ },
+ "2026": {
+  "rumore": {
+   "modello": [
+    2.5,
+    3.5
+   ],
+   "libere": [
+    3.5,
+    3.5
+   ],
+   "solo_forma": [
+    3.5,
+    3.5
+   ],
+   "solo_griglia": [
+    2.5,
+    4.0
+   ]
+  },
+  "beta_giro_veloce": 0.3,
+  "anni_allenamento": [
+   2022,
+   2023,
+   2024,
+   2025
+  ]
+ }
+}
