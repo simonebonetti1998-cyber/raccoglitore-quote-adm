@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       minuti: { description: "minuti massimi", default: "45" }
+      filtro: { description: "parole nel titolo degli eventi da scaricare, separate da virgola", default: "" }
 permissions:
   contents: write
 concurrency:
@@ -18,6 +19,7 @@ jobs:
       - run: pip install requests
       - env:
           PM_MINUTI: ${{ github.event.inputs.minuti || '45' }}
+          PM_FILTRO: ${{ github.event.inputs.filtro }}
         run: python collector/polymarket_f1.py
       - if: always()
         run: |

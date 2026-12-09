@@ -32,8 +32,10 @@ with open("data/polymarket_f1/eventi.csv", "w", newline="") as f:
     for k, e in sorted(ev.items(), key=lambda kv: kv[1].get("endDate") or ""):
         w.writerow([k, e.get("slug"), e.get("title"), e.get("startDate"), e.get("endDate"), len(e.get("markets", []))])
 print("eventi F1 trovati", len(ev), "su", len(eventi))
+SOLO = os.environ.get("PM_FILTRO", "")
 for k, e in sorted(ev.items(), key=lambda kv: kv[1].get("endDate") or "", reverse=True):
-    if k in fatti: continue
+    if SOLO and not any(x.strip().lower() in e.get("title", "").lower() for x in SOLO.split(",")): continue
+    if k in fatti and os.path.exists(f"data/polymarket_f1/prezzi/{k}.csv.gz") and os.path.getsize(f"data/polymarket_f1/prezzi/{k}.csv.gz") > 200: continue
     if (time.time() - t0) / 60 > MAX_MIN: break
     righe = []
     for m in e.get("markets", []):
@@ -44,11 +46,18 @@ for k, e in sorted(ev.items(), key=lambda kv: kv[1].get("endDate") or "", revers
         for tok, out, fin in zip(toks, outs, prz):
             if out.lower() != "yes" and len(outs) == 2 and outs[0].lower() == "yes":
                 continue                      # per mercati Si/No tengo solo il Si
-            try:
-                h = get(f"{C}/prices-history", market=tok, interval="max", fidelity=60)
-            except Exception as ex:
-                print("errore storia", str(ex)[:100]); continue
-            for pt in h.get("history", []):
+            import datetime as _dt
+            fine = int(_dt.datetime.fromisoformat((e.get("endDate") or e.get("closedTime") or "2026-12-31T00:00:00Z").replace("Z", "+00:00")).timestamp())
+            inizio = fine - 21 * 86400
+            storia = []
+            for a in range(inizio, fine, 6 * 86400):
+                try:
+                    h = get(f"{C}/prices-history", market=tok, startTs=a, endTs=min(a + 6 * 86400, fine), fidelity=60)
+                    storia += h.get("history", [])
+                except Exception as ex:
+                    print("errore storia", str(ex)[:100])
+                time.sleep(0.12)
+            for pt in storia:
                 righe.append([k, m.get("question"), m.get("groupItemTitle"), out, pt.get("t"), pt.get("p"), fin, m.get("volume")])
             time.sleep(0.15)
     with gzip.open(f"data/polymarket_f1/prezzi/{k}.csv.gz", "wt", newline="") as f:
