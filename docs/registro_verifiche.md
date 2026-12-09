@@ -68,3 +68,9 @@
 - Fasce (regole decise sul 2019-23): confermate sul 2024-26 le +1 (H2H scuderie in fondo, H2H qualifica compagni in fondo, H2H compagni in testa); smentite le −1 (Q3 a metà gruppo, primi 6 in qualifica). Effetto sui soldi con le quote disponibili: 2026 +746 € (prima +744), 2025 +272 € (prima +472, solo 3 GP).
 - Analisi a tagli (scan.py): nel 2024-26 il modello è troppo prudente di circa 4 punti; metà e fondo gruppo hanno uno scarto positivo solido.
 - Nota: le "previsioni storiche" Open-Meteo usano le prime ore di ogni corsa del modello, quindi sono più precise di una previsione vera del sabato.
+
+## 2026-12-09 notte - Schedine 2019-2026 senza quote (esito giusto/sbagliato)
+- Regole attuali più le stelle per fascia; niente qualifica se bagnata. Giocate solo dove la previsione ingenua (griglia per la gara, forma per la qualifica) fa pensare a una quota di almeno 1,50 e il nostro studio vede almeno il 5% in più.
+- 964 giocate, 75% giuste (dal 67% del 2023 all'80% del 2026); 57 multiple vinte su 145.
+- Limite: nel 2026 questa selezione dà l'80% di giuste, mentre le singole giocate con quote vere sono state giuste il 58%. La previsione ingenua è più ingenua del vero mercato: questi numeri sono ottimisti di 10-20 punti.
+- "Due auto a punti" dà il 56% in questa selezione: spostato a giallo.
