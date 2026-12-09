@@ -1,0 +1,16 @@
+name: Meteo gare
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests && python collector/meteo_gare.py
+      - run: |
+          git config user.name "raccoglitore-quote"; git config user.email "bot@example.com"
+          git add data/meteo; git diff --cached --quiet || git commit -m "meteo gare"
+          git pull --rebase -q; git push
