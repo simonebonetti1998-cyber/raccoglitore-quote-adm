@@ -1,0 +1,24 @@
+taglio,valore,n,giuste,previste,scarto,scarto_2019_23,scarto_2024_26,z,solido
+fascia piloti,fondo,1864,0.753,0.723,0.03,0.012,0.058,3.0,True
+fascia piloti,metà,4368,0.78,0.757,0.022,0.005,0.051,3.5,True
+fascia piloti,testa,5164,0.824,0.822,0.002,-0.013,0.026,0.5,False
+tipo di pista,cittadina,3034,0.787,0.783,0.004,-0.004,0.012,0.5,False
+tipo di pista,permanente,8375,0.798,0.78,0.018,-0.001,0.054,4.1,False
+weekend,normale,10687,0.791,0.776,0.014,-0.002,0.045,3.7,False
+weekend,sprint,722,0.86,0.846,0.014,,0.014,1.1,False
+periodo,fine,3001,0.788,0.78,0.008,-0.005,0.024,1.1,False
+periodo,inizio,3065,0.804,0.786,0.018,0.01,0.035,2.5,True
+periodo,metà,5343,0.794,0.778,0.016,-0.007,0.054,2.8,False
+fase,gara,8060,0.784,0.763,0.021,0.006,0.044,4.5,True
+fase,qualifica,3349,0.823,0.824,-0.001,-0.021,0.032,-0.1,False
+libere e qualifiche d'accordo,no,2520,0.806,0.799,0.007,-0.003,0.023,0.9,False
+libere e qualifiche d'accordo,sì,8889,0.792,0.776,0.017,-0.001,0.045,3.9,False
+penalità in griglia,no,10326,0.801,0.783,0.018,0.001,0.044,4.6,True
+penalità in griglia,sì (3+ posti),1083,0.744,0.763,-0.019,-0.027,-0.002,-1.4,False
+debuttante coinvolto,no,9777,0.8,0.787,0.014,-0.005,0.043,3.3,False
+debuttante coinvolto,sì (meno di 20 gare),1632,0.766,0.746,0.02,0.018,0.023,1.9,False
+asfalto nelle libere,caldo (>42°),2644,0.798,0.782,0.016,-0.001,0.033,2.0,False
+asfalto nelle libere,fresco (<30°),2450,0.769,0.779,-0.01,-0.033,0.046,-1.1,False
+asfalto nelle libere,medio,6315,0.804,0.781,0.023,0.012,0.042,4.6,True
+pioggia in libere o qualifica,no,9689,0.806,0.781,0.026,0.014,0.043,6.4,True
+pioggia in libere o qualifica,sì,1720,0.733,0.781,-0.049,-0.078,0.019,-4.6,False

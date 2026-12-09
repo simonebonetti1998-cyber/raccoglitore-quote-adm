@@ -59,3 +59,12 @@
   - Decidere dopo le libere: 2026 +731 €, ma 2025 −260 € (3 GP).
   - Il +910 € del PDF intermedio usava il modello allenato solo dal 2022: sostituito da questa versione.
   - Quote ADM in diretta: Betfair Exchange .it ha licenza ADM e chiave API "ritardata" gratuita (ritardo 1-180 s), per uso personale; serve un conto betfair.it verificato. Da verificare quali mercati F1 offre.
+
+## 2026-12-09 sera - Penalità, meteo, fasce (richiesta dell'utente 17:58)
+- Griglia vera con penalità al posto della qualifica: Brier gara 2024-26 da 0,1510 a 0,1529 (peggio); con qualifica più penalità 0,1511 (uguale). Non adottata.
+- Meteo Open-Meteo (archivio di previsioni storiche, scaricato via Actions; 179 GP su 196): pioggia prevista e abilità sul bagnato dentro il modello. Nessun miglioramento (gara 0,1725 contro 0,1733). Il rumore extra per la pioggia in gara viene calibrato a 0.
+- QUALIFICA BAGNATA (gomme intermedie/da bagnato più del 20% dei giri): previsioni 3★+ di qualifica giuste al 68% contro 84% all'asciutto, 17 GP; 2019-23 66%, 2024-26 74%. Nuova regola: niente giocate di qualifica se è prevista pioggia.
+- Il sensore di pioggia dei dati (wR) dà falsi allarmi (Spagna 2018, Monaco 2019): si usa la quota di gomme da bagnato.
+- Fasce (regole decise sul 2019-23): confermate sul 2024-26 le +1 (H2H scuderie in fondo, H2H qualifica compagni in fondo, H2H compagni in testa); smentite le −1 (Q3 a metà gruppo, primi 6 in qualifica). Effetto sui soldi con le quote disponibili: 2026 +746 € (prima +744), 2025 +272 € (prima +472, solo 3 GP).
+- Analisi a tagli (scan.py): nel 2024-26 il modello è troppo prudente di circa 4 punti; metà e fondo gruppo hanno uno scarto positivo solido.
+- Nota: le "previsioni storiche" Open-Meteo usano le prime ore di ogni corsa del modello, quindi sono più precise di una previsione vera del sabato.
