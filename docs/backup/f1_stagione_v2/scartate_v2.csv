@@ -1,0 +1,210 @@
+gp,tipo,chiave,p,quota,esito,fonte,stelle,accordo,sprint,piloti,momento,q_min
+Australian Grand Prix,h2h,RUS>VER,0.9286,1.058201058201058,1,Polymarket,5,True,False,RUS|VER,dopo le qualifiche,1.5
+Australian Grand Prix,h2h,NOR>VER,0.8258,1.162790697674419,1,Polymarket,3,False,False,NOR|VER,dopo le qualifiche,1.5
+Australian Grand Prix,h2h,HAM>VER,0.7496,1.1695906432748535,1,Polymarket,4,True,False,HAM|VER,dopo le qualifiche,1.5
+Australian Grand Prix,h2h,LEC>VER,0.7967,1.2738853503184713,1,Polymarket,3,False,False,LEC|VER,dopo le qualifiche,1.5
+Australian Grand Prix,h2h,RUS>ANT,0.6672,1.30718954248366,1,Polymarket,2,False,False,RUS|ANT,dopo le qualifiche,1.5
+Australian Grand Prix,h2h,HAD>VER,0.8564,1.4184397163120566,0,Polymarket,5,True,False,HAD|VER,dopo le qualifiche,1.5
+Australian Grand Prix,h2h,RUS>NOR,0.8255,1.4492753623188408,1,Polymarket,4,True,False,RUS|NOR,dopo le qualifiche,1.5
+Australian Grand Prix,h2h,RUS>HAM,0.8888,1.4814814814814814,1,Polymarket,5,True,False,RUS|HAM,dopo le qualifiche,1.5
+Chinese Grand Prix,h2h,RUS>HAM,0.8762,1.183431952662722,1,Polymarket,4,True,True,RUS|HAM,dopo le qualifiche,1.5
+Chinese Grand Prix,h2h,RUS>VER,0.8813,1.1904761904761905,1,Polymarket,4,True,True,RUS|VER,dopo le qualifiche,1.5
+Chinese Grand Prix,h2h,RUS>NOR,0.7742,1.2195121951219512,1,Polymarket,3,True,True,RUS|NOR,dopo le qualifiche,1.5
+Chinese Grand Prix,h2h,RUS>PIA,0.7301,1.2422360248447204,1,Polymarket,2,False,True,RUS|PIA,dopo le qualifiche,1.5
+Chinese Grand Prix,h2h,VER>HAD,0.7852,1.2578616352201255,0,Polymarket,2,False,True,VER|HAD,dopo le qualifiche,1.5
+Chinese Grand Prix,h2h,RUS>LEC,0.8557,1.3245033112582782,1,Polymarket,4,True,True,RUS|LEC,dopo le qualifiche,1.5
+Japanese Grand Prix,podio,RUS,0.7505,1.0989010989010988,0,Polymarket,2,False,False,RUS,dopo le qualifiche,1.5
+Japanese Grand Prix,h2h,RUS>HAM,0.8366,1.1049723756906078,1,Polymarket,4,True,False,RUS|HAM,dopo le qualifiche,1.5
+Japanese Grand Prix,h2h,LEC>VER,0.8068,1.1111111111111112,1,Polymarket,4,True,False,LEC|VER,dopo le qualifiche,1.5
+Japanese Grand Prix,h2h,PIA>VER,0.7337,1.1428571428571428,1,Polymarket,4,True,False,PIA|VER,dopo le qualifiche,1.5
+Japanese Grand Prix,h2h,RUS>NOR,0.7838,1.1764705882352942,1,Polymarket,4,True,False,RUS|NOR,dopo le qualifiche,1.5
+Japanese Grand Prix,h2h,PIA>NOR,0.5705,1.183431952662722,1,Polymarket,3,True,False,PIA|NOR,dopo le qualifiche,1.7528483786152498
+Japanese Grand Prix,h2h,RUS>VER,0.9,1.1904761904761905,1,Polymarket,5,True,False,RUS|VER,dopo le qualifiche,1.5
+Japanese Grand Prix,h2h,RUS>PIA,0.7181,1.2048192771084336,0,Polymarket,3,False,False,RUS|PIA,dopo le qualifiche,1.5
+Japanese Grand Prix,podio,ANT,0.7435,1.2422360248447204,1,Polymarket,2,False,False,ANT,dopo le qualifiche,1.5
+Japanese Grand Prix,h2h,LEC>NOR,0.6263,1.2578616352201255,1,Polymarket,3,True,False,LEC|NOR,dopo le qualifiche,1.596678907871627
+Japanese Grand Prix,h2h,NOR>VER,0.6822,1.2658227848101264,1,Polymarket,2,False,False,NOR|VER,dopo le qualifiche,1.5
+Japanese Grand Prix,h2h,LIN>LAW,0.7845,1.2903225806451613,0,Polymarket,3,False,False,LIN|LAW,dopo le qualifiche,1.5
+Japanese Grand Prix,h2h,RUS>LEC,0.6811,1.342281879194631,0,Polymarket,2,False,False,RUS|LEC,dopo le qualifiche,1.5
+Japanese Grand Prix,h2h,LEC>HAM,0.6914,1.3605442176870748,1,Polymarket,3,True,False,LEC|HAM,dopo le qualifiche,1.5
+Japanese Grand Prix,h2h,LEC>PIA,0.552,1.36986301369863,0,Polymarket,2,False,False,LEC|PIA,dopo le qualifiche,1.8115942028985506
+Japanese Grand Prix,h2h,PIA>HAM,0.6246,1.4184397163120566,1,Polymarket,3,True,False,PIA|HAM,dopo le qualifiche,1.601024655779699
+Miami Grand Prix,h2h,HUL>BOR,0.7524,1.2903225806451613,0,Polymarket,3,True,True,HUL|BOR,dopo le qualifiche,1.5
+Miami Grand Prix,h2h,VER>HAD,0.8609,1.351351351351351,1,Polymarket,4,True,True,VER|HAD,dopo le qualifiche,1.5
+Miami Grand Prix,h2h,LEC>HAM,0.6974,1.36986301369863,0,Polymarket,2,True,True,LEC|HAM,dopo le qualifiche,1.5
+Miami Grand Prix,h2h,VER>HAM,0.7369,1.3793103448275863,1,Polymarket,3,True,True,VER|HAM,dopo le qualifiche,1.5
+Miami Grand Prix,h2h,VER>RUS,0.6135,1.3986013986013988,0,Polymarket,2,True,True,VER|RUS,dopo le qualifiche,1.6299918500407498
+Miami Grand Prix,h2h,VER>PIA,0.7313,1.4084507042253522,0,Polymarket,3,True,True,VER|PIA,dopo le qualifiche,1.5
+Miami Grand Prix,h2h,NOR>HAM,0.621,1.4084507042253522,1,Polymarket,2,True,True,NOR|HAM,dopo le qualifiche,1.6103059581320451
+Miami Grand Prix,h2h,NOR>PIA,0.6075,1.6260162601626016,1,Polymarket,2,True,True,NOR|PIA,dopo le qualifiche,1.6460905349794237
+Miami Grand Prix,h2h,VER>LEC,0.5608,1.7391304347826089,1,Polymarket,2,True,True,VER|LEC,dopo le qualifiche,1.783166904422254
+Canadian Grand Prix,h2h,VER>HAD,0.8022,1.3333333333333333,1,Polymarket,2,False,True,VER|HAD,dopo le qualifiche,1.5
+Canadian Grand Prix,h2h,RUS>PIA,0.8101,1.36986301369863,0,Polymarket,2,False,True,RUS|PIA,dopo le qualifiche,1.5
+Canadian Grand Prix,h2h,RUS>HAM,0.804,1.4388489208633093,0,Polymarket,3,True,True,RUS|HAM,dopo le qualifiche,1.5
+Canadian Grand Prix,h2h,RUS>LEC,0.8517,1.4388489208633093,0,Polymarket,3,False,True,RUS|LEC,dopo le qualifiche,1.5
+Canadian Grand Prix,h2h,RUS>NOR,0.872,1.4492753623188408,0,Polymarket,4,True,True,RUS|NOR,dopo le qualifiche,1.5
+Monaco Grand Prix,podio,ANT,0.6783,1.2578616352201255,1,Polymarket,2,True,False,ANT,dopo le qualifiche,1.5
+Monaco Grand Prix,h2h,LEC>NOR,0.794,1.3986013986013988,1,Polymarket,4,True,False,LEC|NOR,dopo le qualifiche,1.5
+Monaco Grand Prix,h2h,VER>HAD,0.7483,1.3986013986013988,0,Polymarket,3,False,False,VER|HAD,dopo le qualifiche,1.5
+Monaco Grand Prix,h2h,VER>PIA,0.7697,1.4184397163120566,0,Polymarket,4,True,False,VER|PIA,dopo le qualifiche,1.5
+Monaco Grand Prix,podio,HAM,0.6209,1.4492753623188404,1,Polymarket,2,True,False,HAM,dopo le qualifiche,1.6105653084232565
+Monaco Grand Prix,h2h,RUS>PIA,0.562,1.6528925619834711,0,Polymarket,2,False,False,RUS|PIA,dopo le qualifiche,1.779359430604982
+Monaco Grand Prix,h2h,VER>LEC,0.5455,1.7543859649122806,0,Polymarket,2,True,False,VER|LEC,dopo le qualifiche,1.8331805682859763
+Barcelona Grand Prix,podio,RUS,0.6448,1.1111111111111112,1,Polymarket,2,True,False,RUS,dopo le qualifiche,1.5508684863523572
+Barcelona Grand Prix,podio,ANT,0.737,1.2987012987012987,0,Polymarket,2,False,False,ANT,dopo le qualifiche,1.5
+Barcelona Grand Prix,team_most,Mercedes,0.627,1.351351351351351,0,Polymarket,2,False,False,,dopo le qualifiche,1.594896331738437
+Barcelona Grand Prix,h2h,HAM>LEC,0.7448,1.4084507042253522,1,Polymarket,3,False,False,HAM|LEC,dopo le qualifiche,1.5
+Barcelona Grand Prix,h2h,RUS>NOR,0.7356,1.4184397163120566,1,Polymarket,4,True,False,RUS|NOR,dopo le qualifiche,1.5
+Austrian Grand Prix,podio,RUS,0.6811,1.2738853503184713,1,Polymarket,2,True,False,RUS,dopo le qualifiche,1.5
+Austrian Grand Prix,team_pole,Mercedes,0.6123,1.5384615384615383,1,Polymarket,2,True,False,,dopo le libere,1.6331863465621428
+Austrian Grand Prix,h2h,HAM>LEC,0.5675,1.5873015873015872,1,Polymarket,2,False,False,HAM|LEC,dopo le qualifiche,1.7621145374449338
+Austrian Grand Prix,h2h,RUS>HAM,0.5319,1.801801801801802,1,Polymarket,2,True,False,RUS|HAM,dopo le qualifiche,1.8800526414739611
+British Grand Prix,h2h,HAM>VER,0.8037,1.4285714285714286,1,Polymarket,2,False,True,HAM|VER,dopo le qualifiche,1.5
+Belgian Grand Prix,h2h,VER>HAD,0.8024,1.1976047904191618,1,Polymarket,4,True,False,VER|HAD,dopo le qualifiche,1.5
+Belgian Grand Prix,h2h,HAM>PIA,0.5634,1.36986301369863,1,Polymarket,2,False,False,HAM|PIA,dopo le qualifiche,1.774937877174299
+Belgian Grand Prix,team_pole,Mercedes,0.5524,1.4705882352941175,1,Polymarket,2,True,False,,dopo le libere,1.8102824040550325
+Belgian Grand Prix,h2h,NOR>HAM,0.5971,1.6528925619834711,0,Polymarket,3,True,False,NOR|HAM,dopo le qualifiche,1.6747613465081226
+Hungarian Grand Prix,h2h,ANT>RUS,0.5711,1.351351351351351,1,Polymarket,3,True,False,ANT|RUS,dopo le qualifiche,1.7510068289266327
+Hungarian Grand Prix,h2h,NOR>VER,0.7766,1.3793103448275863,1,Polymarket,4,True,False,NOR|VER,dopo le qualifiche,1.5
+Hungarian Grand Prix,h2h,NOR>PIA,0.6893,1.3888888888888888,1,Polymarket,3,True,False,NOR|PIA,dopo le qualifiche,1.5
+Hungarian Grand Prix,h2h,VER>HAD,0.5885,1.6528925619834711,1,Polymarket,3,True,False,VER|HAD,dopo le qualifiche,1.699235344095157
+Dutch Grand Prix,h2h,NOR>LEC,0.6206,1.2578616352201255,1,Polymarket,2,True,True,NOR|LEC,dopo le qualifiche,1.6113438607798902
+Dutch Grand Prix,h2h,NOR>VER,0.6391,1.2578616352201255,1,Polymarket,2,True,True,NOR|VER,dopo le qualifiche,1.5647003598810827
+Italian Grand Prix,h2h,RUS>NOR,0.6535,1.2422360248447204,1,Polymarket,2,False,False,RUS|NOR,dopo le qualifiche,1.5302218821729152
+Italian Grand Prix,h2h,RUS>ANT,0.584,1.2658227848101264,0,Polymarket,3,True,False,RUS|ANT,dopo le qualifiche,1.7123287671232879
+Italian Grand Prix,h2h,LEC>NOR,0.6028,1.2987012987012987,0,Polymarket,2,False,False,LEC|NOR,dopo le qualifiche,1.6589250165892502
+Italian Grand Prix,h2h,ALO>STR,0.6058,1.3157894736842106,0,Polymarket,2,False,False,ALO|STR,dopo le qualifiche,1.650709805216243
+Italian Grand Prix,h2h,LEC>PIA,0.5664,1.36986301369863,0,Polymarket,2,False,False,LEC|PIA,dopo le qualifiche,1.7655367231638417
+Italian Grand Prix,h2h,RUS>LEC,0.5639,1.6129032258064515,1,Polymarket,3,True,False,RUS|LEC,dopo le qualifiche,1.7733640716439085
+Spanish Grand Prix,podio,NOR,0.7073,1.342281879194631,1,Polymarket,3,True,False,NOR,dopo le qualifiche,1.5
+Spanish Grand Prix,h2h,ANT>RUS,0.5966,1.6260162601626016,1,Polymarket,2,False,False,ANT|RUS,dopo le qualifiche,1.6761649346295675
+Spanish Grand Prix,h2h,LAW>LIN,0.5499,1.7543859649122806,1,Polymarket,2,True,False,LAW|LIN,dopo le qualifiche,1.818512456810329
+Azerbaijan Grand Prix,podio,RUS,0.7476,1.2048192771084336,1,Polymarket,2,False,False,RUS,dopo le qualifiche,1.5
+Azerbaijan Grand Prix,h2h,NOR>PIA,0.6234,1.3793103448275863,0,Polymarket,2,False,False,NOR|PIA,dopo le qualifiche,1.6041065126724416
+Azerbaijan Grand Prix,h2h,RUS>PIA,0.8165,1.3888888888888888,1,Polymarket,3,False,False,RUS|PIA,dopo le qualifiche,1.5
+Azerbaijan Grand Prix,h2h,RUS>HAM,0.8066,1.4285714285714286,1,Polymarket,4,True,False,RUS|HAM,dopo le qualifiche,1.5
+Azerbaijan Grand Prix,h2h,LEC>PIA,0.7017,1.4388489208633093,1,Polymarket,3,False,False,LEC|PIA,dopo le qualifiche,1.5
+Azerbaijan Grand Prix,h2h,NOR>HAM,0.6037,1.4705882352941178,0,Polymarket,3,True,False,NOR|HAM,dopo le qualifiche,1.6564518800728838
+Azerbaijan Grand Prix,h2h,LEC>NOR,0.5821,1.6260162601626016,1,Polymarket,2,False,False,LEC|NOR,dopo le qualifiche,1.7179178835251676
+Bahrain Grand Prix,top10,RUS,0.8862,1.1235955056179776,0,Kalshi,5,True,False,RUS,dopo le qualifiche,1.5
+Bahrain Grand Prix,top10,VER,0.8746,1.1235955056179776,1,Kalshi,5,True,False,VER,dopo le qualifiche,1.5
+Bahrain Grand Prix,top10,PIA,0.8342,1.1235955056179776,1,Kalshi,4,True,False,PIA,dopo le qualifiche,1.5
+Bahrain Grand Prix,top10,NOR,0.8426,1.1363636363636365,1,Kalshi,3,False,False,NOR,dopo le qualifiche,1.5
+Bahrain Grand Prix,top10,HAM,0.8448,1.1494252873563218,1,Kalshi,4,True,False,HAM,dopo le qualifiche,1.5
+Bahrain Grand Prix,top10,ANT,0.9,1.1494252873563218,1,Kalshi,4,False,False,ANT,dopo le qualifiche,1.5
+Bahrain Grand Prix,top10,LEC,0.8417,1.162790697674419,1,Kalshi,4,True,False,LEC,dopo le qualifiche,1.5
+Bahrain Grand Prix,top10,HAD,0.8685,1.2048192771084338,1,Kalshi,4,False,False,HAD,dopo le qualifiche,1.5
+Bahrain Grand Prix,h2h,VER>RUS,0.698,1.2345679012345678,1,Polymarket,2,False,False,VER|RUS,dopo le qualifiche,1.5
+Bahrain Grand Prix,h2h,VER>HAD,0.6525,1.2345679012345678,1,Polymarket,3,True,False,VER|HAD,dopo le qualifiche,1.5325670498084292
+Bahrain Grand Prix,h2h,VER>PIA,0.7199,1.2345679012345678,1,Polymarket,3,False,False,VER|PIA,dopo le qualifiche,1.5
+Bahrain Grand Prix,top5,VER,0.7727,1.25,1,Kalshi,3,False,False,VER,dopo le qualifiche,1.5
+Bahrain Grand Prix,h2h,VER>HAM,0.6075,1.25,1,Polymarket,2,False,False,VER|HAM,dopo le qualifiche,1.6460905349794237
+Bahrain Grand Prix,top5,HAM,0.6484,1.2658227848101264,1,Kalshi,3,True,False,HAM,dopo le qualifiche,1.5422578655151142
+Bahrain Grand Prix,h2h,HAM>NOR,0.5815,1.2738853503184713,1,Polymarket,3,True,False,HAM|NOR,dopo le qualifiche,1.7196904557179706
+Bahrain Grand Prix,h2h,HAM>PIA,0.6184,1.2738853503184713,1,Polymarket,3,True,False,HAM|PIA,dopo le qualifiche,1.6170763260025875
+Bahrain Grand Prix,h2h,BOR>HUL,0.7508,1.342281879194631,0,Polymarket,3,False,False,BOR|HUL,dopo le qualifiche,1.5
+Bahrain Grand Prix,h2h,GAS>COL,0.6851,1.3888888888888888,0,Polymarket,3,True,False,GAS|COL,dopo le qualifiche,1.5
+Bahrain Grand Prix,h2h,ANT>RUS,0.6085,1.3888888888888888,1,Polymarket,2,False,False,ANT|RUS,dopo le qualifiche,1.6433853738701725
+Bahrain Grand Prix,h2h,HAM>RUS,0.592,1.3888888888888888,1,Polymarket,3,True,False,HAM|RUS,dopo le qualifiche,1.6891891891891893
+Bahrain Grand Prix,top5,LEC,0.5564,1.4084507042253522,1,Kalshi,3,True,False,LEC,dopo le qualifiche,1.7972681524083394
+Bahrain Grand Prix,top5,HAD,0.5902,1.4285714285714286,1,Kalshi,2,False,False,HAD,dopo le qualifiche,1.6943409013893598
+Bahrain Grand Prix,h2h,HAM>LEC,0.5591,1.4388489208633093,1,Polymarket,3,True,False,HAM|LEC,dopo le qualifiche,1.7885888034340904
+Bahrain Grand Prix,top10,GAS,0.723,1.4492753623188408,0,Kalshi,4,True,False,GAS,dopo le qualifiche,1.5
+Singapore Grand Prix,top5,VER,0.8461,1.0869565217391304,1,Kalshi,2,False,True,VER,dopo le qualifiche,1.5
+Singapore Grand Prix,top10,ANT,0.8975,1.1111111111111112,1,Kalshi,4,True,True,ANT,dopo le qualifiche,1.5
+Singapore Grand Prix,top10,RUS,0.9051,1.2195121951219512,1,Kalshi,4,True,True,RUS,dopo le qualifiche,1.5
+Singapore Grand Prix,top5,NOR,0.6433,1.351351351351351,1,Kalshi,2,True,True,NOR,dopo le qualifiche,1.55448468832582
+Singapore Grand Prix,h2h,GAS>COL,0.7241,1.36986301369863,1,Kalshi,3,True,True,GAS|COL,dopo le qualifiche,1.5
+United States Grand Prix,top10,ANT,0.8945,1.0989010989010988,1,Kalshi,4,False,False,ANT,dopo le qualifiche,1.5
+United States Grand Prix,top5,ANT,0.7824,1.0989010989010988,1,Kalshi,3,False,False,ANT,dopo le qualifiche,1.5
+United States Grand Prix,top10,VER,0.9004,1.0989010989010988,1,Kalshi,5,True,False,VER,dopo le qualifiche,1.5
+United States Grand Prix,top10,HAM,0.8516,1.1111111111111112,1,Kalshi,5,True,False,HAM,dopo le qualifiche,1.5
+United States Grand Prix,top10,NOR,0.8513,1.1235955056179776,1,Kalshi,5,True,False,NOR,dopo le qualifiche,1.5
+United States Grand Prix,top5,VER,0.8285,1.1363636363636365,1,Kalshi,4,True,False,VER,dopo le qualifiche,1.5
+United States Grand Prix,top10,HAD,0.8568,1.1494252873563218,1,Kalshi,4,False,False,HAD,dopo le qualifiche,1.5
+United States Grand Prix,top10,RUS,0.8681,1.1764705882352942,1,Kalshi,5,True,False,RUS,dopo le qualifiche,1.5
+United States Grand Prix,top5,LEC,0.8151,1.1764705882352942,1,Kalshi,3,False,False,LEC,dopo le qualifiche,1.5
+United States Grand Prix,top10,LEC,0.8801,1.1904761904761905,1,Kalshi,5,True,False,LEC,dopo le qualifiche,1.5
+United States Grand Prix,top10,PIA,0.8055,1.2048192771084338,1,Kalshi,3,False,False,PIA,dopo le qualifiche,1.5
+United States Grand Prix,h2h,NOR>PIA,0.6003,1.30718954248366,1,Polymarket,2,False,False,NOR|PIA,dopo le qualifiche,1.665833749791771
+United States Grand Prix,h2h,ANT>RUS,0.704,1.30718954248366,1,Polymarket,3,False,False,ANT|RUS,dopo le qualifiche,1.5
+United States Grand Prix,h2h,LEC>PIA,0.81,1.30718954248366,1,Polymarket,4,True,False,LEC|PIA,dopo le qualifiche,1.5
+United States Grand Prix,top10,LAW,0.6597,1.3888888888888888,1,Kalshi,3,True,False,LAW,dopo le qualifiche,1.515840533575868
+United States Grand Prix,h2h,VER>HAD,0.7892,1.4388489208633093,1,Polymarket,4,True,False,VER|HAD,dopo le qualifiche,1.5
+United States Grand Prix,h2h,RUS>PIA,0.609,1.5037593984962403,0,Polymarket,3,True,False,RUS|PIA,dopo le qualifiche,1.6420361247947455
+United States Grand Prix,h2h,SAI>ALB,0.5056,1.5037593984962403,0,Polymarket,2,True,False,SAI|ALB,dopo le qualifiche,1.9778481012658227
+Mexico City Grand Prix,top10,ANT,0.901,1.0869565217391304,1,Kalshi,5,True,False,ANT,dopo le qualifiche,1.5
+Mexico City Grand Prix,top10,NOR,0.8705,1.0869565217391304,1,Kalshi,5,True,False,NOR,dopo le qualifiche,1.5
+Mexico City Grand Prix,top10,RUS,0.9019,1.0869565217391304,1,Kalshi,5,True,False,RUS,dopo le qualifiche,1.5
+Mexico City Grand Prix,top10,VER,0.8974,1.0869565217391304,1,Kalshi,5,True,False,VER,dopo le qualifiche,1.5
+Mexico City Grand Prix,top10,LEC,0.8783,1.1111111111111112,1,Kalshi,5,True,False,LEC,dopo le qualifiche,1.5
+Mexico City Grand Prix,top10,HAM,0.8777,1.1235955056179776,1,Kalshi,4,False,False,HAM,dopo le qualifiche,1.5
+Mexico City Grand Prix,top5,ANT,0.701,1.1363636363636365,1,Kalshi,4,True,False,ANT,dopo le qualifiche,1.5
+Mexico City Grand Prix,top5,VER,0.7589,1.1363636363636365,1,Kalshi,3,False,False,VER,dopo le qualifiche,1.5
+Mexico City Grand Prix,top5,LEC,0.7941,1.1494252873563218,1,Kalshi,3,False,False,LEC,dopo le qualifiche,1.5
+Mexico City Grand Prix,top10,HAD,0.8395,1.1494252873563218,1,Kalshi,4,True,False,HAD,dopo le qualifiche,1.5
+Mexico City Grand Prix,top10,PIA,0.6816,1.162790697674419,0,Kalshi,2,False,False,PIA,dopo le qualifiche,1.5
+Mexico City Grand Prix,top5,HAM,0.7671,1.2048192771084338,1,Kalshi,3,False,False,HAM,dopo le qualifiche,1.5
+Mexico City Grand Prix,top10,LIN,0.7684,1.36986301369863,0,Kalshi,4,True,False,LIN,dopo le qualifiche,1.5
+Mexico City Grand Prix,top5,NOR,0.6038,1.4705882352941175,1,Kalshi,2,False,False,NOR,dopo le qualifiche,1.6561775422325273
+São Paulo Grand Prix,top5,ANT,0.7539,1.075268817204301,1,Kalshi,4,True,False,ANT,dopo le qualifiche,1.5
+São Paulo Grand Prix,top10,RUS,0.894,1.0989010989010988,1,Kalshi,5,True,False,RUS,dopo le qualifiche,1.5
+São Paulo Grand Prix,top10,VER,0.7941,1.1111111111111112,1,Kalshi,3,False,False,VER,dopo le qualifiche,1.5
+São Paulo Grand Prix,top10,LEC,0.8241,1.1235955056179776,1,Kalshi,4,True,False,LEC,dopo le qualifiche,1.5
+São Paulo Grand Prix,top10,NOR,0.8703,1.1235955056179776,1,Kalshi,5,True,False,NOR,dopo le qualifiche,1.5
+São Paulo Grand Prix,top5,NOR,0.7475,1.1235955056179776,1,Kalshi,4,True,False,NOR,dopo le qualifiche,1.5
+São Paulo Grand Prix,top10,ANT,0.8904,1.1363636363636365,1,Kalshi,5,True,False,ANT,dopo le qualifiche,1.5
+São Paulo Grand Prix,top10,HAM,0.5962,1.1764705882352942,1,Kalshi,2,False,False,HAM,dopo le qualifiche,1.677289500167729
+São Paulo Grand Prix,top10,PIA,0.7297,1.1904761904761905,1,Kalshi,3,False,False,PIA,dopo le qualifiche,1.5
+São Paulo Grand Prix,h2h,ANT>VER,0.7726,1.2987012987012987,0,Kalshi,4,True,False,ANT|VER,dopo le qualifiche,1.5
+São Paulo Grand Prix,h2h,NOR>VER,0.7644,1.3333333333333333,1,Kalshi,3,False,False,NOR|VER,dopo le qualifiche,1.5
+São Paulo Grand Prix,top10,HAD,0.8869,1.3333333333333333,1,Kalshi,4,False,False,HAD,dopo le qualifiche,1.5
+São Paulo Grand Prix,podio,NOR,0.5579,1.4492753623188408,1,Kalshi,2,True,False,NOR,dopo le qualifiche,1.7924359204158453
+São Paulo Grand Prix,h2h,VER>HAM,0.6688,1.4705882352941175,1,Kalshi,2,False,False,VER|HAM,dopo le qualifiche,1.5
+São Paulo Grand Prix,top5,RUS,0.7941,1.4925373134328357,1,Kalshi,3,False,False,RUS,dopo le qualifiche,1.5
+Las Vegas Grand Prix,top5,VER,0.7573,1.075268817204301,1,Kalshi,3,False,False,VER,dopo le qualifiche,1.5
+Las Vegas Grand Prix,top10,RUS,0.9176,1.0869565217391304,1,Kalshi,5,True,False,RUS,dopo le qualifiche,1.5
+Las Vegas Grand Prix,top10,VER,0.8897,1.0869565217391304,1,Kalshi,4,False,False,VER,dopo le qualifiche,1.5
+Las Vegas Grand Prix,top10,NOR,0.8127,1.0869565217391304,1,Kalshi,4,True,False,NOR,dopo le qualifiche,1.5
+Las Vegas Grand Prix,top10,ANT,0.9199,1.0989010989010988,1,Kalshi,5,True,False,ANT,dopo le qualifiche,1.5
+Las Vegas Grand Prix,top5,RUS,0.7767,1.1494252873563218,0,Kalshi,3,False,False,RUS,dopo le qualifiche,1.5
+Las Vegas Grand Prix,top10,HAD,0.7988,1.1904761904761905,0,Kalshi,3,False,False,HAD,dopo le qualifiche,1.5
+Las Vegas Grand Prix,top10,LEC,0.7394,1.25,1,Kalshi,3,False,False,LEC,dopo le qualifiche,1.5
+Las Vegas Grand Prix,top5,ANT,0.8037,1.282051282051282,1,Kalshi,3,False,False,ANT,dopo le qualifiche,1.5
+Las Vegas Grand Prix,top10,HAM,0.6246,1.3333333333333333,1,Kalshi,2,False,False,HAM,dopo le qualifiche,1.601024655779699
+Las Vegas Grand Prix,top10,LIN,0.6696,1.4084507042253522,0,Kalshi,3,True,False,LIN,dopo le qualifiche,1.5
+Las Vegas Grand Prix,top10,GAS,0.7236,1.4705882352941175,1,Kalshi,4,True,False,GAS,dopo le qualifiche,1.5
+Las Vegas Grand Prix,top10,LAW,0.6558,1.5151515151515151,0,Kalshi,2,False,False,LAW,dopo le qualifiche,1.5248551387618174
+Las Vegas Grand Prix,top10,PIA,0.6076,1.5151515151515151,1,Kalshi,3,True,False,PIA,dopo le qualifiche,1.6458196181698486
+Las Vegas Grand Prix,h2h,NOR>HAD,0.5464,1.639344262295082,1,Kalshi,2,True,False,NOR|HAD,dopo le qualifiche,1.8301610541727673
+Qatar Grand Prix,h2h,VER>GAS,0.9016,1.075268817204301,1,Kalshi,5,True,False,VER|GAS,dopo le qualifiche,1.5
+Qatar Grand Prix,top10,NOR,0.9023,1.0869565217391304,1,Kalshi,5,True,False,NOR,dopo le qualifiche,1.5
+Qatar Grand Prix,top10,VER,0.8979,1.0989010989010988,1,Kalshi,5,True,False,VER,dopo le qualifiche,1.5
+Qatar Grand Prix,top5,RUS,0.8722,1.0989010989010988,1,Kalshi,5,True,False,RUS,dopo le qualifiche,1.5
+Qatar Grand Prix,top5,ANT,0.866,1.1111111111111112,1,Kalshi,5,True,False,ANT,dopo le qualifiche,1.5
+Qatar Grand Prix,top10,RUS,0.931,1.1235955056179776,1,Kalshi,5,True,False,RUS,dopo le qualifiche,1.5
+Qatar Grand Prix,top10,ANT,0.9273,1.1235955056179776,1,Kalshi,5,True,False,ANT,dopo le qualifiche,1.5
+Qatar Grand Prix,top10,HAD,0.8562,1.1363636363636365,1,Kalshi,5,True,False,HAD,dopo le qualifiche,1.5
+Qatar Grand Prix,top10,PIA,0.8931,1.1494252873563218,1,Kalshi,5,True,False,PIA,dopo le qualifiche,1.5
+Qatar Grand Prix,top10,HAM,0.7568,1.1764705882352942,1,Kalshi,3,False,False,HAM,dopo le qualifiche,1.5
+Qatar Grand Prix,h2h,RUS>VER,0.6873,1.2195121951219512,1,Kalshi,3,True,False,RUS|VER,dopo le qualifiche,1.5
+Qatar Grand Prix,podio,ANT,0.6905,1.25,1,Kalshi,2,True,False,ANT,dopo le qualifiche,1.5
+Qatar Grand Prix,h2h,ANT>VER,0.6812,1.282051282051282,1,Kalshi,3,True,False,ANT|VER,dopo le qualifiche,1.5
+Qatar Grand Prix,podio,RUS,0.7019,1.2987012987012987,1,Kalshi,3,True,False,RUS,dopo le qualifiche,1.5
+Qatar Grand Prix,top5,NOR,0.7821,1.3157894736842106,1,Kalshi,3,False,False,NOR,dopo le qualifiche,1.5
+Qatar Grand Prix,top5,VER,0.701,1.3888888888888888,1,Kalshi,3,False,False,VER,dopo le qualifiche,1.5
+Qatar Grand Prix,top10,LIN,0.6578,1.4084507042253522,0,Kalshi,3,True,False,LIN,dopo le qualifiche,1.5202189115232592
+Qatar Grand Prix,h2h,NOR>VER,0.5819,1.639344262295082,0,Kalshi,2,False,False,NOR|VER,dopo le qualifiche,1.7185083347654238
+Abu Dhabi Grand Prix,top10,HAD,0.9142,1.075268817204301,1,Kalshi,4,False,False,HAD,dopo le qualifiche,1.5
+Abu Dhabi Grand Prix,top10,VER,0.9265,1.075268817204301,1,Kalshi,5,True,False,VER,dopo le qualifiche,1.5
+Abu Dhabi Grand Prix,top10,PIA,0.8954,1.075268817204301,1,Kalshi,5,True,False,PIA,dopo le qualifiche,1.5
+Abu Dhabi Grand Prix,top10,ANT,0.9203,1.0869565217391304,1,Kalshi,5,True,False,ANT,dopo le qualifiche,1.5
+Abu Dhabi Grand Prix,top5,VER,0.8094,1.0989010989010988,1,Kalshi,4,True,False,VER,dopo le qualifiche,1.5
+Abu Dhabi Grand Prix,top10,NOR,0.8899,1.1111111111111112,1,Kalshi,5,True,False,NOR,dopo le qualifiche,1.5
+Abu Dhabi Grand Prix,top10,HAM,0.8602,1.1363636363636365,1,Kalshi,5,True,False,HAM,dopo le qualifiche,1.5
+Abu Dhabi Grand Prix,top10,RUS,0.9277,1.1494252873563218,1,Kalshi,5,True,False,RUS,dopo le qualifiche,1.5
+Abu Dhabi Grand Prix,top5,HAD,0.6024,1.162790697674419,0,Kalshi,2,False,False,HAD,dopo le qualifiche,1.6600265604249667
+Abu Dhabi Grand Prix,top10,LEC,0.8397,1.2048192771084338,1,Kalshi,4,True,False,LEC,dopo le qualifiche,1.5
+Abu Dhabi Grand Prix,h2h,ANT>PIA,0.5095,1.25,0,Kalshi,2,True,False,ANT|PIA,dopo le qualifiche,1.9627085377821396
+Abu Dhabi Grand Prix,h2h,ANT>NOR,0.5459,1.3157894736842106,1,Kalshi,2,True,False,ANT|NOR,dopo le qualifiche,1.8318373328448432
+Abu Dhabi Grand Prix,h2h,VER>ANT,0.6312,1.4492753623188408,1,Kalshi,2,False,False,VER|ANT,dopo le qualifiche,1.5842839036755387

@@ -26,3 +26,13 @@
 | F1 modello | Esito delle gare ricavato dai tempi sul giro | SBAGLIATA (errore mio) | Penalità ignorate (es. Lawson Abu Dhabi 10° invece di 13°): ora classifica ufficiale f1db | Fatto, modelli rifatti |
 | F1 modello | Abbinamento dei GP per nome | SBAGLIATA (errore mio) | "Qatar Airways" nel titolo dell'Australia: Qatar confuso con l'Australia; Canada, Italia, Spagna esclusi. Ora codice grandPrixId | Fatto; numeri aggiornati 77,4/73,7 e 78,9/78,6 |
 | F1 stagione 2026 | Ricostruzione onesta gara per gara | NUOVO | 22 GP, 31 singole (18 vinte, quota 1,96), 9 multiple (3 vinte), capitale 100 -> 103,4; primi 5/10 meglio del podio | Aggiungere testa a testa; stagione 2025 |
+
+## 2026-12-09 - Stagione F1 2026 rifatta (metodo "da ingegnere")
+- Principio: il modello non usa mai le quote; la quota serve solo da controllo finale (quota minima = max(1,50; 1/p)). Basi da 1,25 a 1,49 solo nelle doppie.
+- Modelli costruiti sul 2025 e verificati sul 2026: qualifica (Ridge + simulazione; il favorito fa la pole solo nel 22% dei casi, H2H di qualifica fra compagni 65%, 77% quando il modello è sicuro); gara (simulatore 10.000 gare: scuderia vincente e più punti, H2H fra qualsiasi coppia).
+- Safety car e bandiera rossa ricostruite dal campo "status" dei giri TracingInsights 2022-2026. Lo storico per circuito prevede il 2026 PEGGIO della media semplice (Brier 0,292 contro 0,255). NON si giocano.
+- Prezzi: Polymarket all'ultimo prezzo + 2 centesimi, esclusi i mercati fermi a 0,50; Kalshi al prezzo "ask" con bid presente e spread ≤ 0,12. Decisione: qualifiche a Q−1h, gara a Q+4h. Esiti verificati contro i risultati ufficiali f1db (0 discordanze su 1.350).
+- Errori trovati e corretti in questa sessione: (1) gli H2H Polymarket fermi a 0,50 facevano sembrare una resa del +50% → esclusi; (2) un bug azzerava gli esiti di Kalshi; (3) i nomi Catalunya, Mexican e Brazil non venivano abbinati al GP; (4) le gambe di qualifica dentro le multiple usavano informazioni successive → escluse dalle multiple.
+- Risultato: 68 singole (40 vinte), 8 multiple (3 vinte), 4 doppie (2 vinte). Capitale 100 → 122,2. Forchetta 95% della resa (bootstrap sui weekend): da −4,5% a +46%. Le stelle sono monotone: le previsioni si avverano il 53% con 1 stella e il 95% con 5 stelle.
+- Regole scelte dopo aver visto il 2026: −1 stella a pole e podio; massimo 3 H2H per weekend. Da confermare in diretta nel 2027.
+- Ancora aperto: 7 GP su 24 senza i prezzi di pole e scuderia su Polymarket (si può rilanciare il download).

@@ -1,0 +1,133 @@
+{
+ "singole": {
+  "n": 68,
+  "vinte": 40,
+  "giocato": 92.0,
+  "vinto": 111.16538312028499,
+  "quota_media": 2.0617333461095084
+ },
+ "per_mercato": {
+  "h2h": {
+   "n": 55,
+   "vinte": 30,
+   "giocato": 75.5,
+   "saldo": 10.151757087567916
+  },
+  "podio": {
+   "n": 3,
+   "vinte": 2,
+   "giocato": 2.5,
+   "saldo": 0.16666666666666674
+  },
+  "team_most": {
+   "n": 2,
+   "vinte": 2,
+   "giocato": 2.0,
+   "saldo": 2.1467676179382638
+  },
+  "top10": {
+   "n": 4,
+   "vinte": 3,
+   "giocato": 7.5,
+   "saldo": 2.921080508474577
+  },
+  "top5": {
+   "n": 4,
+   "vinte": 3,
+   "giocato": 4.5,
+   "saldo": 3.779111239637555
+  }
+ },
+ "per_stelle": {
+  "1": {
+   "n": 8,
+   "azzeccate": 0.5,
+   "prob_media": 0.55915,
+   "saldo": 0.5500660938532715
+  },
+  "2": {
+   "n": 23,
+   "azzeccate": 0.4782608695652174,
+   "prob_media": 0.6731695652173912,
+   "saldo": 0.3451428741002416
+  },
+  "3": {
+   "n": 20,
+   "azzeccate": 0.6,
+   "prob_media": 0.6954,
+   "saldo": 5.761277661972798
+  },
+  "4": {
+   "n": 15,
+   "azzeccate": 0.7333333333333333,
+   "prob_media": 0.7681133333333334,
+   "saldo": 9.138360776072954
+  },
+  "5": {
+   "n": 2,
+   "azzeccate": 1.0,
+   "prob_media": 0.88005,
+   "saldo": 3.3705357142857135
+  }
+ },
+ "multiple": {
+  "doppia": {
+   "n": 4,
+   "vinte": 2,
+   "giocato": 8.0,
+   "saldo": -1.2532288480014944,
+   "quota_media": 1.9890304892975423
+  },
+  "multipla": {
+   "n": 8,
+   "vinte": 3,
+   "giocato": 4.0,
+   "saldo": 4.246685327579209,
+   "quota_media": 5.5727069183897555
+  }
+ },
+ "scartate_quota_bassa": {
+  "n": 209,
+  "azzeccate": 0.784688995215311,
+  "prob_media": 0.742775119617225,
+  "quota_media": 1.2868047832265972,
+  "saldo_se_giocate_1euro": -1.6987082309887063
+ },
+ "totale": {
+  "giocato": 104.0,
+  "vinto": 126.15883959986269,
+  "saldo": 22.158839599862695,
+  "capitale_finale": 122.15883959986269,
+  "min_capitale": 103.5188095027344
+ },
+ "tutti_i_candidati_probabili": {
+  "n": 336
+ },
+ "previsioni_per_stelle": {
+  "1": {
+   "n": 108,
+   "avverate": 0.5185185185185185,
+   "prob_media": 0.5770583333333333
+  },
+  "2": {
+   "n": 133,
+   "avverate": 0.5789473684210527,
+   "prob_media": 0.6343165413533834
+  },
+  "3": {
+   "n": 100,
+   "avverate": 0.72,
+   "prob_media": 0.694985
+  },
+  "4": {
+   "n": 65,
+   "avverate": 0.8153846153846154,
+   "prob_media": 0.8028415384615385
+  },
+  "5": {
+   "n": 38,
+   "avverate": 0.9473684210526315,
+   "prob_media": 0.8909236842105264
+  }
+ }
+}
