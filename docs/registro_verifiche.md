@@ -51,3 +51,11 @@
 - Vincente gruppo: trovati solo 5 gruppi veri, 1 previsione giusta su 5. Da raccogliere in diretta.
 - Tentativo di scaricare articoli di news.bet365.com via Actions: negato dal sistema; non ripetuto.
 - Da fare: anni 2019-2022 (clonare TracingInsights 2018-2021), opzioni per le quote ADM in diretta (Betfair Exchange .it, OddsPapi a pagamento), registrazione dei gruppi veri da marzo.
+- AGGIORNAMENTO (stessa sera): esteso a 8 stagioni, 2019-2026, con dati TracingInsights dal 2018.
+  - Finestra di allenamento scelta SOLO sul 2019-2023: "tutti gli anni prima" (Brier 0,1716), contro "ultimi 3 anni" (0,1721) e "solo l'anno prima" (0,1728).
+  - Stelle monotone in tutti gli 8 anni: 5★ avverate 88-95%, 1★ 51-60%.
+  - Mercati verdi confermati: 3★+ giuste 74-87% sull'insieme.
+  - Soldi con i modelli nuovi (schema nuovo, 5.000 €, dopo le qualifiche): 2026 +744 € (+13%), forchetta da −574 a +2.182 €; 2025 +472 € su 3 GP.
+  - Decidere dopo le libere: 2026 +731 €, ma 2025 −260 € (3 GP).
+  - Il +910 € del PDF intermedio usava il modello allenato solo dal 2022: sostituito da questa versione.
+  - Quote ADM in diretta: Betfair Exchange .it ha licenza ADM e chiave API "ritardata" gratuita (ritardo 1-180 s), per uso personale; serve un conto betfair.it verificato. Da verificare quali mercati F1 offre.

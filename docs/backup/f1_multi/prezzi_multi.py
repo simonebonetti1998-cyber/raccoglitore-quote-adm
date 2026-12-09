@@ -1,7 +1,7 @@
 # Quote vere (Polymarket + Kalshi) per ogni GP, in due momenti: dopo le libere (Q-1h) e dopo le qualifiche (Q+4h)
 import pandas as pd,numpy as np,pickle,glob,os,re,unicodedata,yaml
 B='/home/claude/raccoglitore-quote-adm/data'
-S=pickle.load(open('sim_multi.pkl','rb')); INFO=pd.read_pickle('info_gare.pkl')
+S=pickle.load(open('sim_multi_tutti.pkl','rb')); INFO=pd.read_pickle('info_gare.pkl')
 def n(s): return unicodedata.normalize('NFKD',str(s)).encode('ascii','ignore').decode().lower().strip()
 ST={'australia':['australia'],'china':['china','chinese'],'japan':['japan'],'bahrain':['bahrain'],'saudi-arabia':['saudi'],'miami':['miami'],'emilia-romagna':['emilia','imola'],
  'monaco':['monaco'],'spain':['spanish','spain '],'barcelona-catalunya':['catalunya','barcelona'],'canada':['canad'],'austria':['austria'],'great-britain':['british','britain'],

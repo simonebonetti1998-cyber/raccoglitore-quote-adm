@@ -33,24 +33,24 @@ NOMI_M={'h2h_scuderie':'Testa a testa fra scuderie','h2h_gara':'Testa a testa pi
  'doppio_punti':'Tutte e due le auto a punti','h2h_quali_compagni':'Testa a testa compagni in qualifica','q_top6':'Primi 6 in qualifica','q3':'Entra in Q3 (primi 10 in qualifica)',
  'q2':'Entra in Q2 (primi 15)','podio':'Podio','top2':'Primi 2','q_top3':'Primi 3 in qualifica','scuderia_vincente':'Scuderia vincente','scuderia_pole':'Scuderia in pole',
  'vince':'Vincente gara','pole':'Pole position','giro_veloce':'Giro veloce','classificato':'Pilota al traguardo','poleman_vince':'Chi parte in pole vince'}
-VERD={'h2h_scuderie':('G','Il più prevedibile: due squadre, conta la macchina. 85% di previsioni giuste.'),
- 'h2h_gara':('G','Due piloti di livello simile: il passo gara dice molto. 79% giuste.'),
- 'h2h_compagni':('G','Stessa macchina, conta il pilota. 77% giuste. Quote vicine a 1,80-2,00.'),
- 'top6':('G','83% giuste quando siamo sicuri. Ottimo per le multiple.'),
- 'top10':('G','84% giuste. Conviene solo per piloti a metà gruppo (quota sopra 1,50).'),
+VERD={'h2h_scuderie':('G','Il più prevedibile: due squadre, conta la macchina. 83% di previsioni giuste.'),
+ 'h2h_gara':('G','Due piloti di livello simile: il passo gara dice molto. 76% giuste.'),
+ 'h2h_compagni':('G','Stessa macchina, conta il pilota. 75% giuste. Quote vicine a 1,80-2,00.'),
+ 'top6':('G','81% giuste quando siamo sicuri. Ottimo per le multiple.'),
+ 'top10':('G','82% giuste. Conviene solo per piloti a metà gruppo (quota sopra 1,50).'),
  'doppio_punti':('G','74% giuste. Mercato con poche giocate ma sensato.'),
- 'h2h_quali_compagni':('G','79% giuste. Si decide dopo le libere: il giro secco si vede bene.'),
- 'q_top6':('G','81% giuste. Le libere dicono molto sul giro secco.'),
- 'q3':('G','88% giuste, ma paga poco: solo per piloti al limite della top 10.'),
- 'q2':('Y','89% giuste ma la quota minima è 1,05: nessun sito paga abbastanza.'),
+ 'h2h_quali_compagni':('G','76% giuste. Si decide dopo le libere: il giro secco si vede bene.'),
+ 'q_top6':('G','83% giuste. Le libere dicono molto sul giro secco.'),
+ 'q3':('G','87% giuste, ma paga poco: solo per piloti al limite della top 10.'),
+ 'q2':('Y','90% giuste ma la quota minima è 1,02: nessun sito paga abbastanza.'),
  'podio':('Y','Prevedibile, ma il modello è sicuro raramente (meno di 1 volta ogni 7 GP).'),
- 'top2':('Y','Troppo stretto: quasi mai una previsione sicura.'),'q_top3':('Y','Poche previsioni sicure, risultati altalenanti.'),
+ 'top2':('Y','Troppo stretto: quasi mai una previsione sicura.'),'q_top3':('Y','85% giuste ma meno di 1 occasione a GP: da tenere d’occhio.'),
  'scuderia_vincente':('Y','Si prevede bene, ma il favorito paga poco: quasi mai giocabile.'),'scuderia_pole':('Y','Poche occasioni, la pole è troppo incerta.'),
- 'vince':('R','Mai una previsione sicura in 4 anni. Il bookmaker trattiene molto.'),'pole':('R','Il modello batte il caso di pochissimo: decide un decimo.'),
+ 'vince':('R','Mai una previsione sicura in 8 anni. Il bookmaker trattiene molto.'),'pole':('R','Il modello batte il caso di pochissimo: decide un decimo.'),
  'giro_veloce':('R','Dipende dalla strategia di fine gara: nessun vantaggio misurabile.'),'classificato':('R','Nessun vantaggio: i ritiri sono casuali. Quote da 1,10.'),
  'poleman_vince':('R','Mai abbastanza sicuro da giocare.')}
-O=pd.read_pickle('riepilogo_mercati.pkl').set_index('mercato'); ST=pd.read_pickle('stelle_per_anno.pkl').unstack(0)
-R=json.load(open('risultati_schedine_multi.json')); GR=json.load(open('gruppi_veri.json')); META=json.load(open('meta_multi.json'))
+O=pd.read_pickle('riepilogo_mercati_tutti.pkl').set_index('mercato'); ST=pd.read_pickle('stelle_per_anno_tutti.pkl').unstack(0)
+R=json.load(open('risultati_schedine_multi.json')); GR=json.load(open('gruppi_veri.json')); META=json.load(open('meta_multi_tutti.json'))
 G=pd.read_csv('giocate_qualifiche_nuovo.csv'); M=pd.read_pickle('multiple_qualifiche_nuovo.pkl'); C=pd.read_csv('candidati_multi.csv')
 CAPX=5000; F=CAPX/100
 main={r['anno']:r for r in R['qualifiche|nuovo']['5000']}
@@ -84,20 +84,20 @@ for i,x in enumerate(v): ax.text(x+(15 if x>=0 else -15),i,sg(x)+' €',va='cent
 ax.set_xlabel('guadagno 2025+2026 (€, capitale 5.000)'); ax.spines[['top','right']].set_visible(False); ax.set_xlim(min(v+[0])-150,max(v)+250)
 fig.tight_layout(); fig.savefig('g_mercati.png',dpi=170); plt.close()
 # 4 stelle previsto vs avverato per anno
-fig,axs=plt.subplots(1,4,figsize=(9,2.6),sharey=True)
-for ax,a in zip(axs,(2023,2024,2025,2026)):
+fig,axs=plt.subplots(2,4,figsize=(9,4.6),sharey=True); axs=axs.ravel()
+for ax,a in zip(axs,range(2019,2027)):
     x=ST.xs(a,axis=1,level=1); s=x.index.values
     ax.bar(s-0.2,x['prob']*100,0.4,color='#9fb3cf',label='previsto'); ax.bar(s+0.2,x['avverate']*100,0.4,color='#1f3b63',label='avverato')
     ax.set_title(str(a),fontsize=10); ax.set_xticks(s); ax.set_xticklabels([f'{i}★' for i in s],fontsize=8); ax.set_ylim(0,100); ax.spines[['top','right']].set_visible(False)
 axs[0].set_ylabel('%'); axs[0].legend(fontsize=7,frameon=False,loc='upper left'); fig.tight_layout(); fig.savefig('g_stelle.png',dpi=170); plt.close()
 # 5 mappa a colori mercato x anno
 ordm=[m for m in ['h2h_scuderie','top10','top6','h2h_gara','q3','q_top6','h2h_quali_compagni','h2h_compagni','doppio_punti'] if m in O.index]
-Z=np.array([[O.loc[m,'giuste_per_anno'].get(a,(np.nan,0))[0] for a in (2023,2024,2025,2026)] for m in ordm])*100
+Z=np.array([[O.loc[m,'giuste_per_anno'].get(a,(np.nan,0))[0] for a in range(2019,2027)] for m in ordm])*100
 cmap=LinearSegmentedColormap.from_list('x',['#b03a2e','#f4d35e','#1e7d4f'])
-fig,ax=plt.subplots(figsize=(7,3.6)); im=ax.imshow(Z,cmap=cmap,vmin=60,vmax=95,aspect='auto')
-ax.set_xticks(range(4)); ax.set_xticklabels(['2023','2024','2025','2026']); ax.set_yticks(range(len(ordm))); ax.set_yticklabels([NOMI_M[m] for m in ordm],fontsize=8)
+fig,ax=plt.subplots(figsize=(8.5,3.8)); im=ax.imshow(Z,cmap=cmap,vmin=60,vmax=95,aspect='auto')
+ax.set_xticks(range(8)); ax.set_xticklabels([str(a) for a in range(2019,2027)]); ax.set_yticks(range(len(ordm))); ax.set_yticklabels([NOMI_M[m] for m in ordm],fontsize=8)
 for i in range(len(ordm)):
-    for j in range(4): ax.text(j,i,f'{Z[i,j]:.0f}%',ha='center',va='center',fontsize=8.5,color='white' if Z[i,j]<70 or Z[i,j]>85 else 'black')
+    for j in range(8): ax.text(j,i,f'{Z[i,j]:.0f}%',ha='center',va='center',fontsize=8.5,color='white' if Z[i,j]<70 or Z[i,j]>85 else 'black')
 fig.colorbar(im,ax=ax,fraction=0.03,label='previsioni giuste (3★+)'); fig.tight_layout(); fig.savefig('g_mappa.png',dpi=170); plt.close()
 # 6 istogramma quote
 fig,ax=plt.subplots(figsize=(6,2.4)); ax.hist(G.quota,bins=np.arange(1.5,2.9,0.1),color='#1f3b63',edgecolor='white')
@@ -123,11 +123,11 @@ def tbl(data,w,col_esito=None,sty=None):
     t.setStyle(TableStyle(s)); return t
 st=[]
 tot=sum(main[a]['saldo'] for a in main); gioc=sum(main[a]['giocato'] for a in main)
-st+=[Paragraph('F1: i mercati migliori, provati su più stagioni',T),Paragraph('Prova onesta: ogni stagione prevista solo con i dati degli anni prima, come se fossimo davvero lì. Soldi simulati, nessuna puntata vera.',N),Spacer(1,6)]
-kpi=Table([[Paragraph(sg(main[2026]['saldo'])+' €',BIG),Paragraph(sg(main[2025]['saldo'])+' €',BIG),Paragraph('74-88%',ParagraphStyle('b2',parent=BIG,textColor=BLU))],
+st+=[Paragraph('F1: i mercati migliori, provati su più stagioni',T),Paragraph('Prova onesta su 8 stagioni (2019-2026): ogni stagione prevista solo con i dati degli anni prima, come se fossimo davvero lì. Soldi simulati, nessuna puntata vera.',N),Spacer(1,6)]
+kpi=Table([[Paragraph(sg(main[2026]['saldo'])+' €',BIG),Paragraph(sg(main[2025]['saldo'])+' €',BIG),Paragraph('74-87%',ParagraphStyle('b2',parent=BIG,textColor=BLU))],
            [Paragraph(f"2026 con 5.000 € di capitale<br/>{main[2026]['singole']} singole + {main[2026]['multiple']} multiple, resa {main[2026]['resa']*100:+.0f}%",BIGL),
             Paragraph(f"2025 con 5.000 €<br/>solo {main[2025]['gp_giocati']} GP con quote vere disponibili",BIGL),
-            Paragraph('previsioni da 3 stelle in su azzeccate<br/>nei mercati verdi, 2023-2026',BIGL)]],colWidths=[5.9*cm]*3)
+            Paragraph('previsioni da 3 stelle in su azzeccate<br/>nei mercati verdi, 8 stagioni (2019-2026)',BIGL)]],colWidths=[5.9*cm]*3)
 kpi.setStyle(TableStyle([('BOX',(0,0),(-1,-1),0.6,colors.HexColor('#c8ccd2')),('INNERGRID',(0,0),(-1,-1),0.3,colors.HexColor('#e0e3e8')),('BACKGROUND',(0,0),(-1,-1),GRI),('TOPPADDING',(0,0),(-1,-1),6),('BOTTOMPADDING',(0,0),(-1,-1),6)]))
 st+=[kpi,Spacer(1,8)]
 st.append(Paragraph('Il semaforo dei mercati',H3))
@@ -136,11 +136,11 @@ semrows=[['Verde: da giocare','Giallo: forse','Rosso: trappola']]
 gv=[NOMI_M[m] for m in VERD if VERD[m][0]=='G']; yv=[NOMI_M[m] for m in VERD if VERD[m][0]=='Y']; rv=[NOMI_M[m] for m in VERD if VERD[m][0]=='R']+['Safety car, VSC, bandiera rossa','Podio in ordine, piazzamento esatto','Quanti arrivano al traguardo']
 semrows.append(['<br/>'.join(gv),'<br/>'.join(yv),'<br/>'.join(rv)])
 t=tbl(semrows,[5.9,5.9,5.9],sty=[('BACKGROUND',(0,0),(0,0),VER),('BACKGROUND',(1,0),(1,0),GIA),('BACKGROUND',(2,0),(2,0),ROS),('VALIGN',(0,1),(-1,-1),'TOP')]); st+=[t,Spacer(1,6)]
-st.append(Paragraph("<b>In tre righe.</b> 1) Le stelle funzionano in tutti e quattro gli anni: più stelle = più previsioni giuste, sempre. 2) I mercati \"verdi\" sono quelli dove conta la velocità della macchina e del pilota: testa a testa, primi 6, primi 10, Q3. 3) Il guadagno in euro è positivo nel 2025 e nel 2026, ma con quote vere solo su pochi mercati e su un campione piccolo: la prova vera è marzo 2027 con le quote dei siti italiani.",NB))
+st.append(Paragraph("<b>In tre righe.</b> 1) Le stelle funzionano in tutti e otto gli anni: più stelle = più previsioni giuste, sempre. 2) I mercati \"verdi\" sono quelli dove conta la velocità della macchina e del pilota: testa a testa, primi 6, primi 10, Q3. 3) Il guadagno in euro è positivo nel 2025 e nel 2026, ma con quote vere solo su pochi mercati e su un campione piccolo: la prova vera è marzo 2027 con le quote dei siti italiani.",NB))
 st.append(PageBreak())
 # ---- semaforo dettagliato
 st.append(Paragraph('1. Tutti i mercati, uno per uno',H))
-st.append(Paragraph("Per ogni mercato: quante volte a weekend il nostro studio trova una previsione da 3 stelle in su, quante di queste si sono avverate (2023-2026, previsioni fatte con i soli dati degli anni prima) e la quota minima che serve per non perderci. \"Meglio della forma\" dice quanto il nostro studio batte chi guarda solo i risultati delle ultime gare.",N))
+st.append(Paragraph("Per ogni mercato: quante volte a weekend il nostro studio trova una previsione da 3 stelle in su, quante di queste si sono avverate (2019-2026, previsioni fatte con i soli dati degli anni prima) e la quota minima che serve per non perderci. \"Meglio della forma\" dice quanto il nostro studio batte chi guarda solo i risultati delle ultime gare.",N))
 rows=[['Mercato','Verdetto','Occasioni 3★+ a GP','Giuste','Quota minima','Meglio della forma','Perché']]
 sty=[]
 for i,m in enumerate([m for c in 'GYR' for m in VERD if VERD[m][0]==c],1):
@@ -152,18 +152,18 @@ rows.append(['Safety car, VSC, bandiera rossa','TRAPPOLA','—','—','—','—
 rows.append(['Podio in ordine, piazzamento esatto','TRAPPOLA','—','—','—','—','Basta un sorpasso per perdere; il bookmaker trattiene molto.']); sty.append(('TEXTCOLOR',(1,len(rows)-1),(1,len(rows)-1),ROS))
 rows.append(['Vincente gruppo','DA PROVARE IN DIRETTA','—','1 su 5','—','—','Trovati solo 5 gruppi veri (bet365, Ladbrokes, Unibet). Troppo pochi: si raccolgono da marzo.']); sty.append(('TEXTCOLOR',(1,len(rows)-1),(1,len(rows)-1),BLU))
 st.append(tbl(rows,[3.6,2.2,1.6,1.2,1.4,1.5,6.3],sty=sty))
-st.append(Paragraph("Come leggerla: il testa a testa fra scuderie ha 4,6 occasioni a weekend, l'85% si avvera e serve una quota di almeno 1,26 (per le singole comunque minimo 1,50). Q2 invece si avvera l'89% delle volte, ma servirebbe una quota di 1,05: nessun sito la paga, quindi non si gioca.",CAP))
+st.append(Paragraph("Come leggerla: il testa a testa fra scuderie ha 5,1 occasioni a weekend, l'83% si avvera e serve una quota di almeno 1,27 (per le singole comunque minimo 1,50). Q2 invece si avvera il 90% delle volte, ma servirebbe una quota di 1,02: nessun sito la paga, quindi non si gioca.",CAP))
 st.append(Paragraph('Quanto ci azzecchiamo, anno per anno',H3))
-st.append(Image('g_mappa.png',width=15*cm,height=7.7*cm))
-st.append(Paragraph("Ogni casella: quante previsioni da 3 stelle in su si sono avverate in quel mercato e in quell'anno. Verde scuro = oltre 85%. Nessun mercato verde scende sotto il 63% in nessun anno; il 2023 è l'anno più difficile (modello costruito su un solo anno di dati).",CAP))
+st.append(Image('g_mappa.png',width=17*cm,height=7.6*cm))
+st.append(Paragraph("Ogni casella: quante previsioni da 3 stelle in su si sono avverate in quel mercato e in quell'anno. Verde scuro = oltre 85%. Nessun mercato verde scende sotto il 63% in nessun anno. Gli anni più difficili sono il 2022 e il 2023, subito dopo il cambio di regolamento del 2022.",CAP))
 st.append(PageBreak())
 st.append(Paragraph('2. Le stelle funzionano in tutti gli anni',H))
-st.append(Image('g_stelle.png',width=17.5*cm,height=5.1*cm))
-st.append(Paragraph("Barre chiare: quanto il nostro studio pensava. Barre scure: quanto è successo davvero. In tutti e quattro gli anni le 5 stelle si avverano oltre il 90% delle volte e le 1 stella poco più della metà. È il risultato più importante: la \"fiducia\" che diamo a una previsione è affidabile.",CAP))
-x=ST.copy(); rows=[['Stelle']+[f'{a}: giuste (prob.)' for a in (2023,2024,2025,2026)]]
-for s in x.index: rows.append([stelle(s)]+[f"{pc(x.loc[s,('avverate',a)])} ({pc(x.loc[s,('prob',a)])})" for a in (2023,2024,2025,2026)])
-st.append(tbl(rows,[3,3.6,3.6,3.6,3.6]))
-st.append(Paragraph("Tutte le previsioni probabili (oltre 50%) su tutti i mercati, giocate o no. Fra parentesi la probabilità media del nostro studio.",CAP))
+st.append(Image('g_stelle.png',width=17.5*cm,height=8.9*cm))
+st.append(Paragraph("Barre chiare: quanto il nostro studio pensava. Barre scure: quanto è successo davvero. In tutti e otto gli anni le 5 stelle si avverano dall'88 al 95% delle volte e le 1 stella poco più della metà (51-60%). È il risultato più importante: la \"fiducia\" che diamo a una previsione è affidabile.",CAP))
+x=ST.copy(); rows=[['Stelle']+[str(a) for a in range(2019,2027)]]
+for s in x.index: rows.append([stelle(s)]+[pc(x.loc[s,('avverate',a)]) for a in range(2019,2027)])
+st.append(tbl(rows,[2.6]+[1.85]*8))
+st.append(Paragraph("Quante previsioni si sono avverate, per stelle e per anno: tutte le previsioni probabili (oltre 50%) su tutti i mercati, giocate o no.",CAP))
 st.append(Paragraph('3. I soldi: le schedine 2025 e 2026',H))
 st.append(Paragraph(f"Le schedine con soldi simulati si possono fare solo dove esistono <b>quote vere</b> di quel momento. Le abbiamo trovate su Polymarket (testa a testa) e Kalshi (primi 5, primi 10, testa a testa). Regole: solo mercati verdi, solo 3 stelle in su, quota almeno 1,50 e mai sotto la quota minima, puntata del nuovo schema (3★ 2%, 4★ 3%, 5★ 4%), una multipla da quota 5-10 e una doppia con due basi da 0,5%. Capitale di partenza 5.000 €.",N))
 st.append(Image('g_capitale.png',width=16.5*cm,height=6.6*cm))
@@ -180,7 +180,7 @@ tab=Table([[Image('g_mercati.png',width=9.2*cm,height=3.7*cm),Image('g_quote.png
 st.append(Paragraph("Sinistra: da quali giocate arriva il guadagno (2025+2026). Destra: le quote giocate, quasi tutte fra 1,50 e 2,10: giocate \"probabili\", non colpi di fortuna.",CAP))
 st.append(Paragraph('Schema attuale o nuovo? Decidere dopo le libere o dopo le qualifiche?',H3))
 st.append(Image('g_schemi.png',width=16*cm,height=6.2*cm))
-st.append(Paragraph("Il nuovo schema (solo 3 stelle in su, puntate più alte) guadagna di più dell'attuale in entrambi i momenti. Decidere subito dopo le libere, come faceva il Driver, rende quanto decidere dopo le qualifiche: dopo le libere il modello è meno preciso, ma le quote sono ancora \"vecchie\".",CAP))
+st.append(Paragraph("Il nuovo schema (solo 3 stelle in su, puntate più alte) guadagna più dell'attuale. Decidere dopo le libere ha reso come decidere dopo le qualifiche nel 2026, ma ha perso nel 2025 (solo 3 GP): per ora la scelta più solida è giocare la gara dopo le qualifiche e usare le libere per le scommesse sulle qualifiche.",CAP))
 st.append(PageBreak())
 # ---- recap schedine
 for a in (2025,2026):
@@ -224,7 +224,7 @@ for t in ["<b>Mercati:</b> solo verdi. Testa a testa (piloti, compagni, scuderie
     st.append(Paragraph('• '+t,N))
 st.append(PageBreak())
 st.append(Paragraph('Appendice tecnica',H))
-for t in [f"Dati: giri di libere, qualifiche e gara 2022-2026 da TracingInsights (licenza Apache 2.0); risultati ufficiali, griglie, giri veloci da f1db. Modelli costruiti a finestra mobile: 2023 con il 2022, 2024 con 2022-23, 2025 con 2022-24, 2026 con 2022-25.",
+for t in ["Dati: giri di libere, qualifiche e gara 2018-2026 da TracingInsights (licenza Apache 2.0); risultati ufficiali, griglie, giri veloci da f1db. Modelli a finestra mobile: ogni anno 2019-2026 con tutti gli anni precedenti dal 2018. Provate anche le versioni 'solo l'anno prima' e 'ultimi 3 anni': scelta 'tutti gli anni prima' perché migliore sul 2019-2023 (Brier 0,1716 contro 0,1721 e 0,1728), quindi senza guardare gli anni usati per i soldi.",
           "Forza in gara: regressione Ridge del piazzamento su posizione in qualifica, forma (media ultime 4 gare), affinità con il circuito, giro teorico, passo gara sui giri lunghi corretto per la mescola, degrado, velocità. Simulazione di 6.000 gare per GP con rumore calibrato sugli anni di allenamento e più alto dove si sorpassa di più, ritiri per squadra. Qualifica: Ridge su miglior giro, giro teorico, velocità, forma in qualifica.",
           "\"Meglio della forma\" = 1 − Brier(modello)/Brier(modello che usa solo la forma). Dopo le qualifiche il modello in gara rende quanto \"chi parte davanti arriva davanti\" (la griglia contiene quasi tutta l'informazione); il vantaggio vero del nostro studio è prima delle qualifiche: dopo le libere batte la forma del 5-10% nei mercati verdi.",
           "Prezzi: Polymarket all'ultimo prezzo prima della decisione più 2 centesimi, esclusi i mercati fermi a 50-50; Kalshi al prezzo di acquisto (ask) con spread fino a 0,12. Momento della decisione: dopo le libere = 1 ora prima delle qualifiche; dopo le qualifiche = 4 ore dopo l'inizio delle qualifiche.",

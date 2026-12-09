@@ -1,6 +1,8 @@
 # Per ogni mercato: probabilita' del modello e dei metodi "ingenui", esito, stelle
 import pandas as pd,numpy as np,pickle,itertools,json
-S=pickle.load(open('sim_multi.pkl','rb'))
+import sys
+SUF=sys.argv[1] if len(sys.argv)>1 else ''
+S=pickle.load(open(f'sim_multi{SUF}.pkl','rb'))
 UNPOSTO={'vince','podio','pole','scuderia_vincente','scuderia_pole','poleman_vince','giro_veloce','top2','q_top3'}
 rows=[]
 def rk(s): return s.rank(method='min')
@@ -64,7 +66,7 @@ def stelle(r):
     p=r.p; b=4 if p>=0.85 else 3 if p>=0.70 else 2 if p>=0.55 else 1
     return int(np.clip(b+(1 if r.accordo else 0)-(1 if r.sprint else 0)-(1 if r.mercato in UNPOSTO else 0),1,5))
 M['stelle']=M.apply(stelle,axis=1)
-M.to_pickle('previsioni_mercati.pkl')
+M.to_pickle(f'previsioni_mercati{SUF}.pkl')
 # ---- riepilogo per mercato
 out=[]
 for m,x in M.groupby('mercato'):
@@ -77,8 +79,8 @@ for m,x in M.groupby('mercato'):
         skill_per_anno=per_anno,pick3=len(sk),pick3_per_gp=round(len(sk)/x.groupby(['anno','gp']).ngroups,2),
         pick3_giuste=round(float(sk.y.mean()),3) if len(sk) else None,pick3_prob=round(float(sk.p.mean()),3) if len(sk) else None,
         quota_min_mediana=round(float((1/sk.p).median()),2) if len(sk) else None,giuste_per_anno=hit_anno))
-O=pd.DataFrame(out).sort_values('skill_vs_forma',ascending=False); O.to_pickle('riepilogo_mercati.pkl')
+O=pd.DataFrame(out).sort_values('skill_vs_forma',ascending=False); O.to_pickle(f'riepilogo_mercati{SUF}.pkl')
 pd.set_option('display.width',250); print(O.drop(columns=['skill_per_anno','giuste_per_anno']).to_string())
 # stelle per anno (tutte le previsioni probabili)
 st=M[M.p>=0.5].groupby(['anno','stelle']).agg(n=('y','size'),avverate=('y','mean'),prob=('p','mean')).round(3)
-print(st.unstack(0).to_string()); st.to_pickle('stelle_per_anno.pkl')
+print(st.unstack(0).to_string()); st.to_pickle(f'stelle_per_anno{SUF}.pkl')

@@ -4,6 +4,8 @@ from sklearn.linear_model import Ridge
 rng=np.random.default_rng(5)
 D=pd.read_pickle('dataset_multi.pkl'); R=pd.read_pickle('risultati_f1db.pkl'); INFO=pd.read_pickle('info_gare.pkl')
 ANNI_TEST=[int(a) for a in sys.argv[1].split(',')] if len(sys.argv)>1 else [2023,2024,2025,2026]
+WIN=int(sys.argv[2]) if len(sys.argv)>2 else 99
+SUF=sys.argv[3] if len(sys.argv)>3 else ''
 RV=['qrank','forma','affinita','teor_rel','passo_rel','deg_rel','vst_rel']
 QV=['best_rel','teor_rel','vst_rel','forma_q','forma_team_q']
 def X(df,cols):
@@ -20,7 +22,7 @@ def sim_gara(f,pdnf,corr,sig,n):
 def sim_q(f,sig,n): return ordina(f[None,:]+rng.normal(0,sig,(n,len(f))))
 OUT={}; META={}
 for Y in ANNI_TEST:
-    tr=D[(D.anno<Y)]; te=D[D.anno==Y].copy()
+    tr=D[(D.anno<Y)&(D.anno>=Y-WIN)].copy(); te=D[D.anno==Y].copy()
     # sorpassi per circuito (correlazione griglia-arrivo) dagli anni prima
     cl=R[(R.anno<Y)&R.classificato&R.griglia.notna()&(R.griglia>0)].merge(INFO[['anno','gpid','circ']],on=['anno','gpid'])
     sorp=cl.groupby(['circ','data']).apply(lambda x:x[['griglia','rank']].corr('spearman').iloc[0,1],include_groups=False).groupby('circ').mean()
@@ -73,4 +75,4 @@ for Y in ANNI_TEST:
             o[f'gv_{nome}']=pgv(g[f'fr_{nome}'].values,1-g.p_dnf.values,gvb[1])
         OUT[(Y,gp)]=o
     print(Y,META[Y],flush=True)
-pickle.dump(OUT,open('sim_multi.pkl','wb')); json.dump({str(k):v for k,v in META.items()},open('meta_multi.json','w'),indent=1,default=str)
+pickle.dump(OUT,open(f'sim_multi{SUF}.pkl','wb')); json.dump({str(k):v for k,v in META.items()},open(f'meta_multi{SUF}.json','w'),indent=1,default=str)

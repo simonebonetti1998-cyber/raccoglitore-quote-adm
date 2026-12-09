@@ -6,7 +6,7 @@ GPID={'Abu Dhabi Grand Prix':'abu-dhabi','Australian Grand Prix':'australia','Au
  'Barcelona Grand Prix':'barcelona-catalunya','Belgian Grand Prix':'belgium','British Grand Prix':'great-britain','Canadian Grand Prix':'canada','Chinese Grand Prix':'china',
  'Dutch Grand Prix':'netherlands','Emilia Romagna Grand Prix':'emilia-romagna','Hungarian Grand Prix':'hungary','Italian Grand Prix':'italy','Japanese Grand Prix':'japan',
  'Las Vegas Grand Prix':'las-vegas','Mexico City Grand Prix':'mexico','Mexican Grand Prix':'mexico','Miami Grand Prix':'miami','Monaco Grand Prix':'monaco','Qatar Grand Prix':'qatar',
- 'Saudi Arabian Grand Prix':'saudi-arabia','Singapore Grand Prix':'singapore','Spanish Grand Prix':'spain','São Paulo Grand Prix':'sao-paulo','Brazilian Grand Prix':'sao-paulo',
+ 'Saudi Arabian Grand Prix':'saudi-arabia','Singapore Grand Prix':'singapore','Spanish Grand Prix':'spain','São Paulo Grand Prix':'sao-paulo','Brazilian Grand Prix':'brazil',
  'United States Grand Prix':'united-states','French Grand Prix':'france','Portuguese Grand Prix':'portugal','Styrian Grand Prix':'styria','70th Anniversary Grand Prix':'70th-anniversary',
  'Tuscan Grand Prix':'tuscany','Eifel Grand Prix':'eifel','Turkish Grand Prix':'turkey','Russian Grand Prix':'russia','Sakhir Grand Prix':'sakhir','German Grand Prix':'germany'}
 def num(v):

@@ -1,6 +1,6 @@
 # Schedine con soldi simulati, solo dove esistono quote vere; mercati giocabili
 import pandas as pd,numpy as np,pickle,itertools,json
-S=pickle.load(open('sim_multi.pkl','rb')); Q=pd.read_csv('quote_multi.csv')
+S=pickle.load(open('sim_multi_tutti.pkl','rb')); Q=pd.read_csv('quote_multi.csv')
 GIOCABILI={'h2h','top5','top10'}            # con quote vere disponibili
 SCHEMI={'attuale':{1:0,2:1.0,3:1.5,4:2.0,5:2.5},'nuovo':{1:0,2:0,3:2.0,4:3.0,5:4.0}}
 MULT=0.5
