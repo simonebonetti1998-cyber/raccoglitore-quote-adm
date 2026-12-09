@@ -8,7 +8,7 @@ righe=list(csv.DictReader(open('data/meteo/gare_input.csv')))
 t0=time.time()
 for i,r in enumerate(righe):
     if (r['anno'],r['gpid']) in fatti: continue
-    if time.time()-t0>20*60: print('tempo finito, riprendere'); break
+    if time.time()-t0>50*60: print('tempo finito, riprendere'); break
     res={'anno':r['anno'],'gpid':r['gpid']}
     for nome,url in [('prev','https://historical-forecast-api.open-meteo.com/v1/forecast'),('oss','https://archive-api.open-meteo.com/v1/archive')]:
         for tentativo in range(3):
