@@ -81,3 +81,8 @@
   - libere più margine del 5% sulla quota minima: +1.450 € (+18%).
   Variante scelta sul 2026, quindi ottimistica. Sul 2025 (3 GP) perde 318 € contro i +279 € della base. Da provare su carta a marzo accanto alla base.
 - Nota: la stessa variante gioca spesso lo stesso pilota in più testa a testa nello stesso GP: giocate legate fra loro.
+
+## 2026-12-09 — Quote pubbliche (sportsbettingdime)
+- 2020-22, 24 GP, quote inizio settimana: modello onesto -926 EUR, tetto -107 EUR. Margini: top10 10%, top6 17%, top3 18%, vincente 22%.
+- 2025, 13 GP, quote dopo qualifiche (tabelle parziali): 10 giocate, 7 prese, +354 EUR. Brier modello 0.125 vs bookmaker 0.131.
+- Esclusa riga Hamilton Singapore 2025 (incoerente).

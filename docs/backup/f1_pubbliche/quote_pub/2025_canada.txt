@@ -1,0 +1,11 @@
+DATA=June 15, 2025 dopo qualifiche; COLONNE=Driver;Win;Top3;Top6
+Oscar Piastri;+150;-500;-2500
+Max Verstappen;+150;-350;-2000
+George Russell;+350;-210;-2000
+Lando Norris;+700;-140;-900
+Lewis Hamilton;+2500;+700;-400
+Charles Leclerc;+5000;+900;-350
+Kimi Antonelli;+4000;+800;-275
+Fernando Alonso;+15000;+4000;+450
+Alexander Albon;+20000;+4000;+250
+Isack Hadjar;+100000;+15000;+1200

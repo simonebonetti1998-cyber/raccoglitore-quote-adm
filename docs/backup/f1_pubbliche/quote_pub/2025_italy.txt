@@ -1,0 +1,16 @@
+DATA=2025-09-07 dopo qualifiche; COLONNE=Driver;Win;Top3;Top10
+Lando Norris;+135;-700;-2500
+Charles Leclerc;+2000;-105;-1800
+George Russell;+5000;+350;-1600
+Kimi Antonelli;+6500;+1100;-700
+Lewis Hamilton;+10000;+2000;-600
+Gabriel Bortoleto;+13000;+2500;-350
+Fernando Alonso;+13000;+2500;-300
+Yuki Tsunoda;+30000;+8000;-105
+Carlos Sainz;+40000;+10000;+130
+Alexander Albon;+40000;+10000;+135
+Nico Hulkenberg;+40000;+13000;+140
+Oliver Bearman;+50000;+25000;+200
+Lance Stroll;+50000;+25000;+275
+Isack Hadjar;+50000;+25000;+450
+Pierre Gasly;+60000;+30000;+1100

@@ -1,0 +1,15 @@
+DATA=2025-10-05 dopo qualifiche (tabella parziale, riga Hamilton esclusa perche' incoerente); COLONNE=Driver;Win;Top3;Top10
+Oscar Piastri;+600;-225;-1600
+Lando Norris;+1800;+110;-1600
+Kimi Antonelli;+3500;+200;-1100
+Charles Leclerc;+10000;+1600;-900
+Isack Hadjar;+15000;+2000;-450
+Fernando Alonso;+20000;+2800;-275
+Oliver Bearman;+30000;+5500;-110
+Nico Hulkenberg;+30000;+5500;-105
+Liam Lawson;+40000;+6500;+135
+Yuki Tsunoda;+50000;+15000;+265
+Gabriel Bortoleto;+50000;+15000;+285
+Carlos Sainz;+50000;+13000;+250
+Alexander Albon;+50000;+13000;+250
+Lance Stroll;+60000;+30000;+750

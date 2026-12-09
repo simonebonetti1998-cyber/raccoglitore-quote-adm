@@ -1,0 +1,17 @@
+DATA=July 27, 2025 dopo qualifiche; COLONNE=Driver;Win;Top3;Top6;Top10
+Lando Norris;+130;-625;-1000;
+Oscar Piastri;+150;-550;-1000;
+Max Verstappen;+350;-200;-800;
+Charles Leclerc;+1200;+150;-250;
+George Russell;+3300;+600;-135;
+Alexander Albon;+10000;+1200;+100;
+Lewis Hamilton;+10000;+2000;+250;
+Isack Hadjar;+15000;+1400;+125;
+Yuki Tsunoda;+15000;+1400;+140;
+Liam Lawson;+25000;+2500;+350;
+Gabriel Bortoleto;+25000;+2500;+350;
+Oliver Bearman;+30000;+4000;+600;+200
+Esteban Ocon;+30000;+4000;+700;-110
+Nico Hulkenberg;+30000;+4000;+700;-140
+Pierre Gasly;+30000;+4000;+700;+185
+Carlos Sainz;;;;+125

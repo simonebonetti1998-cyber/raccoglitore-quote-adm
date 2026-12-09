@@ -1,0 +1,11 @@
+DATA=May 4, 2025 dopo qualifiche; COLONNE=Driver;Win;Top2;Top4
+Max Verstappen;+135;-300;-1100
+Lando Norris;+150;-275;-900
+Oscar Piastri;+340;-125;-800
+Kimi Antonelli;+1000;+330;-120
+George Russell;+4000;+1200;-110
+Charles Leclerc;+8000;+4000;+165
+Carlos Sainz;+10000;+8000;+700
+Lewis Hamilton;+13000;+8000;+800
+Alexander Albon;+13000;+8000;+900
+Yuki Tsunoda;+30000;+10000;+1800

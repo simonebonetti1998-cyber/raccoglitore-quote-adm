@@ -1,0 +1,11 @@
+DATA=2025-11-09 dopo qualifiche; COLONNE=Driver;Win;Top3;Top10
+Lando Norris;-350;-1000;-2000
+Oscar Piastri;+600;-400;-1600
+Kimi Antonelli;+700;-163;-1200
+Charles Leclerc;+2000;-110;-1000
+George Russell;+2500;+300;-900
+Max Verstappen;+2800;+1000;-900
+Isack Hadjar;+10000;+1600;-400
+Lewis Hamilton;+10000;+1600;-400
+Fernando Alonso;+15000;+2000;-300
+Oliver Bearman;+20000;+2500;-150
