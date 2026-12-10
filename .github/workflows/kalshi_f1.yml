@@ -4,6 +4,7 @@ on:
     inputs:
       serie: { description: "serie Kalshi separate da virgola (vuoto = tutte quelle F1 per gara)", default: "" }
       minuti: { description: "minuti massimi", default: "50" }
+      da: { description: "solo mercati chiusi dopo questo timestamp unix (vuoto = default API)", default: "" }
 permissions:
   contents: write
 concurrency:
@@ -19,6 +20,7 @@ jobs:
       - run: pip install requests
       - env:
           KF_MINUTI: ${{ github.event.inputs.minuti || '50' }}
+          KF_DA: ${{ github.event.inputs.da }}
         run: |
           if [ -n "${{ github.event.inputs.serie }}" ]; then export KF_SERIE="${{ github.event.inputs.serie }}"; fi
           python collector/kalshi_f1.py

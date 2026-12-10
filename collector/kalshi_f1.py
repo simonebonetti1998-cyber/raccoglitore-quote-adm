@@ -21,6 +21,7 @@ for serie in SERIE:
     mercati, cur = [], None
     while True:
         p = {"series_ticker": serie, "limit": 1000}
+        if os.environ.get("KF_DA"): p["min_close_ts"] = int(os.environ["KF_DA"])
         if cur: p["cursor"] = cur
         try:
             r = get("/markets", **p)
