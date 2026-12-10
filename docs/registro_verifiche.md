@@ -86,3 +86,8 @@
 - 2020-22, 24 GP, quote inizio settimana: modello onesto -926 EUR, tetto -107 EUR. Margini: top10 10%, top6 17%, top3 18%, vincente 22%.
 - 2025, 13 GP, quote dopo qualifiche (tabelle parziali): 10 giocate, 7 prese, +354 EUR. Brier modello 0.125 vs bookmaker 0.131.
 - Esclusa riga Hamilton Singapore 2025 (incoerente).
+
+## 2026-12-10 — Muretto, prova su 92 GP anonimi
+- 2022-23 (44 GP, regole v5): 76% singole prese. 2024-25 (48 GP, regole v6, prova vera): 59%.
+- Regge in entrambi: ingegnere + modello d accordo (modello >=60%) 81% / 70%; compagni + modello d accordo 78% / 77%.
+- v6 scartata. Muretto v7 = ingegnere sceglie, modello filtra (>=60%), mercato principale testa a testa tra compagni.
