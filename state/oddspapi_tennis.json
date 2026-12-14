@@ -1427,6 +1427,8 @@
   "id1200897577402396",
   "id1200897577402398",
   "id1200897577402400",
+  "id1200897577402402",
+  "id1200897577402404",
   "id1200897577402406",
   "id1200897577402408",
   "id1200897577402410",
@@ -2989,6 +2991,8 @@
   "id1203739577402468",
   "id1203739577402470",
   "id1203739577402472",
+  "id1203739577402474",
+  "id1203739577402476",
   "id1203739577402480",
   "id1203739577402482",
   "id1203739577402484",
@@ -4715,6 +4719,8 @@
   "id1205283077402248",
   "id1205283077402250",
   "id1205283077402252",
+  "id1205283077402254",
+  "id1205283077402256",
   "id1205283077531662",
   "id1205283077531664",
   "id1205283077531666",
@@ -4764,6 +4770,8 @@
   "id1205291277402298",
   "id1205291277402300",
   "id1205291277402302",
+  "id1205291277402304",
+  "id1205291277402306",
   "id1205291277533650",
   "id1205291277533652",
   "id1205291277533654",
@@ -4802,6 +4810,8 @@
   "id1205291877402336",
   "id1205291877402338",
   "id1205291877402340",
+  "id1205291877402342",
+  "id1205291877402344",
   "id1205291877402348",
   "id1205291877402350",
   "id1205291877402352",
@@ -5092,6 +5102,8 @@
   "id1205398077402540",
   "id1205398077402542",
   "id1205398077402544",
+  "id1205398077402546",
+  "id1205398077402548",
   "id1205398077402550",
   "id1205398077402552",
   "id1205398077402554",
@@ -5149,6 +5161,7 @@
   "2026-08-13_2026-08-22",
   "2026-08-14_2026-08-23",
   "2026-08-15_2026-08-24",
+  "2026-08-16_2026-08-25",
   "2026-08-18_2026-08-27",
   "2026-08-19_2026-08-28",
   "2026-08-20_2026-08-29",
@@ -5157,6 +5170,7 @@
   "2026-08-23_2026-09-01",
   "2026-08-24_2026-09-02",
   "2026-08-25_2026-09-03",
+  "2026-08-26_2026-09-04",
   "2026-08-28_2026-09-06",
   "2026-08-29_2026-09-07",
   "2026-08-30_2026-09-08",
@@ -5165,6 +5179,7 @@
   "2026-09-02_2026-09-11",
   "2026-09-03_2026-09-12",
   "2026-09-04_2026-09-13",
+  "2026-09-05_2026-09-14",
   "2026-09-07_2026-09-16",
   "2026-09-08_2026-09-17",
   "2026-09-09_2026-09-18",
@@ -5173,6 +5188,7 @@
   "2026-09-12_2026-09-21",
   "2026-09-13_2026-09-22",
   "2026-09-14_2026-09-23",
+  "2026-09-15_2026-09-24",
   "2026-09-17_2026-09-26",
   "2026-09-18_2026-09-27",
   "2026-09-19_2026-09-28",
@@ -5181,6 +5197,7 @@
   "2026-09-22_2026-10-01",
   "2026-09-23_2026-10-02",
   "2026-09-24_2026-10-03",
+  "2026-09-25_2026-10-04",
   "2026-09-27_2026-10-06",
   "2026-09-28_2026-10-07",
   "2026-09-29_2026-10-08",
@@ -5189,6 +5206,7 @@
   "2026-10-02_2026-10-11",
   "2026-10-03_2026-10-12",
   "2026-10-04_2026-10-13",
+  "2026-10-05_2026-10-14",
   "2026-10-07_2026-10-16",
   "2026-10-08_2026-10-17",
   "2026-10-09_2026-10-18",
@@ -5197,6 +5215,7 @@
   "2026-10-12_2026-10-21",
   "2026-10-13_2026-10-22",
   "2026-10-14_2026-10-23",
+  "2026-10-15_2026-10-24",
   "2026-10-17_2026-10-26",
   "2026-10-18_2026-10-27",
   "2026-10-19_2026-10-28",
@@ -5205,6 +5224,7 @@
   "2026-10-22_2026-10-31",
   "2026-10-23_2026-11-01",
   "2026-10-24_2026-11-02",
+  "2026-10-25_2026-11-03",
   "2026-10-27_2026-11-05",
   "2026-10-28_2026-11-06",
   "2026-10-29_2026-11-07",
@@ -5213,6 +5233,7 @@
   "2026-11-01_2026-11-10",
   "2026-11-02_2026-11-11",
   "2026-11-03_2026-11-12",
+  "2026-11-04_2026-11-13",
   "2026-11-06_2026-11-15",
   "2026-11-07_2026-11-16",
   "2026-11-08_2026-11-17",
@@ -5221,6 +5242,7 @@
   "2026-11-11_2026-11-20",
   "2026-11-12_2026-11-21",
   "2026-11-13_2026-11-22",
+  "2026-11-14_2026-11-23",
   "2026-11-16_2026-11-25",
   "2026-11-17_2026-11-26",
   "2026-11-18_2026-11-27",
@@ -5228,7 +5250,8 @@
   "2026-11-20_2026-11-29",
   "2026-11-21_2026-11-30",
   "2026-11-22_2026-12-01",
-  "2026-11-23_2026-12-02"
+  "2026-11-23_2026-12-02",
+  "2026-11-24_2026-12-03"
  ],
  "fixtures": {
   "id1200321776126766": {
@@ -15217,6 +15240,20 @@
    "participant1Name": "Gomez, Federico Agustin",
    "participant2Name": "Barranco Cosano, Javier",
    "startTime": "2026-12-11T14:00:00.000Z",
+   "statusName": "Finished",
+   "tournamentName": "ATP Challenger Rio de Janeiro, Brazil Men Singles"
+  },
+  "id1200897577402402": {
+   "participant1Name": "Roca Batalla, Oriol",
+   "participant2Name": "Storck Franca, Leonardo",
+   "startTime": "2026-12-12T15:15:00.000Z",
+   "statusName": "Finished",
+   "tournamentName": "ATP Challenger Rio de Janeiro, Brazil Men Singles"
+  },
+  "id1200897577402404": {
+   "participant1Name": "Villanueva, Gonzalo",
+   "participant2Name": "Gomez, Federico Agustin",
+   "startTime": "2026-12-12T14:00:00.000Z",
    "statusName": "Finished",
    "tournamentName": "ATP Challenger Rio de Janeiro, Brazil Men Singles"
   },
@@ -26151,6 +26188,20 @@
    "participant1Name": "Honda, Naoya",
    "participant2Name": "Cui, Jie",
    "startTime": "2026-12-10T06:10:00.000Z",
+   "statusName": "Finished",
+   "tournamentName": "ATP Challenger Nonthaburi 3, Thailand Men Singles"
+  },
+  "id1203739577402474": {
+   "participant1Name": "Dellavedova, Matthew",
+   "participant2Name": "Hoole, Casey",
+   "startTime": "2026-12-12T04:00:00.000Z",
+   "statusName": "Finished",
+   "tournamentName": "ATP Challenger Nonthaburi 3, Thailand Men Singles"
+  },
+  "id1203739577402476": {
+   "participant1Name": "Jones, Maximus",
+   "participant2Name": "Purcell, Max",
+   "startTime": "2026-12-12T04:00:00.000Z",
    "statusName": "Finished",
    "tournamentName": "ATP Challenger Nonthaburi 3, Thailand Men Singles"
   },
@@ -38236,6 +38287,20 @@
    "statusName": "Finished",
    "tournamentName": "ATP Challenger Copenhagen, Denmark Men Singles"
   },
+  "id1205283077402254": {
+   "participant1Name": "Cazaux, Arthur",
+   "participant2Name": "Gadamauri, Buvaysar",
+   "startTime": "2026-12-12T14:25:00.000Z",
+   "statusName": "Finished",
+   "tournamentName": "ATP Challenger Copenhagen, Denmark Men Singles"
+  },
+  "id1205283077402256": {
+   "participant1Name": "Rincon, Daniel",
+   "participant2Name": "Monday, Johannus",
+   "startTime": "2026-12-12T11:30:00.000Z",
+   "statusName": "Finished",
+   "tournamentName": "ATP Challenger Copenhagen, Denmark Men Singles"
+  },
   "id1205283077531662": {
    "participant1Name": "Simonsson, Jan",
    "participant2Name": "Friberg, Karl",
@@ -38579,6 +38644,20 @@
    "statusName": "Finished",
    "tournamentName": "ATP Challenger La Paz, Bolivia Men Singles"
   },
+  "id1205291277402304": {
+   "participant1Name": "Alves, Mateus",
+   "participant2Name": "Alvarez Valdes, Luis Carlos",
+   "startTime": "2026-12-12T16:00:00.000Z",
+   "statusName": "Finished",
+   "tournamentName": "ATP Challenger La Paz, Bolivia Men Singles"
+  },
+  "id1205291277402306": {
+   "participant1Name": "Andrade Da Silva, Lucas",
+   "participant2Name": "Ambrogi, Luciano Emanuel",
+   "startTime": "2026-12-12T20:15:00.000Z",
+   "statusName": "Finished",
+   "tournamentName": "ATP Challenger La Paz, Bolivia Men Singles"
+  },
   "id1205291277533650": {
    "participant1Name": "Trigo, Lucas",
    "participant2Name": "Mouilleron Salvo, Manuel",
@@ -38842,6 +38921,20 @@
    "participant1Name": "Berrettini, Jacopo",
    "participant2Name": "Lagutin, Pavel",
    "startTime": "2026-12-09T10:00:00.000Z",
+   "statusName": "Finished",
+   "tournamentName": "ATP Challenger Monastir 3, Tunisia Men Singles"
+  },
+  "id1205291877402342": {
+   "participant1Name": "Balshaw, Felix",
+   "participant2Name": "Lagutin, Pavel",
+   "startTime": "2026-12-12T11:35:00.000Z",
+   "statusName": "Finished",
+   "tournamentName": "ATP Challenger Monastir 3, Tunisia Men Singles"
+  },
+  "id1205291877402344": {
+   "participant1Name": "Bennani, Karim",
+   "participant2Name": "Carballes Baena, Roberto",
+   "startTime": "2026-12-12T10:00:00.000Z",
    "statusName": "Finished",
    "tournamentName": "ATP Challenger Monastir 3, Tunisia Men Singles"
   },
@@ -40872,6 +40965,20 @@
    "participant1Name": "Maxted, Lui",
    "participant2Name": "Pokorny, Lukas",
    "startTime": "2026-12-11T12:05:00.000Z",
+   "statusName": "Finished",
+   "tournamentName": "ATP Challenger Trnava 2, Slovakia Men Singles"
+  },
+  "id1205398077402546": {
+   "participant1Name": "Ivanov, Ivan",
+   "participant2Name": "Karol, Milos",
+   "startTime": "2026-12-12T10:00:00.000Z",
+   "statusName": "Finished",
+   "tournamentName": "ATP Challenger Trnava 2, Slovakia Men Singles"
+  },
+  "id1205398077402548": {
+   "participant1Name": "Wiskandt, Max",
+   "participant2Name": "Maxted, Lui",
+   "startTime": "2026-12-12T12:10:00.000Z",
    "statusName": "Finished",
    "tournamentName": "ATP Challenger Trnava 2, Slovakia Men Singles"
   },
